@@ -1,15 +1,18 @@
-```		
-// Money
-Montant: {
-    title: "Montant",
-    type: "number",
-    format: "money"
-},
+Money
 
-// Quantity
-Quantity: {
-    title: "Quantity",
-    type: "number",
+```json		
+"Montant": {
+    "title": "Montant",
+    "type": "number",
+    "format": "money"
+}
+```
+
+Quantity
+```json
+"Quantity": {
+    "title": "Quantity",
+    "type": "number",
     "symbol": "%",
     "decimals": 2,
     "maximum": 100,
