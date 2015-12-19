@@ -1,4 +1,4 @@
-string
+String
 ```json
 {
    "type": "string",
@@ -6,15 +6,14 @@ string
    "minLength" : 3
 }
 ```
-email
+Email
 ```json
 {
    "type": "string",
    "format" : "email"
 }
 ```
-
-password
+Password
 ```json
 {
    "type": "string",
