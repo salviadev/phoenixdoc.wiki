@@ -5,6 +5,7 @@ Json schema extentions:
 * [States](./JSON-Schema---States)
 * [Numbers](./JSON-Schema-Numbers)
 * [Strings](./JSON-Schema-Strings)
+* [Dates](./JSON-Schema-Dates)
 * [Composition Ref](./JSON-Schema-Composition-Ref)
 * [Composition List](./JSON-Schema-Composition-List)
 * [Association List](./JSON-Schema-Association-List)
