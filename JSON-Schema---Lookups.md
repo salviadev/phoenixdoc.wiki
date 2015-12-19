@@ -91,7 +91,7 @@
 
 ### Json schema for City
 
-```
+```json
 {
 	"type": "object",
 	"lookups": {
