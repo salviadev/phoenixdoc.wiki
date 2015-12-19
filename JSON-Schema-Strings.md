@@ -1,10 +1,24 @@
-```
+string
+```json
 {
    "type": "string",
    "maxLength" : 20,
-   "minLength" : 3,
-   "pattern" : "pattern": "^[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}$"
+   "minLength" : 3
 }
+```
+email
+```json
+{
+   "type": "string",
+   "format" : "email"
+}
+```
 
+password
+```json
+{
+   "type": "string",
+   "format" : "password"
+}
 ```
 [Back to JSON Schema](./JSON-Schema)
