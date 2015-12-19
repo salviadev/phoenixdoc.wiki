@@ -13,12 +13,13 @@ Quantity
 "Quantity": {
     "title": "Quantity",
     "type": "number",
-    "symbol": "%",
+    "symbol": "kg",
     "decimals": 2,
-    "maximum": 100,
+    "maximum": 100000,
     "minimum" : 0,
     "exclusiveMaximum": true,
     "exclusiveMinimum": true
 }
 ```
+
 [Back to JSON Schema](./JSON-Schema)
