@@ -1,4 +1,4 @@
-JSON Schema is a powerful tool for validating the structure of JSON data.
+JSON Schema provides a contract for what JSON data is required for a given application and how to interact with it.
 
 Json schema:
 * [Strings](./JSON-Schema-Strings)
