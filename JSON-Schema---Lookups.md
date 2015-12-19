@@ -93,33 +93,33 @@
 
 ```
 {
-	type: "object",
-	lookups: {
-		Country: {
-			data: {
-				$params: {
-					$url: "/api/rest/codif",
-					$query: {
-						table: "Products"
+	"type": "object",
+	"lookups": {
+		"Country": {
+			"data": {
+				"$params": {
+					"$url": "/api/rest/codif",
+					"$query": {
+						"table": "Products"
 					}
 				},
-				$output: { documents: "$data.value" }
+				"$output": { "documents": "$data.value" }
 			},
-			primaryKey: "Code",
-			mapping: {
+			"primaryKey": "Code",
+			"mapping": {
 				"countryCode": "Code"
 			}
 		}
 	},
-	properties: {
-		Code: {
-			type: "string"
+	"properties": {
+		"Code": {
+			"type": "string"
 		},
-		PostalCode: {
-			type: "string"
+		"PostalCode": {
+			"type": "string"
 		},
-		countryCode: {
-			type: "string"
+		"countryCod"e: {
+			"type": "string"
 		}
 	}
 }
