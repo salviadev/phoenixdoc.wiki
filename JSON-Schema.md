@@ -12,9 +12,9 @@ Relationships:
 * [Composition Ref](./JSON-Schema-Composition-Ref)
 * [Composition List](./JSON-Schema-Composition-List)
 * [Association List](./JSON-Schema-Association-List)
+* [Association Ref (Lookups)](./JSON-Schema---Lookups)
 
 Avanced 
-* [Lookups](./JSON-Schema---Lookups)
 * [Array of Enums](./JSON-Schema-Array-of-Enums)
 
  
