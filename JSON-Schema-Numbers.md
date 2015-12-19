@@ -1,5 +1,14 @@
-Money
+Integer
+```json		
+"Count": {
+    "title": "Count",
+    "type": "number",
+    "decimals": 0,
+}
+```
 
+
+Money
 ```json		
 "Montant": {
     "title": "Montant",
