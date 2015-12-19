@@ -118,7 +118,7 @@
 		"PostalCode": {
 			"type": "string"
 		},
-		"countryCod"e: {
+		"countryCode": {
 			"type": "string"
 		}
 	}
