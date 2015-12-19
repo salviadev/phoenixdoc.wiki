@@ -19,7 +19,7 @@
 		},
 		"Address": {
 			"type": "object",
-			lookups: {
+			"lookups": {
 				"Country": {
 					"data": {
 						"$type": "odata",
