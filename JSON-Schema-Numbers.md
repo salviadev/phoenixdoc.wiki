@@ -3,7 +3,7 @@ Integer
 "Count": {
     "title": "Count",
     "type": "number",
-    "decimals": 0,
+    "decimals": 0
 }
 ```
 
