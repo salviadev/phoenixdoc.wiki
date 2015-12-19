@@ -1,12 +1,21 @@
-Json schema extentions:
+Json schema:
 * [Strings](./JSON-Schema-Strings)
 * [Numbers](./JSON-Schema-Numbers)
 * [Dates](./JSON-Schema-Dates)
 * [Boolean](./JSON-Schema-Boolean)
-* [Lookups](./JSON-Schema---Lookups)
 * [Enums](./JSON-Schema---EnumNames)
-* [Array of Enums](./JSON-Schema-Array-of-Enums)
-* [States](./JSON-Schema---States)
+
+
+Relationships:
 * [Composition Ref](./JSON-Schema-Composition-Ref)
 * [Composition List](./JSON-Schema-Composition-List)
 * [Association List](./JSON-Schema-Association-List)
+
+Avanced 
+* [Lookups](./JSON-Schema---Lookups)
+* [Array of Enums](./JSON-Schema-Array-of-Enums)
+
+ 
+States:
+* [States](./JSON-Schema---States)
+
