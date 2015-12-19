@@ -1,3 +1,5 @@
+JSON Schema is a powerful tool for validating the structure of JSON data.
+
 Json schema:
 * [Strings](./JSON-Schema-Strings)
 * [Numbers](./JSON-Schema-Numbers)
