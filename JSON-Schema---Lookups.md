@@ -73,15 +73,15 @@
 
 ### Json schema for Country
 
-```
+```json
 {
-	type: "object",
-	properties: {
-		Code: {
-			type: "string"
+	"type": "object",
+	"properties": {
+		"Code": {
+			"type": "string"
 		},
-		Title: {
-			type: "string"
+		"Title": {
+			"type": "string"
 		}
 	}
 }
@@ -127,7 +127,7 @@
 ```
 
 ### Lookups using enums
-```
+```json
 {
   "type": "object",
   "enums": {
@@ -173,8 +173,5 @@
 ```
 
 
-
-### Pagination
-### Cache
 
 [Back to JSON Schema](./JSON-Schema)
