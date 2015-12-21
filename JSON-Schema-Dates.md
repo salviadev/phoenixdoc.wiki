@@ -11,7 +11,7 @@ Date
 * Data example
 
 ```json
-{"date":"1972-26-06"}
+{"date":"1972-06-26"}
 ```
 
 [Back to JSON Schema](./JSON-Schema)
