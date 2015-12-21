@@ -1,6 +1,6 @@
-States attributes allow to control the UI appearance
+States attributes allow to control the UI appearance.
 
-### ` States` in schema
+### ` States` in schema (static)
 
 ```json
 {
@@ -36,26 +36,26 @@ States attributes allow to control the UI appearance
 }
 
 ```
-### ` States` in payload
+### ` States` in payload (dynamic)
 
-```
+```json
 {
-	FirstName: "John",
-	LastName: "Doe",
-	Gender: "M",
-	Address: {
-		Country: "US",
-		CountryTitle: "United States of America",
-		$states: {
-			CountryTitle: { isReadOnly: true }
+	"FirstName": "John",
+	"LastName": "Doe",
+	"Gender": "M",
+	"Address": {
+		"Country": "US",
+		"CountryTitle": "United States of America",
+		"$states": {
+			"CountryTitle": { "isReadOnly": true }
 		}
 	},
-	$states: {
-		FirstName: {
-			isMandatory: true
+	"$states": {
+		"FirstName": {
+			"isMandatory": true
 		},
-		LastName: {
-			isMandatory: true
+		"LastName": {
+			"isMandatory": true
 		}
 
 	}
