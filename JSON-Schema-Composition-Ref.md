@@ -22,7 +22,7 @@
 * Data example
 
 ```json
-{ Nose: {}}
+{ "Nose": {}}
 ```
 
 [Back to JSON Schema](./JSON-Schema)
