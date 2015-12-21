@@ -20,4 +20,5 @@ Avanced
  
 States:
 * [States](./JSON-Schema---States)
+* [Errors](./JSON-Schema-Errors)
 
