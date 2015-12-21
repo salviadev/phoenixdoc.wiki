@@ -1,14 +1,16 @@
-String
+Date
+
+* JSON Schema
 ```json
 {
-   "type": "string",
-   "maxLength" : 20,
-   "minLength" : 3
+   "type": "boolean",
 }
 ```
-Email
+
+* Data example
+
 ```json
-{
-   "type": "string",
-   "format" : "email"
-}
+{"isEmpty":true}
+```
+
+[Back to JSON Schema](./JSON-Schema)
