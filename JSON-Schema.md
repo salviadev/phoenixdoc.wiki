@@ -18,7 +18,7 @@ Avanced
 * [Array of Enums](./JSON-Schema-Array-of-Enums)
 
  
-States:
+Controlling UI:
 * [States](./JSON-Schema---States)
 * [Errors](./JSON-Schema-Errors)
 
