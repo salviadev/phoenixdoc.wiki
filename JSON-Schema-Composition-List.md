@@ -11,7 +11,7 @@
 		"Lines": {
 			"type": "array",
 			"items": {
-				"type":"object"
+				"type":"object",
 				"properties": {
 					"id": {
 						"type": "string"
