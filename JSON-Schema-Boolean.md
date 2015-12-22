@@ -6,7 +6,7 @@ Date
    "type": "object",
    "properties": {
       "isEmpty": {
-         "type": "boolean",
+         "type": "boolean"
       }
    }
 }
