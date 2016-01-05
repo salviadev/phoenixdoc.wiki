@@ -7,10 +7,13 @@ Schema :
         {
             "$type": "block",
             "$items": [
-                { "$items": [{ "$bind": "usedBrowsers", $widget: "enums-list" }] }
+                { "$items": [{ "$bind": "usedBrowsers", "$widget": "enums-list" }] }
             ]
         }
     ],
     "$type": "block"
 }
 ```
+
+
+[Back to UX Home](./UX)
