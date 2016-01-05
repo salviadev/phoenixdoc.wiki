@@ -49,6 +49,7 @@ Schema:
 }
 ```
 
+You must use the name `$remove` in order to have an confirmation message.
 
 Form:
 
