@@ -1,10 +1,10 @@
 Type = String
 
-![](https://raw.github.com//salviadev/phoenixdoc/master/images/enum-filtered-1.png)
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/enum-filtered-1.png)
 
 Type = Number
 
-![](https://raw.github.com//salviadev/phoenixdoc/master/images/enum-filtered-2.png)
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/enum-filtered-2.png)
 
 ```javascript
 $(function () {
