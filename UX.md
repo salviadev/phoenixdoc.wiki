@@ -2,7 +2,7 @@ UX by example
 
 * Odata
 
-** [Show an Odata list](Odata List)
+* [Show an Odata list](Odata List)
 
 * Passwords
 
