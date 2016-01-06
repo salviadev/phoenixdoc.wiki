@@ -20,6 +20,17 @@ To turn on the sorting functionality you must set `sorting` property to `true`.
 
 A column is sortable if the underlying field is sortable:
 
+```json
+{
+    "properties": {
+        "firstName": {
+            "title": "First Name",
+            "type": "string"
+            "capabilities": "sortable,filtrable"
+        }
+    }
+}
+
 
 
 [Back to Odata List](./Odata-List)
