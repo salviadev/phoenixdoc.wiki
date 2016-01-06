@@ -22,15 +22,15 @@ A column is sortable if the underlying field is sortable:
 
 ```json
 {
-    "properties": {
-        "firstName": {
-            "title": "First Name",
-            "type": "string"
-            "capabilities": "sortable,filtrable"
-        }
+  "properties": {
+    "firstName": {
+      "title": "First Name",
+      "type": "string",
+      "capabilities": "sortable,filtrable"
     }
+  }
 }
 
-
+```
 
 [Back to Odata List](./Odata-List)
