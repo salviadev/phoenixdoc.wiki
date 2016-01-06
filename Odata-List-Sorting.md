@@ -1,1 +1,1 @@
-[Back toOdata List](./Odata-List)
+[Back to Odata List](./Odata-List)
