@@ -18,4 +18,8 @@ To turn on the sorting functionality you must set `sorting` property to `true`.
 }
 ```
 
+A column is sortable if the underlying field is sortable:
+
+
+
 [Back to Odata List](./Odata-List)
