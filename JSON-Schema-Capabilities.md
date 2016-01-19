@@ -10,7 +10,10 @@ Indexes by example
     ],
     "properties": {
         "id": { "type": "string" },
-        "firstName": { "type": "string" },
+        "firstName": { 
+            "type": "string",
+            "capabilities": "sortable" 
+        },
         "lastName": { "type": "string" },
         "age": { "type": "number", "decimals": 0 },
     }
