@@ -7,15 +7,17 @@ Json schema:
 * [Boolean](./JSON-Schema-Boolean)
 * [Enums](./JSON-Schema---EnumNames)
 
-Primary key && Indexes:
+Primary key, Indexes && Capabilities:
 * [Primary Key](./JSON-Schema-Primary-Key)
 * [Indexes](./JSON-Schema-Indexes)
+* [Capabilities](./JSON-Schema-Capabilities)
 
 Relationships:
 * [Composition Ref](./JSON-Schema-Composition-Ref)
 * [Composition List](./JSON-Schema-Composition-List)
 * [Association List](./JSON-Schema-Association-List)
 * [Association Ref (Lookups)](./JSON-Schema---Lookups)
+
 
 Avanced 
 * [Array of Enums](./JSON-Schema-Array-of-Enums)
