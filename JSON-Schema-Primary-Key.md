@@ -1,0 +1,3 @@
+
+
+"primaryKey": "countryCode,Code,PostalCode"
