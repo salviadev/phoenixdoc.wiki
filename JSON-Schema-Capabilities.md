@@ -1,8 +1,8 @@
 
 
-`sortable` - the field is sortable
-`searchable`  - the field is searchable
-`filtrable`  - the field is filtrable
+* `sortable` - the field is sortable
+* `searchable`  - the field is searchable
+* `filtrable`  - the field is filtrable
 
 
 
