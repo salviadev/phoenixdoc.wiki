@@ -7,6 +7,9 @@ Json schema:
 * [Boolean](./JSON-Schema-Boolean)
 * [Enums](./JSON-Schema---EnumNames)
 
+Primary key && Indexes:
+* [Primary Key](./JSON-Schema-Primary-Key)
+* [Indexes](./JSON-Schema-Indexes)
 
 Relationships:
 * [Composition Ref](./JSON-Schema-Composition-Ref)
