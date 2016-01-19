@@ -1,23 +1,15 @@
 
-
-
+### Primary Key on multiple fields
 
 ```json
 {
-	type: "object",
-        
-"primaryKey": "countryCode,Code,PostalCode"
-	properties: {
-		FirstName: {
-			title: "Prenom",
-			type: "string"
-		},
-		LastName: { type: "string" },
-		Gender: {
-			type: "string",
-			$enumref: "Gender"
-		}
-	}
+        "type": "object",
+        "primaryKey": "firstName,lastName",
+        "properties": {
+            "firstName": { "type": "string" },
+            "lastName": { "type": "string" },
+            "age": { "type": "number", "decimls": 0 },
+        }
 }
 ```
 
