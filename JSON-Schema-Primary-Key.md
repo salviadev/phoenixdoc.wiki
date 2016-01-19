@@ -1,5 +1,5 @@
 
-### Primary Key on multiple fields
+Primary Key on multiple fields
 
 ```json
 {
