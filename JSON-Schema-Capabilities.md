@@ -16,3 +16,5 @@ Indexes by example
     }
 }
 ```
+
+[Back to JSON Schema](./JSON-Schema)
