@@ -9,8 +9,8 @@ Grid Options:
 			"horizontal": false,
 			"vertical": false
 		},
-		"height": auto,
-		"width": auto,
+		"height": "auto",
+		"width": "auto",
 		"sorting": false,
 		"border": false,
 		"selecting": {
