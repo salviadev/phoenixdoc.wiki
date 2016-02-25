@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/Password-field.png)
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/Memo-field.png)
 
 Schema: 
 
@@ -23,16 +23,12 @@ Form:
   "type": "block",
   "$items": [
     {
-      "$bind": "password"
-    },
-    {
-      "$bind": "$$password"
+      "$bind": "options",
+      "$options": {"rows" : 5 }
     }
   ]
 }
 ```
-
-``$$password`` is a hidden  field used to confirm password.
 
 
 [Back to UX Home](./UX)
