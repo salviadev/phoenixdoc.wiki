@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/Memo-field.png)
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/Text-field.png)
 
 Schema: 
 
