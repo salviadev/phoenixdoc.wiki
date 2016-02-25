@@ -6,15 +6,10 @@ Schema:
 {
     "type": "object",
     "properties": {
-        "password": {
-            "title": "Password",
+        "options": {
+            "title": "Options",
             "type": "string",
-            "format": "password"
-        }
-    },
-    "states": {
-        "password": {
-            "isMandatory": true
+            "format": "json"
         }
     }
 }
