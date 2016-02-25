@@ -2,6 +2,7 @@ UX by example
 
 * [Show an Odata list](Odata List)
 * [Show a Password field](Password Field)
+* [Show a Memo field](Text Field)
 * [Change Password Box](Change Password Box)
 * [Filtered enum](Filtered enum)
 * [Multiple selected enums](Multiple-selected-enums)
