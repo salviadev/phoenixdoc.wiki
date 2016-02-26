@@ -10,7 +10,9 @@
 * [Widget Grid](Grid)
 
 ###Layouts
-
+* Structure
+* [Controlling layouts visibility](Controlling-layouts-visibility)
+ 
 ###Forms
 * [Inter-form communication](Inter-form communication)
 
