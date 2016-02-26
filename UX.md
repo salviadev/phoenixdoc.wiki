@@ -1,5 +1,6 @@
-UX by example
+##UX by example
 
+###Widgets
 * [Show an Odata list](Odata List)
 * [Show a Password field](Password Field)
 * [Show a Memo field](Text Field)
@@ -7,6 +8,9 @@ UX by example
 * [Filtered enum](Filtered enum)
 * [Multiple selected enums](Multiple-selected-enums)
 * [Widget Grid](Grid)
+
+###
+
 * [Inter-form communication](Inter-form communication)
 
 [Back to Home](./)
