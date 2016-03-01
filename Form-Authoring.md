@@ -1,4 +1,5 @@
 
+* Authoring in action [Authoring-in-action]
 
 $widget, $widgetOptions
 
