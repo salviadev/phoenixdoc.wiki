@@ -28,4 +28,28 @@ Layout:
     ]
 }
 ```
+
+Schema: 
+```json
+{
+    "type": "object",
+    "properties": {
+        "content": {
+            "type": "string"
+        }
+
+    },
+    "links": {
+        "toggleContentVisible": { "title": "Toggle Content visibility" }
+    }
+
+}
+```
+
+Toggle Content visibility:
+
+```javascript
+  data.$states.content.isHidden = !data.$states.content.isHidden;
+```
+
 [Back to UX Home](./UX)
