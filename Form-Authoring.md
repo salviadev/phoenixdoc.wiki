@@ -1,7 +1,8 @@
 
 * [Authoring in action](./Authoring-in-action)
+* [Authoring hints for JSON schema](./Authoring-hints-for-JSON-schema)
 
-$widget, $widgetOptions
+
 
 [Back to UX Home](./UX)
 
