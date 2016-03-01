@@ -21,4 +21,15 @@ utils.prompt("Enter your favorite browser", 'Firefox', function(value){
 });
 ```
 
+### Alert Box
+
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/alerts/alert.png)
+
+
+```javascript
+utils.alert('My custom title', 'Hello word!', function(){
+  // after alert
+});
+```
+
 [Back to UX Home](./UX)
