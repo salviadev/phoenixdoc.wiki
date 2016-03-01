@@ -19,7 +19,7 @@ Schema :
 } 
 ``` 
 
-Layout :
+Data:
 
 ```json
 {
@@ -33,6 +33,14 @@ Layout :
         }
     ],
     "$type": "block"
+}
+```
+
+Layout :
+
+```json
+{
+    "usedBrowsers": ["moz", "chrome", "safari", "ie"]
 }
 ```
 
