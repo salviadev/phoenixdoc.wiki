@@ -15,6 +15,6 @@
  
 ###Forms
 * [Inter-form communication](Inter-form communication)
-* [Popup Boxes](Pouup-Boxes)
+* [Popup Boxes](Popup-Boxes)
 
 [Back to Home](./)
