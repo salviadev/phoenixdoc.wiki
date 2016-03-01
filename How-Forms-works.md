@@ -23,6 +23,12 @@ Example:
 ```
 
 ### Data
+```json
+{
+    "firstName": "John",
+    "lastName": "Doe"
+}
+```
 ### Layout
 ### Form  
 
