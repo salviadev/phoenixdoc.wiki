@@ -1,5 +1,6 @@
-If you have a multi-form page you can access another  form via the Form Manager:
+You can control the visibility of a layout via  `$bindState`.
 
+Example
 
 Layout: 
 ```json
