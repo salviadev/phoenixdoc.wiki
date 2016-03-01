@@ -1,7 +1,7 @@
 You can control the visibility of a layout via  `$bindState`.
 
 Example
-
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/layouts/visibility.png)
 Layout: 
 ```json
 {
