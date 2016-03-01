@@ -19,7 +19,7 @@ Schema :
 } 
 ``` 
 
-Data:
+Layout :
 
 ```json
 {
@@ -36,11 +36,11 @@ Data:
 }
 ```
 
-Layout :
+Data :
 
 ```json
 {
-    "usedBrowsers": ["moz", "chrome", "safari", "ie"]
+    "usedBrowsers": ["moz", "safari"]
 }
 ```
 
