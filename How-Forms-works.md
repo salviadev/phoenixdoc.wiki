@@ -3,7 +3,7 @@
 
 Json Schema + Layout + Data  -> [PhoenixJs Framework]  -> Form  
 
-### Json Schema   
+### [JSON Schema] (./JSON-Schema) 
 ### Data
 ### Layout
 ### Form  
