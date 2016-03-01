@@ -30,6 +30,17 @@ Example:
 }
 ```
 ### Layout
+
+```json
+{
+    "name": "customer",
+    "$type": "block",
+    "$items": [
+        { "$bind": "firstName" },
+        { "$bind": "lastName" }
+    ]
+}
+```
 ### Form  
 
 [Back to Home](./)
