@@ -2,7 +2,7 @@ If you have a multi-form page you can access another  form via the Form Manager:
 
 
 Layout: 
-```
+```json
 {
     "name": "form",
     "$type": "block",
