@@ -39,4 +39,6 @@ Json Schema + Layout + Data  -> [PhoenixJs Framework]  -> Form
 ```
 ### Form  
 
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/simple.png)
+
 [Back to Home](./)
