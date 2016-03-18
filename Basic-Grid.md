@@ -26,5 +26,7 @@ Grid Options:
 	}
 }
 ```
+Remarques :
+   - Option "pager" : l'option pager est appliquée quand le grid est paginé
 
 [Back to Grid](./Grid)
