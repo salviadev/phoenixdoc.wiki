@@ -18,7 +18,7 @@ Grid Options:
 			"row": false
 		},
         "pager": {
-                "boundaryLinks": true
+             "boundaryLinks": true
         },
 		"headerIsHidden": false,
 		"align": "middle",
