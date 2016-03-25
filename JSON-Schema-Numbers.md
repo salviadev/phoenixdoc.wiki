@@ -1,9 +1,17 @@
 Integer
+// number without decimals
 ```json		
 "Count": {
     "title": "Count",
     "type": "number",
     "decimals": 0
+}
+```
+// integer
+```json	
+"Count": {
+    "title": "Count",
+    "type": "integer"
 }
 ```
 
