@@ -1,5 +1,6 @@
-Integer
-// number without decimals
+**Integer**
+
+Number without decimals
 ```json		
 "Count": {
     "title": "Count",
@@ -7,7 +8,8 @@ Integer
     "decimals": 0
 }
 ```
-// integer
+
+Integer
 ```json	
 "Count": {
     "title": "Count",
@@ -16,7 +18,7 @@ Integer
 ```
 
 
-Money
+**Money**
 ```json		
 "Montant": {
     "title": "Montant",
@@ -25,7 +27,7 @@ Money
 }
 ```
 
-Quantity
+**Quantity**
 ```json
 "Quantity": {
     "title": "Quantity",
