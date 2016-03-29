@@ -5,7 +5,7 @@
         "autoIncrementId": "id",
         "primaryKey": "firstName,lastName",
         "properties": {
-            "id": { "type": "integer", format: "sequence" },
+            "id": { "type": "integer", "format": "sequence" },
             "firstName": { "type": "string" },
             "lastName": { "type": "string" }
         }
