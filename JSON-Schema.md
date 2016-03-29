@@ -8,6 +8,7 @@ Json schema:
 * [Enums](./JSON-Schema---EnumNames)
 
 Primary key, Indexes && Capabilities:
+* [Auto Increment Id](./JSON-Schema-Auto-Increment-Id)
 * [Primary Key](./JSON-Schema-Primary-Key)
 * [Indexes](./JSON-Schema-Indexes)
 * [Capabilities](./JSON-Schema-Capabilities)
