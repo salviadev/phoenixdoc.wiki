@@ -3,6 +3,7 @@ JSON Schema provides a contract for what JSON data is required for a given appli
 Json schema:
 * [Strings](./JSON-Schema-Strings)
 * [Numbers](./JSON-Schema-Numbers)
+* [Binary](./JSON-Schema-Binary)
 * [Dates](./JSON-Schema-Dates)
 * [Boolean](./JSON-Schema-Boolean)
 * [Enums](./JSON-Schema---EnumNames)
