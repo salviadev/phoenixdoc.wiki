@@ -1,6 +1,4 @@
-# Date
-
-## Server Side
+### Server Side
 
 * JSON Schema
 ```json
