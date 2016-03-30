@@ -1,6 +1,6 @@
-# Date
+## Date
 
-## Client Side
+### Client Side
 
 * JSON Schema
 ```json
@@ -16,7 +16,7 @@
 {"date":"1972-06-26"}
 ```
 
-## Server Side
+### Server Side
 
 * JSON Schema
 ```json
