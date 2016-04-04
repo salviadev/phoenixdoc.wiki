@@ -3,7 +3,8 @@
 * JSON Schema
 ```json
 {
-   "type": "stream"
+   "type": "string",
+   "format": "text"
 }
 ```
 
