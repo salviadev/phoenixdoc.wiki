@@ -10,7 +10,7 @@ Integer
 ```
 
 **Double** (A double-precision 64-bit)
-```json		
+```javascript		
 "Montant": {
     "title": "Montant",
     "type": "number",
