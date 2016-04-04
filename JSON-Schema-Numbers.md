@@ -8,6 +8,21 @@ Integer
     "format": "int32" //default value
 }
 ```
+Integer (32 bits)
+```javascript
+"Count": {
+    "title": "Count",
+    "type": "integer"
+}
+```
+
+Integer (16 bits)
+```javascript
+"Count": {
+    "title": "Count",
+    "format": "int16" 
+}
+```
 
 Integer 64 bits
 ```javascript
