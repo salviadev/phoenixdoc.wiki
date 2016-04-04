@@ -5,8 +5,11 @@
 | number  |   | A double-precision 64-bit floating point.|
 | number  | money  | Currency|
 | number  |   | use precision, decimals to DECIMAL(precision, decimals) |
-| string  | int64  | Integer 64 bits|
-| string  | int64  | Integer 64 bits|
+| string  | code  | String used for codes, Default maxLength = 32 |
+| string  |   | Default maxLength = 255 |
+| string  | memo  | Long string Default maxLength = 2000  |
+| string  | date  | Date|
+| string  | date-time  | Date Time|
 
 
 [Back to JSON Schema](./JSON-Schema)
