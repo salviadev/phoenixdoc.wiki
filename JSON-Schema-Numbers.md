@@ -18,26 +18,6 @@ Integer 64 bits
 }
 ```
 
-**Double** (A double-precision 64-bit)
-```javascript		
-"Montant": {
-    "title": "Montant",
-    "type": "number",
-    "format": "double" //default value for type = number 
-}
-```
-
-**Float** (A single-precision 32-bit)
-```javascript
-"Montant": {
-    "title": "Montant",
-    "type": "number",
-    "format": "float"
-}
-```
-
-
-
 
 
 **Money**
@@ -53,11 +33,9 @@ Integer 64 bits
 ```javascript	
 "Rate": {
     "title": "Rate",
-    "type": "number", // string?
-    "divideBy": 0.01, //divideBy or decimals or scale
+    "type": "number",
     "decimals": 2, //divideBy or decimals or scale
-    "scale": 2, //divideBy or decimals or scale
-    "format": "decimal" 
+    "precision": 18
 }
 ```
 
