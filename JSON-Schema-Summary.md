@@ -10,6 +10,7 @@
 | string  | memo  | Long string Default maxLength = 2000  |
 | string  | date  | Date|
 | string  | date-time  | Date Time|
+| string  | stream  | BLOB property|
 
 
 [Back to JSON Schema](./JSON-Schema)
