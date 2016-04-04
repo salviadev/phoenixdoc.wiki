@@ -1,19 +1,20 @@
 **Integer**
 
-Number without decimals
-```json		
+Integer
+```javascript
 "Count": {
     "title": "Count",
-    "type": "number",
-    "decimals": 0
+    "type": "integer",
+    "format": "int32" //default value
 }
 ```
 
-Integer
-```json	
+Integer 64 bits
+```javascript
 "Count": {
     "title": "Count",
-    "type": "integer"
+    "type": "string",
+    "format": "int64" 
 }
 ```
 
