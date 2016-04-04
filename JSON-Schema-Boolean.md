@@ -3,12 +3,7 @@ Date
 * JSON Schema
 ```json
 {
-   "type": "object",
-   "properties": {
-      "isEmpty": {
-         "type": "boolean"
-      }
-   }
+  "type": "boolean"
 }
 ```
 
