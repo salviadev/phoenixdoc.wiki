@@ -49,7 +49,7 @@ Integer 64 bits
 "Rate": {
     "title": "Rate",
     "type": "number",
-    "decimals": 2, //divideBy or decimals or scale
+    "decimals": 2, //scale
     "precision": 18
 }
 ```
