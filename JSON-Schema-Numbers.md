@@ -9,6 +9,25 @@ Integer
 }
 ```
 
+**Double** (A double-precision 64-bit)
+```json		
+"Montant": {
+    "title": "Montant",
+    "type": "number",
+    "format": "double" //default value for type = number 
+}
+```
+
+**Float** (A single-precision 32-bit)
+```javascript
+"Montant": {
+    "title": "Montant",
+    "type": "number",
+    "format": "float"
+}
+```
+
+
 Integer 64 bits
 ```javascript
 "Count": {
