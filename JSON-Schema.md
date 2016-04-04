@@ -1,6 +1,7 @@
 JSON Schema provides a contract for what JSON data is required for a given application and how to interact with it.
 
 Json schema:
+* [Sumary](./JSON-Schema-Summary)
 * [Strings](./JSON-Schema-Strings)
 * [Long Strings](./JSON-Schema-Long-Strings)
 * [Numbers](./JSON-Schema-Numbers)
