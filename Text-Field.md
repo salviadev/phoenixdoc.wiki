@@ -1,5 +1,5 @@
 
-To show a field as a textarea you have to specify in schema `type: "string"` and `format: "text"` or `format: "json"`.    
+To show a field as a textarea you have to specify in schema `type: "string"` and `format: "text"` or `format: "memo"`.    
  
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/Text-field.png)
