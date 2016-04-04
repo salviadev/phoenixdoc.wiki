@@ -9,6 +9,15 @@ Integer
 }
 ```
 
+Integer 64 bits
+```javascript
+"Count": {
+    "title": "Count",
+    "type": "string",
+    "format": "int64" 
+}
+```
+
 **Double** (A double-precision 64-bit)
 ```javascript		
 "Montant": {
@@ -28,14 +37,7 @@ Integer
 ```
 
 
-Integer 64 bits
-```javascript
-"Count": {
-    "title": "Count",
-    "type": "string",
-    "format": "int64" 
-}
-```
+
 
 
 **Money**
