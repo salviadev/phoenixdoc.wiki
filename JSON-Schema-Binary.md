@@ -4,7 +4,7 @@
 ```json
 {
    "type": "string",
-   "format": "memo"
+   "format": "stream"
 }
 ```
 
