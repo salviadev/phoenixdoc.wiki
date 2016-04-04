@@ -1,11 +1,28 @@
 String
 ```json
 {
+   "type": "string"
+}
+```
+
+Codes: used for codes 
+```json
+{
+   "type": "string",
+   "format" : "code"
+}
+```
+
+String with constraiints
+```json
+{
    "type": "string",
    "maxLength" : 20,
    "minLength" : 3
 }
 ```
+
+
 Email
 ```json
 {
@@ -13,6 +30,7 @@ Email
    "format" : "email"
 }
 ```
+
 Password
 ```json
 {
