@@ -39,11 +39,23 @@ Integer 64 bits
 
 
 **Money**
-```json		
+```javascript	
 "Montant": {
     "title": "Montant",
     "type": "number",
-    "format": "money"
+    "format": "money" //use lang settings
+}
+```
+
+**Decimals**
+```javascript	
+"Rate": {
+    "title": "Rate",
+    "type": "number", // string?
+    "divideBy": 0.01, //divideBy or decimals or scale
+    "decimals": 2, //divideBy or decimals or scale
+    "scale": 2, //divideBy or decimals or scale
+    "format": "decimal" 
 }
 ```
 
