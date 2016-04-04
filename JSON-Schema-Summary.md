@@ -9,7 +9,6 @@
 | string  | code  | String used for codes, Default maxLength = 32 |
 | string  | memo  | Long string Default maxLength = 2000/4000  |
 | string  | date  | Date|
-| string  | date  | Date|
 | string  | date-time  | Date Time|
 | string  | stream  | BLOB property|
 
