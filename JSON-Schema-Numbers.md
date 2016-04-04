@@ -44,7 +44,7 @@ Integer 64 bits
 }
 ```
 
-**Decimals**
+**Decimal**
 ```javascript	
 "Rate": {
     "title": "Rate",
