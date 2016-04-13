@@ -21,7 +21,7 @@ Mode insert:
 
 Mode insert/update: 
 
-`curl -v -F file=@SpoCommune.json -X POST "http://localhost:7000/sms/upload/SpoCommune?tenantId=1`
+`curl -v -F file=@SpoCommune.json -X POST "http://localhost:7000/sms/api/upload/SpoCommune?tenantId=1`
 
 ## Upload binary property
 `curl -v -F file=@john.smith.jpg -X POST "http://localhost:7000/data/sms/odata/SPO_IMAGES(img='john.smith.jpg')/photo?tenantId=1"`
