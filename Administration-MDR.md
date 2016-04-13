@@ -13,4 +13,19 @@ Todo:  structure of config.json file
 ### Remove  a json schema:
 `curl -X DELETE  "http://localhost:7000/sms/odata/$entities('SpoCommune')"`
  
+## Import Data
+
+Mode insert: 
+
+'curl -v -F file=@SpoCommune.json -X POST "http://localhost:7000/sms/upload/SpoCommune?truncate=true&tenantId=1'
+
+Mode insert/update: 
+
+'curl -v -F file=@SpoCommune.json -X POST "http://localhost:7000/sms/upload/SpoCommune?tenantId=1'
+
+
+
+
+
+
 [Back to MDR](./MDR)
