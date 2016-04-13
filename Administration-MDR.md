@@ -13,3 +13,4 @@ Todo:  structure of config.json file
 ### Remove  a json schema:
 `curl -X DELETE  "http://localhost:7000/sms/odata/$entities('SpoCommune')"`
  
+[Back to MDR](./MDR)
