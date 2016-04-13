@@ -17,11 +17,11 @@ Todo:  structure of config.json file
 
 Mode insert: 
 
-'curl -v -F file=@SpoCommune.json -X POST "http://localhost:7000/sms/upload/SpoCommune?truncate=true&tenantId=1'
+`curl -v -F file=@SpoCommune.json -X POST "http://localhost:7000/sms/upload/SpoCommune?truncate=true&tenantId=1`
 
 Mode insert/update: 
 
-'curl -v -F file=@SpoCommune.json -X POST "http://localhost:7000/sms/upload/SpoCommune?tenantId=1'
+`curl -v -F file=@SpoCommune.json -X POST "http://localhost:7000/sms/upload/SpoCommune?tenantId=1`
 
 
 
