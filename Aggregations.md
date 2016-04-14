@@ -1,4 +1,4 @@
-## Aggregations `aggregate`, `groupby`, `having` by example
+## Aggregations by example
 
 Structure:
  
