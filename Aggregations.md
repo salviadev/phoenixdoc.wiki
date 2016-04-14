@@ -11,9 +11,10 @@ Structure table Operations:
 {"lib":"Résidence Concordia II","commune":"BREMEIL","dtDebut":"2010-05-01","fpParLogt":36133.18},
 {"lib":"Concordia III","commune":"BREMEIL","dtDebut":"2010-05-01","fpParLogt":36133.18}
 ]}
-
 ```
 
-`select count(*)  as count from SpoOperation`
 
-`http://localhost:7000/sms/odata/SpoOperation?tenantId=1&$aggregate=count() as count`
+```
+select count(*) as count from SpoOperation
+http://localhost:7000/sms/odata/SpoOperation?tenantId=1&$aggregate=count() as count
+```
