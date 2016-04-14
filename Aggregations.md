@@ -43,9 +43,8 @@ http://localhost:7000/sms/odata/SpoOperation?tenantId=1&aggregate=$sum(fpParLogt
 ```
 ```json
 {"value":[
-  {"count":1,"commune":"BORDEAUX"},
-  {"count":2,"commune":"BREMEIL"},
-  {"count":1,"commune":"SAINT NICOLAS"}
+  {"fpParCommune":54343.09,"commune":"SAINT NICOLAS"},
+  {"fpParCommune":72266.36,"commune":"BREMEIL"}
 ]}
 ```
 
