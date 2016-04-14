@@ -13,3 +13,6 @@ Structure table Operations:
 ]}
 
 ```
+
+`select count(*)  as count from SpoOperation`
+`http://localhost:7000/sms/odata/SpoOperation?tenantId=1&$aggregate=count() as count`
