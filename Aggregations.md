@@ -36,3 +36,17 @@ http://localhost:7000/sms/odata/SpoOperation?tenantId=1&aggregate=$count() as co
 ```
 
 ### `having`
+
+```
+select sum(fpParLogt) as fpParCommune, commune from SpoOperation groupby commune
+http://localhost:7000/sms/odata/SpoOperation?tenantId=1&aggregate=$sum(fpParLogt) as fpParCommune&groupby=commune&having=fpParCommune gt 12000
+```
+```json
+{"value":[
+  {"count":1,"commune":"BORDEAUX"},
+  {"count":2,"commune":"BREMEIL"},
+  {"count":1,"commune":"SAINT NICOLAS"}
+]}
+```
+
+[Back to MDR](./MDR)
