@@ -21,3 +21,15 @@ http://localhost:7000/sms/odata/SpoOperation?tenantId=1&aggregate=$count() as co
 ```json
 {"value":[{"count":4}]}
 ```
+
+```
+select count(*) as count, commune from SpoOperation groupby commune
+http://localhost:7000/sms/odata/SpoOperation?tenantId=1&aggregate=$count() as count&groupby=commune
+```
+```json
+{"value":[
+  {"count":1,"commune":"BORDEAUX"},
+  {"count":2,"commune":"BREMEIL"},
+  {"count":1,"commune":"SAINT NICOLAS"}
+]}
+```
