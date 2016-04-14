@@ -1,6 +1,6 @@
-## Aggregations `aggregate`, `groupby`, `having`
+## Aggregations `aggregate`, `groupby`, `having` by example
 
-Structure table Operations:
+Structure:
  
 `http://localhost:7000/sms/odata/SpoOperation?tenantId=1&$select=lib,commune,dtDebut,fpParLogt`
 
@@ -12,7 +12,7 @@ Structure table Operations:
 {"lib":"Concordia III","commune":"BREMEIL","dtDebut":"2010-05-01","fpParLogt":36133.18}
 ]}
 ```
-
+### `aggregate`
 
 ```
 select count(*) as count from SpoOperation
@@ -22,6 +22,7 @@ http://localhost:7000/sms/odata/SpoOperation?tenantId=1&aggregate=$count() as co
 {"value":[{"count":4}]}
 ```
 
+### `groupby`
 ```
 select count(*) as count, commune from SpoOperation groupby commune
 http://localhost:7000/sms/odata/SpoOperation?tenantId=1&aggregate=$count() as count&groupby=commune
@@ -33,3 +34,5 @@ http://localhost:7000/sms/odata/SpoOperation?tenantId=1&aggregate=$count() as co
   {"count":1,"commune":"SAINT NICOLAS"}
 ]}
 ```
+
+### `having`
