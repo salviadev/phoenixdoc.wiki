@@ -29,4 +29,23 @@ Grid Options:
 Remarques :
    - Option "pager" : l'option pager est appliquée quand le grid est paginé
 
+Columns Options:
+
+```javascript
+{
+	"$bind": "Courbes",
+	"$widget": "basicgrid",
+	"columns": [
+            { 
+               "$bind": "name",
+               "options": {
+                    "title": "name", // default value schema.title,
+                    "width" : "30%", // default undefined  
+                    "minWidth": "10px", // default undefined
+                    "align": "center" //left/right/center -  default left
+                } 
+            }
+        ]
+}
+```
 [Back to Grid](./Grid)
