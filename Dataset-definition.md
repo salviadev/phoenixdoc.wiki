@@ -1,4 +1,4 @@
-Each widget can have one or more datasets: 
+Each module can have one or more datasets: 
 
 
 ```javascript
