@@ -1,6 +1,6 @@
 ##UX by example
 
-###Widgets
+###Form Widgets
 * [Show an Odata list](Odata List)
 * [Show a Password field](Password Field)
 * [Show a Memo field](Text Field)
@@ -17,6 +17,7 @@
 * [Inter-form communication](Inter-form communication)
 * [Popup Boxes](Popup-Boxes)
 * [Authoring](Form-Authoring)
+
 
 ###Modules
 * [Dataset definition](Dataset-definition)
