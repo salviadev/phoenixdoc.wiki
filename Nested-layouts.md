@@ -21,5 +21,6 @@ Example:
 
 Using authoring:
 
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/nested/authoring_nested_layouts.png)
 
 [Back to UX Home](./UX)
