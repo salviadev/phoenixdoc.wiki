@@ -1,7 +1,7 @@
-Nested layouts allow you to create a stack of layouts. 
+Nested layouts allow you to create a stack of layouts. Use **`$ref`** link to nested resource.
 
 Example: 
-```
+```javascript
 {
 	"name": "master",
 	"$type": "block",
