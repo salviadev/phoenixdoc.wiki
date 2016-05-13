@@ -12,11 +12,13 @@
 ###Layouts
 * Structure
 * [Controlling layouts visibility](Controlling-layouts-visibility)
+* [Nested layouts](Nested-layouts)
  
 ###Forms
 * [Inter-form communication](Inter-form communication)
 * [Popup Boxes](Popup-Boxes)
 * [Authoring](Form-Authoring)
+* [Nested Forms](Nested-Forms)
 
 
 ###Modules
