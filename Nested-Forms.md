@@ -13,6 +13,6 @@ Use **`$ref`** and **`$refProperty`**  to link to a nested form.
 
 Using a subform to modify a line:
 
-  
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/nested/authring-grid-detail.png)
 
 [Back to UX Home](./UX)
