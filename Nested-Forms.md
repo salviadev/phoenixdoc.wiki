@@ -13,6 +13,25 @@ Use **`$ref`** and **`$refProperty`**  to link to a nested form.
 
 Using a subform to modify a line:
 
+```javascript
+{
+  "$bind": "typologie",
+  "$widget": "basicgrid",
+  "options": {
+    "columns": [/* */], 
+    "layouts": {
+      "edit": "edit-typo" //form used to modify a line 
+      
+    },
+    "rows": {
+      "detail": {
+        "layout": "edit"
+      }
+    }
+  }
+}
+```
+
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/nested/authring-grid-detail.png)
 
 [Back to UX Home](./UX)
