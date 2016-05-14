@@ -1,4 +1,4 @@
-A nested form is a form that is inserted in another form. You can think of the subform as a reusable view.
+A nested form is a form that is inserted in another form. You can think  the subform as a reusable view.
 
 
 Examples of using the subforms
