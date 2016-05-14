@@ -9,6 +9,14 @@ Examples of using the subforms
 
 Use **`$ref`** and **`$refProperty`**  to link to a nested form.
 
+```javascript
+{
+  // using "address-form" subform to edit property "billAddress"
+  "$ref": "address-form",  
+  "$refProperty": "billAddress" 
+}
+```
+
 ### Embedding a form in a control
 
 Using a subform to modify a line:
