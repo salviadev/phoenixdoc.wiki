@@ -11,4 +11,8 @@ Use **`$ref`** and **`$refProperty`**  to link to a nested form.
 
 ### Embedding a form in a control
 
+Using a subform to modify a line:
+
+  
+
 [Back to UX Home](./UX)
