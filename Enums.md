@@ -43,7 +43,7 @@ namespace Phoenix {
 
 The 'codif' enum manager will  load enum and enumNames : 
  
-`/fp1/odata/Fp1Codif?$filter=categorie eq 'Status'&$orderby=categorie,ordre`
+`GET /fp1/odata/Fp1Codif?$filter=categorie eq 'Status'&$orderby=categorie,ordre`
 
 
 
