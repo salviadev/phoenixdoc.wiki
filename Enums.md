@@ -1,5 +1,4 @@
 ### Embedded enums
-### Loading enums using an EnumManager
 
 ```javascript
 {
@@ -11,7 +10,23 @@
       } 
   }  
 }
-
 ```
+
+### Loading enums using an EnumManager
+
+```javascript
+{
+  "$properties": {
+      "status": {
+          "$type" : "string",
+          "$enumref" : "Status.codif" 
+      } 
+  }  
+}
+```
+
+
+
+
 
 [Back to UX Home](./UX)
