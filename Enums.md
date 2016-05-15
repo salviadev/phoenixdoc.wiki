@@ -14,6 +14,7 @@
 
 ### Loading enums using an EnumManager
 
+
 ```javascript
 {
   "$properties": {
@@ -24,6 +25,22 @@
   }  
 }
 ```
+
+Register an Odata Enum Manager:
+
+```javascript
+namespace Phoenix {
+  export module fp1{
+    var
+      _data = data,
+      _su = Observable.SchemaUtils;
+    var em = new _data.OdataEnumManager('fp1', 'Fp1Codif', "categorie", 'code', 'lib', 'ordre');
+    _su.registerEnumManager('codif', em);
+  }
+}
+ 
+```
+
 
 
 
