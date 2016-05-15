@@ -5,6 +5,7 @@
 {
   "$properties": {
       "status": {
+          "$type" : "string",
           "enum" : ["ok", "error", "warning"],
           "enumNames" : ["Ok", "Error", "Warning"]
       } 
