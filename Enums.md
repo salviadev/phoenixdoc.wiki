@@ -41,6 +41,10 @@ namespace Phoenix {
  
 ```
 
+The 'codif' enum manager will  load enum and enumNames : 
+ 
+`/fp1/odata/Fp1Codif?$top=1000&$filter=categorie eq 'Status'&$orderby=categorie,ordre`
+
 
 
 
