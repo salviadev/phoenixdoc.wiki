@@ -4,19 +4,6 @@ Schema:
 ```json
 {
     "type": "object",
-    "datasources": {
-        "users": {
-            "$main": true,
-            "$type": "odata",
-            "$method": "GET",
-            "$params": {
-                "$entity": "Users",
-                "$module": "admin",
-                "$top": 10,
-                "$orderby": "firstName,lastName"
-            }
-        }
-    },
     "properties": {
         "documents": {
             "type": "array",
@@ -56,6 +43,19 @@ Form:
 ```javascript
 {
     "type": "block",
+    "datasets": {
+        "users": {
+            "$main": true,
+            "$type": "odata",
+            "$method": "GET",
+            "$params": {
+                "$entity": "Users",
+                "$module": "admin",
+                "$top": 10,
+                "$orderby": "firstName,lastName"
+            }
+        }
+    },
     "$items": [
         {
             "$bind": "documents",
