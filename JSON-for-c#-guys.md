@@ -36,4 +36,16 @@ In c#
 
 In Javascript: 
 
+```javascript
+var user = { 
+  firstName: "John", 
+  lastName: "Doe", 
+  age: 40, 
+  groups: [
+    {code: "admin", title: "Administrators"}, 
+    {code: "guest", title: "Guests"}
+  ]
+}
+```
+
 [Back to Home](./)
