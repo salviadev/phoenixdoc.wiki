@@ -40,6 +40,9 @@ Form
 }
 
 ```
+
+Meta (schema) :
+
 ```json
 {
     "type": "object",
