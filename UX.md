@@ -8,7 +8,7 @@
 * [Enums](Enums)
 * [Filtered enum](Filtered enum)
 * [Multiple selected enums](Multiple-selected-enums)
-* [Widget Grid](Grid)
+* [Grid control](Grid)
 
 ###Layouts
 * Structure
