@@ -34,9 +34,10 @@ In c#
     }
 ```
 
-In Javascript: 
+In Javascript (JSON): 
 
 ```javascript
+//no need to define classes
 var user = { 
   firstName: "John", 
   lastName: "Doe", 
