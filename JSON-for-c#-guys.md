@@ -48,4 +48,27 @@ var user = {
 }
 ```
 
+Json schema: 
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "firstName": { "type": "string"},
+    "lastName":{ "type": "string"},
+    "age": { "type": "integer"},
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": { "type": "string"},
+          "title": { "type": "string"}
+        }
+      }
+    }
+  }
+}
+```
+
 [Back to Home](./)
