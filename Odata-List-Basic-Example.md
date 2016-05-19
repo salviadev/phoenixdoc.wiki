@@ -1,38 +1,13 @@
 Schema: 
 
-```json
-{
-    "type": "object",
-    "properties": {
-        "documents": {
-            "type": "array",
-            "$reference": "users",
-            "items": {
-                "type": "object",
-                "properties": {
-                    "firstName": {
-                        "title": "First Name",
-                        "type": "string"
-                    },
-                    "lastName": {
-                        "title": "Last Name",
-                        "type": "string"
-                    }
-                }
-            }
-        }
-    }
-}
-```
 
-
-Form:
-
-```json
+Form
+```javascript
 {
   "type": "block",
-    "datasources": {
-        "users": {
+    "datasets": {
+        //Dataset odata
+        "users": {   
             "$main": true,
             "$type": "odata",
             "$method": "GET",
@@ -65,5 +40,30 @@ Form:
 }
 
 ```
+```json
+{
+    "type": "object",
+    "properties": {
+        "documents": {
+            "type": "array",
+            "$reference": "users",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "firstName": {
+                        "title": "First Name",
+                        "type": "string"
+                    },
+                    "lastName": {
+                        "title": "Last Name",
+                        "type": "string"
+                    }
+                }
+            }
+        }
+    }
+}
+```
+
 
 [Back to Odata List](./Odata-List)
