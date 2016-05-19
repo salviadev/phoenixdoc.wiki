@@ -1,5 +1,5 @@
 ```c#
-public class Group
+    public class Group
     {
         public string code { get; set; }
         public string title { get; set; }
