@@ -16,11 +16,12 @@
 * [Nested layouts](Nested-layouts)
  
 ###Forms
+* [Widget Form](Widget-Form)
 * [Inter-form communication](Inter-form communication)
 * [Popup Boxes](Popup-Boxes)
 * [Authoring](Form-Authoring)
 * [Nested Forms](Nested-Forms)
-* [Widget Form](Widget-Form)
+
 
 
 ###Modules
