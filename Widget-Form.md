@@ -18,7 +18,7 @@ In the folder `src/{module}/ui/forms/meta` add a json file by example `user.json
         },
         "fullName": {
             "type": "string",
-            "title": "First Name"
+            "title": "Full Name"
         }
 
     }
@@ -54,7 +54,7 @@ In the folder `src/{module}/widgets` add a typesctipt file file by example `user
 /// <reference path="../../../public/libs/phoenix-cli/dist/phoenix.d.ts" />
 /// <reference path="../../../public/libs/phoenix-cli/typings/browser.d.ts" />
 namespace Phoenix {
-    export module myModume {
+    export module myModule {
         let  _customData = customData;
         
         class UserFormController extends ui.FormController {
@@ -62,7 +62,7 @@ namespace Phoenix {
                 let fn = [];
                 if (model.firstName) fn.push(model.firstName);
                 if (model.lastName) fn.push(model.lastName.toUpperCase());
-                model.lastName = fn.join(' ');
+                model.fullName = fn.join(' ');
             }
             //called on firstName changed
             onFirstName(action, model, form) {
@@ -85,7 +85,6 @@ namespace Phoenix {
         _customData.register('myapp.mymodule.user.controller', new UserFormController());
     }
 }
-
 ```
 
 ### Adding the form into a page
