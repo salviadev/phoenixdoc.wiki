@@ -8,7 +8,22 @@ In the folder `src/{module}/ui/forms/meta` add a json file by example `user.json
 
 In the folder `src/{module}/ui/forms` add a json file by example `user.json` : 
 
+```json
+{
+    "type": "object",
+    "properties": {
+        "lastName": {
+            "type": "string",
+            "title": "Last Name"
+        },
+        "firstName": {
+            "type": "string",
+            "title": "First Name"
+        }
+    }
+}
 
+```
 
 ### Code source 
 
