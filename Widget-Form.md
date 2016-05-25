@@ -91,7 +91,7 @@ namespace Phoenix {
 
 * Navigate to the page
 * Enter in mode authoring
-* Drag and drop a "form" widget  in the page
+* Drag and drop the "form" widget  in the page
 * Configure the widget  (name, meta and controller)
 
 
