@@ -95,7 +95,7 @@ namespace Phoenix {
 * Configure the widget  (name, meta and controller)
 
 
-```
+```json
 {
   "form": {
     "name": "user",
