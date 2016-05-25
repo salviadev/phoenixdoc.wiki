@@ -6,8 +6,6 @@ In the folder `src/{module}/ui/forms/meta` add a json file by example `user.json
  
 ### Create the Form 
 
-In the folder `src/{module}/ui/forms` add a json file by example `user.json` : 
-
 ```json
 {
     "type": "object",
@@ -19,10 +17,31 @@ In the folder `src/{module}/ui/forms` add a json file by example `user.json` :
         "firstName": {
             "type": "string",
             "title": "First Name"
+        },
+        "fullName": {
+            "type": "string",
+            "title": "First Name"
         }
+
     }
 }
 
+```
+
+In the folder `src/{module}/ui/forms` add a json file by example `user.json` : 
+
+
+```json
+{
+    "name": "user",
+    "form": "true",
+    "$type": "block",
+    "$items": [
+        { "$bind": "firstName" },
+        { "$bind": "lastName" },
+        { "$bind": "fullName" }
+    ]
+}
 ```
 
 ### Code source 
