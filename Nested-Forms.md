@@ -11,7 +11,7 @@ Use **`$ref`** and **`$refProperty`**  to link to a nested form.
 
 ```javascript
 {
-  // using "address-form" subform to edit property "billAddress"
+  // using "address-form" subform to show property "billAddress"
   "$ref": "address-form",  
   "$refProperty": "billAddress" 
 }
