@@ -87,7 +87,7 @@ namespace Phoenix {
 }
 ```
 
-### Adding the form into a page
+### Add the form into a page
 
 * Navigate to the page
 * Enter in mode authoring
