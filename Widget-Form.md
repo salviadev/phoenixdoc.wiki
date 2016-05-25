@@ -82,6 +82,7 @@ namespace Phoenix {
                 this.updateFullName(model);
             }
         };
+        // register controller 
         _customData.register('myapp.mymodule.user.controller', new UserFormController());
     }
 }
