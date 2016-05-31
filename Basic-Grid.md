@@ -9,6 +9,7 @@ Grid Options:
 			"horizontal": false,
 			"vertical": false
 		},
+                "editing": false,
 		"height": "auto",
 		"width": "auto",
 		"sorting": false,
