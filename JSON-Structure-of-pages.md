@@ -95,7 +95,7 @@
 
 ```
 
-## ******* - ********
+## ******* Résumé ********
 
 * name : nom de la page => name: "pagename"
 * $title : Titre de la page => $title: "Ma page"
@@ -106,5 +106,46 @@
 * $colSize : largeur d'une colonne en 12 (voir grid de bootstrap) sans tenir compte de taille d'écran => "$colSize": 6
 * $customColSize: largeur d'une colonne en fonction de différentes tailles d'écran col-lg-x col-md-x col-sm-x col-xs-x (voir grid de bootstrap). Pour aller plus loin que $colSize
 
+```json
+{
+            "name": "pagename",
+            "$title": "Ma page",
+            "$theme": "mapage",
+            "$type": "block",
+            "$menus": {
+                 "left": "mapage"
+            },
+            "$items": [
+                {
+                    "$type": "block",
+                    "$items": []
+                },
+                {
+                    "$type":"row",
+                    "$items": [
+                        {
+                            "$items": [],
+                            "$colSize": 12,
+                            "$customColSize": "col-md-4 col-sm-6"
+                        }, 
+                        {
+                            "$items": [],
+                            "$colSize": 12,
+                            "$customColSize": "col-md-4 col-sm-6"
+                        }, 
+                        {
+                            
+                        }
+                ]
+                },
+                {
+                    "$type": "block" 
+                },
+                {
+                    
+                }
+            ]
+        }
+```
 
 
