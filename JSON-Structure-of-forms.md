@@ -19,6 +19,8 @@
 
 ## Block dans une form
 
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/container-block.png)
+
 ```json
 
 {
@@ -57,6 +59,8 @@
 
 ## Row (block de type colonne) dans une form
 
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/container-row.png)
+
 ```json
 
 {
@@ -92,6 +96,10 @@
 * $inline: correspond au css display positionné en inline dans une colonne, appliqué sur le contenu => $inline : true
 
 ## Ajout de contrôles ou widgets dans une form
+
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/controls.png)
+
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/controls-x.png)
 
 ```json
 
@@ -140,6 +148,8 @@
 * options: définir des options appliquées au composant utilisé (il y a des options générales ou spécifiques aux composants) => options: {horizontal: true}
 
 ## ******* Résumé ********
+
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/form.png)
 
 ```json
 
