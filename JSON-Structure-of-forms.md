@@ -19,7 +19,7 @@
 
 ## Block dans une form
 
-![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/container-block.png)
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/container-block.PNG)
 
 ```json
 
@@ -59,7 +59,7 @@
 
 ## Row (block de type colonne) dans une form
 
-![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/container-row.png)
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/container-row.PNG)
 
 ```json
 
