@@ -22,3 +22,32 @@
    }
 
 ```
+## Block dans une page
+* $type : type de conteneur : block (simple) => $type: "block"
+* $items : contenu du conteneur => $items: [{}, {}]
+
+```json
+{
+            "name": "pagename",
+            "$title": "Ma page",
+            "$theme": "mapage",
+            "$type": "block",
+            "$menus": {
+                 "left": "mapage"
+            },
+            "$items": [
+                {
+                    "$type": "block",
+                    "$items": []
+                },
+                },
+                {
+                    "$type": "block" 
+                },
+                {
+                    
+                }
+            ]
+        }
+
+```
