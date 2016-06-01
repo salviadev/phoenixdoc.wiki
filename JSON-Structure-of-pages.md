@@ -10,18 +10,17 @@
 * $items : contenu du type de conteneur choisi (block ou row) => $items: [{}, {}]
 
 ```json
-   {
-            "name": "pagename",
-            "$title": "Ma page",
-            "$theme": "mapage",
-            "$type": "block",
-            "$menus": {
-                 "left": "menuname"
-            },
-            "$items": [
-                
-            ]
-   }
+   
+{
+    "name": "pagename",
+    "$title": "Ma page",
+    "$theme": "mapage",
+    "$type": "block",
+    "$menus": {
+        "left": "menuname"
+    },
+    "$items": []
+}
 
 ```
 ## Block dans une page
@@ -31,26 +30,24 @@
 
 ```json
 {
-            "name": "pagename",
-            "$title": "Ma page",
-            "$theme": "mapage",
+    "name": "pagename",
+    "$title": "Ma page",
+    "$theme": "mapage",
+    "$type": "block",
+    "$menus": {
+        "left": "mapage"
+    },
+    "$items": [
+        {
             "$type": "block",
-            "$menus": {
-                 "left": "mapage"
-            },
-            "$items": [
-                {
-                    "$type": "block",
-                    "$items": []
-                },
-                {
-                    "$type": "block" 
-                },
-                {
-                    
-                }
-            ]
-        }
+            "$items": []
+        },
+        {
+            "$type": "block"
+        },
+        {}
+    ]
+}
 
 ```
 
@@ -64,34 +61,32 @@
 ```json
 
 {
-            "name": "pagename",
-            "$title": "Ma page",
-            "$theme": "mapage",
-            "$type": "block",
-            "$menus": {
-                 "left": "mapage"
-            },
+    "name": "pagename",
+    "$title": "Ma page",
+    "$theme": "mapage",
+    "$type": "block",
+    "$menus": {
+        "left": "mapage"
+    },
+    "$items": [
+        {
+            "$type": "row",
             "$items": [
                 {
-                    "$type":"row",
-                    "$items": [
-                        {
-                            "$items": [],
-                            "$colSize": 12,
-                            "$customColSize": "col-md-4 col-sm-6"
-                        }, 
-                        {
-                            "$items": [],
-                            "$colSize": 12,
-                            "$customColSize": "col-md-4 col-sm-6"
-                        }, 
-                        {
-                            
-                        }
-                     ]
-                }
+                    "$items": [],
+                    "$colSize": 12,
+                    "$customColSize": "col-md-4 col-sm-6"
+                },
+                {
+                    "$items": [],
+                    "$colSize": 12,
+                    "$customColSize": "col-md-4 col-sm-6"
+                },
+                {}
             ]
         }
+    ]
+}
 
 ```
 
@@ -108,44 +103,40 @@
 
 ```json
 {
-            "name": "pagename",
-            "$title": "Ma page",
-            "$theme": "mapage",
+    "name": "pagename",
+    "$title": "Ma page",
+    "$theme": "mapage",
+    "$type": "block",
+    "$menus": {
+        "left": "mapage"
+    },
+    "$items": [
+        {
             "$type": "block",
-            "$menus": {
-                 "left": "mapage"
-            },
+            "$items": []
+        },
+        {
+            "$type": "row",
             "$items": [
                 {
-                    "$type": "block",
-                    "$items": []
+                    "$items": [],
+                    "$colSize": 12,
+                    "$customColSize": "col-md-4 col-sm-6"
                 },
                 {
-                    "$type":"row",
-                    "$items": [
-                        {
-                            "$items": [],
-                            "$colSize": 12,
-                            "$customColSize": "col-md-4 col-sm-6"
-                        }, 
-                        {
-                            "$items": [],
-                            "$colSize": 12,
-                            "$customColSize": "col-md-4 col-sm-6"
-                        }, 
-                        {
-                            
-                        }
-                ]
+                    "$items": [],
+                    "$colSize": 12,
+                    "$customColSize": "col-md-4 col-sm-6"
                 },
-                {
-                    "$type": "block" 
-                },
-                {
-                    
-                }
+                {}
             ]
-        }
+        },
+        {
+            "$type": "block"
+        },
+        {}
+    ]
+}
 ```
 
 
