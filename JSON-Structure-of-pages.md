@@ -6,3 +6,19 @@
 * $menus: déclarer les menus à intégrer dans la page (left : menu gauche) => $menus: { "left": "menuname"}
 * $type : type de conteneur : block (simple) ou row (en colonne) => $type: "block"
 * $items : contenu du type de conteneur choisi (block ou row) => $items: [{}, {}]
+
+```json
+   {
+            "name": "pagename",
+            "$title": "Ma page",
+            "$theme": "mapage",
+            "$type": "block",
+            "$menus": {
+                 "left": "menuname"
+            },
+            "$items": [
+                
+            ]
+   }
+
+```
