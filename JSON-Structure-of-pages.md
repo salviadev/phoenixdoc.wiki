@@ -26,6 +26,8 @@
 
 ## Block dans une page
 
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/layouts/container-block.png)
+
 ```json
 {
     "name": "pagename",
@@ -53,6 +55,8 @@
 * $items : contenu du conteneur => $items: [{}, {}]
 
 ## Row (block de type colonne) dans une page
+
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/layouts/container-row.png)
 
 ```json
 
@@ -92,6 +96,8 @@
 * $customColSize: largeur d'une colonne en fonction de différentes tailles d'écran col-lg-x col-md-x col-sm-x col-xs-x (voir grid de bootstrap). Pour aller plus loin que $colSize
 
 ## ******* Résumé ********
+
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/layouts/page.png)
 
 ```json
 {
