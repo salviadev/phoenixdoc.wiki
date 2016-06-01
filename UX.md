@@ -11,7 +11,7 @@
 * [Grid control](Grid)
 
 ###Layouts
-* Structure(JSON-Structure-of-layouts)
+* [Structure](JSON-Structure-of-layouts)
 * [Controlling layouts visibility](Controlling-layouts-visibility)
 * [Nested layouts](Nested-layouts)
  
