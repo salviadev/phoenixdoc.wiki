@@ -1,6 +1,6 @@
 # Description de page
 
-## Une page sans contenu
+## Page
 
 ```json
    
