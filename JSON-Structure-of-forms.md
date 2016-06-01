@@ -49,9 +49,9 @@
 * $type : type de conteneur : block (simple) => $type: "block"
 * $items : contenu du conteneur => $items: [{}, {}]
 * $title : Titre d'une block => $title: {value: "Le titre", size: 4, style: "maclass"}
-* * value : le titre => value: "Mon titre"
-* * size : niveau du titre de 1 à 6 => size: 4
-* * style : le style appliqué sur un titre (class css) => style: "maclass"
+      - value : le titre => value: "Mon titre"
+      - size : niveau du titre de 1 à 6 => size: 4
+      - style : le style appliqué sur un titre (class css) => style: "maclass"
 * $fieldsOptions: les options appliqués sur les noeuds (controles ou widget) contenu dans une block
 * $inline: correspond au css display positionné en inline, appliqué sur le contenu => $inline : true
 
