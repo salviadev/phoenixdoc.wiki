@@ -7,8 +7,8 @@
 {
   "type": "object",
   "lookups": {}, // source de données lookup
-  "properties": {}, // Propriété de l'objet
-  "links": {}, // Les actions de l'objet
+  "properties": {}, // propriété de l'objet
+  "links": {}, // actions de l'objet
   "states": {}, // états de propriétés de l'objet
   "name": "formename" // nom du formulaire
 }
@@ -39,7 +39,7 @@
         "exclusiveMaximum": true,
         "maxLength": 20, // string
         "minLength": 1, // string
-        "default": "a", 
+        "default": "a", // valeur par défaut
         "cababilities": "sortable,filtrable"
     }
 }
