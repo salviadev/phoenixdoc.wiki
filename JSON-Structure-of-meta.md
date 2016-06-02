@@ -46,7 +46,7 @@
 
 ```
 
-#### Propriété objet
+#### Propriété object
 
 ```javascript
 
@@ -64,7 +64,7 @@
 
 ```
 
-#### Propriete tableau
+#### Propriete array
 
 ```javascript
 // items de type simple
@@ -97,62 +97,104 @@
 
 ```
 
-
 #### Exemple
 
 ```javascript
 
 {
-  "properties": {
-    "id": {
-        "type": "integer"
+    "type": "object",
+    "lookups": {
+        "ds": {
+            "data": {
+                "$type": "odata",
+                "$params": {
+                    "$entity": "MaTable",
+                    "$module": "Monmodule"
+                }
+            },
+            "primaryKey": "id",
+            "mapping": {
+                "code": "id",
+                "lib": "firstname"
+            }
+        },
+        "enum": {
+            "data": {
+                "$type": "enum",
+                "$enumref": "Etat.codif"
+            },
+            "primaryKey": "code",
+            "mapping": {
+                "id": "code",
+                "firstname": "lib"
+            }
+        }
     },
-    "firstname": {
-        "type": "string"
-    },
-    "lastname": {
-        "type": "string",
-        "enum": [
-            "d", "k"
-        ],
-        "enumNames": [
-            "DURANT",
-            "KAMARA"
-        ]
-    },
-    "datenaiss": {
-        "type": "string",
-        "format": "date"
-    },
-    "adresses": {
-        "type": "array",
-        "$reference": "ds",
-        "items": {
-            "type": "object",
-            "primaryKey": "sheet,zip,city",
-            "properties": {
-                "sheet": {
-                    "type": "string",
-                    "capabilities": "sortable"
-                },
-                "zip": {
-                    "type": "integer",
-                    "capabilities": "sortable,filtrable",
-                    "minimum": 7500
-                },
-                "city": {
-                    "type": "string",
-                    "enum": [
-                        "fr"
-                    ],
-                    "enumNames": [
-                        "France"
-                    ]
+    "properties": {
+        "id": {
+            "type": "integer"
+        },
+        "firstname": {
+            "type": "string"
+        },
+        "lastname": {
+            "type": "string",
+            "enum": [
+                "d",
+                "k"
+            ],
+            "enumNames": [
+                "DURANT",
+                "KAMARA"
+            ]
+        },
+        "datenaiss": {
+            "type": "string",
+            "format": "date"
+        },
+        "adresses": {
+            "type": "array",
+            "$reference": "ds",
+            "items": {
+                "type": "object",
+                "primaryKey": "sheet,zip,city",
+                "properties": {
+                    "sheet": {
+                        "type": "string",
+                        "capabilities": "sortable"
+                    },
+                    "zip": {
+                        "type": "integer",
+                        "capabilities": "sortable,filtrable",
+                        "minimum": 7500
+                    },
+                    "city": {
+                        "type": "string",
+                        "enum": [
+                            "fr"
+                        ],
+                        "enumNames": [
+                            "France"
+                        ]
+                    }
                 }
             }
         }
-    }
-  }
+    },
+    "links": {
+        "valider": {
+            "title": "Valider"
+        }
+    },
+    "states": {
+        "id": {
+            "isReadOnly": true
+        },
+        "firstname": {
+            "isMandatory": true
+        }
+    },
+    "name": "formename"
 }
 
 
