@@ -7,6 +7,7 @@
 {
     "name": "formname",
     "$type": "block",
+    "datasets": {},
     "$items": [],
     "form": true
 }
@@ -15,6 +16,7 @@
 * name : nom du form => name: "formname"
 * $type : type de conteneur : block (simple) ou row (en colonne) => $type: "block"
 * $items : contenu du type de conteneur choisi (block ou row) => $items: [{}, {}]
+* datasets: objet contenant de sources de données => datasets: {}
 * form : la structure est la même qu'une page, à true précise que c'est une form pas une page => "form": true
 
 ## Block dans une form
@@ -56,6 +58,7 @@
       - style : le style appliqué sur un titre (class css) => style: "maclass"
 * $fieldsOptions: les options appliqués sur les noeuds (controles ou widget) contenu dans une block
 * $inline: correspond au css display positionné en inline, appliqué sur le contenu => $inline : true
+* $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
 
 ## Row (block de type colonne) dans une form
 
@@ -94,6 +97,7 @@
 * $customColSize: largeur d'une colonne en fonction de différentes tailles d'écran col-lg-x col-md-x col-sm-x col-xs-x (voir grid de bootstrap). Pour aller plus loin que $colSize
 * $fieldsOptions: les options appliqués sur les noeuds (controles ou widget) contenu dans une row
 * $inline: correspond au css display positionné en inline dans une colonne, appliqué sur le contenu => $inline : true
+* $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
 
 ## Ajout de contrôles ou widgets dans une form
 
@@ -146,6 +150,8 @@
 * $bind : binder avec une propriété défini dans le model (meta) => $bind: "firstName"
 * $widget: composant visuel utilisé, (si pas défini, un par défaut est utilisé selon le type de la propriété) => $widget: "radio"
 * options: définir des options appliquées au composant utilisé (il y a des options générales ou spécifiques aux composants) => options: {horizontal: true}
+
+## Sources de données
 
 ## ******* Résumé ********
 
