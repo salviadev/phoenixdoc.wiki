@@ -1,5 +1,6 @@
 June 2, 2016
-* [Option `$beforeExecute' added  ](./Dataset-definition)
+* [`$beforeExecute` for datasets](./Dataset-definition)
+
 May 25, 2016
 * [Nested pages](./Nested-layouts)
 * [Nested forms](./Nested-Forms)
