@@ -130,6 +130,7 @@
 }
 
 ```
+[(voir states)](https://github.com/salviadev/phoenixdoc/wiki/JSON-Schema---States)
 
 ### Lookups
 
