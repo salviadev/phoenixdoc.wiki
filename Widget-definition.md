@@ -13,7 +13,7 @@
         "icons": [{"link": "link1"},{"link": "link2"}], /* liens fixés sur le header de widget */
         "datasets": {},  /* sources de données du widget */
         "data": {}, /* on peut mettre n'importe quoi pour s'en servir dans le widget */
-        "form": {}, /*
+        "form": {}, /* définir les paramètres du widget form */
         "$height": 200
     }
 }
