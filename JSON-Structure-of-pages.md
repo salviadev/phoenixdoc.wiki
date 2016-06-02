@@ -131,7 +131,7 @@
 ```
 
 * $type : type de conteneur : block (simple) => $type: "block"
-* $ref : nom du sous layout (le sous layout est une page simple)  => $ref: "souspage"
+* $ref : nom du sous layout (le sous layout est une page simple)  => $ref: "detail"
 
 ## ******* Résumé ********
 
@@ -183,6 +183,7 @@
 * $items : contenu du type de conteneur choisi (block ou row) => $items: [{}, {}]
 * $colSize : largeur d'une colonne en 12 (voir grid de bootstrap) sans tenir compte de taille d'écran => "$colSize": 6
 * $customColSize: largeur d'une colonne en fonction de différentes tailles d'écran col-lg-x col-md-x col-sm-x col-xs-x (voir grid de bootstrap). Pour aller plus loin que $colSize
+* $ref : nom du sous layout (le sous layout est une page simple)  => $ref: "detail"
 
 [Back](./JSON-Structure-of-layouts)
 
