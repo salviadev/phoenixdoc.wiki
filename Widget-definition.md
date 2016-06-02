@@ -1,6 +1,6 @@
 # Configuration de widget dans une page
 
-   ## Structure
+## Structure
 
 ```javascript
 
@@ -24,7 +24,7 @@
 * [datasets](https://github.com/salviadev/phoenixdoc/wiki/Dataset-definition)
 * [form](https://github.com/salviadev/phoenixdoc/wiki/Widget-Form)
 
-  ## Exemples
+## Exemples
 
 ```json
 
