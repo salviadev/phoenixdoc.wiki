@@ -95,6 +95,75 @@
 * $colSize : largeur d'une colonne en 12 (voir grid de bootstrap) sans tenir compte de taille d'écran => "$colSize": 6
 * $customColSize: largeur d'une colonne en fonction de différentes tailles d'écran col-lg-x col-md-x col-sm-x col-xs-x (voir grid de bootstrap). Pour aller plus loin que $colSize
 
+## [Widget dans une page](https://github.com/salviadev/phoenixdoc/wiki/Widget-definition)
+
+```json
+{
+    "name": "pagename",
+    "$title": "Ma page",
+    "$theme": "mapage",
+    "$type": "block",
+    "$menus": {
+        "left": "menuname"
+    },
+    "$items": [
+        {
+            "$type": "block",
+            "$items": [
+                {
+                    "$config": {
+                        "$type": "widget1"
+                    }
+                },
+                {
+                    "$config": {
+                        "$type": "widget2"
+                    }
+                }
+            ]
+        },
+        {
+            "$type": "block",
+            "$items": [
+                {
+                    "$config": {
+                        "$type": "widget3"
+                    }
+                }
+            ]
+        },
+        {
+            "$type": "row",
+            "$items": [
+                {
+                    "$items": [
+                        {
+                            "$config": {
+                                "$type": "widget4"
+                            }
+                        }
+                    ],
+                    "$colSize": 6
+                },
+                {
+                    "$items": [
+                        {
+                            "$config": {
+                                "$type": "widget5"
+                            }
+                        }
+                    ],
+                    "$colSize": 6
+                }
+            ]
+        }
+    ]
+}
+
+```
+
+[(voir définition de widget)](https://github.com/salviadev/phoenixdoc/wiki/Widget-definition)
+
 ## Inclure un sous layout
 
 ```json
