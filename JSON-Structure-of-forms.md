@@ -261,12 +261,16 @@
      - style : le style appliqué sur un titre (class css) => style: "maclass"
 * $fieldsOptions: les options appliqués sur les noeuds (controles ou widget) contenu dans une block
 * $inline: correspond au css display positionné en inline, appliqué sur le contenu => $inline : true
+* $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
 * $bind : binder avec une propriété défini dans le model (meta) => $bind: "firstName"
 * $widget: composant visuel utilisé, (si pas défini, un par défaut est utilisé selon le type de la propriété) => $widget: "radio"
 * options: définir des options appliquées au composant utilisé (il y a des options générales ou spécifiques aux composants) => options: {right: true}
 * datasets: objet contenant de sources de données => datasets: {}
 * $ref: nom du sous formulaire
 * $refProperty: nom du propriété sous lequel est bindé le sous formulaire
+* $lookup : nom de lookup définit dans le meta
+* $display : nom du propriété dont la valeur est à afficher si différente de la valeur du propriété associé au $bind exemple lookup ($bind: code et $display: lib)
+* $readOnly : rendre un contrôle éditable en lecture seul => $readOnly: true
 
 
 [Back](./JSON-Structure-of-layouts)
