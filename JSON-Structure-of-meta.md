@@ -15,7 +15,90 @@
 
 ```
 
-#### properties
+### properties
+
+#### Propriété simple
+
+```javascript
+
+{
+  "properties": {
+    "nomPropriete": {
+        "title": "Propriete",
+        "type": "string", // string, number, boolean, integer
+        "description": "Ma première propriété",
+        "format": "date", // date, date-time, money, ...
+        "enum": ["a", "b", "c"], // enum
+        "enumNames": ["A", "B", "C"], // enum
+        "$enumref": "Status.codif", // enum
+        "symbol": "%",
+        "decimals": 2,
+        "minimum": 1,
+        "maximum": 1000,
+        "exclusiveMinimum": true,
+        "exclusiveMaximum": true,
+        "maxLength": 20, // string
+        "minLength": 1, // string
+        "default": "a", 
+        "cababilities": "sortable,filtrable"
+    }
+}
+
+```
+
+#### Propriété objet
+
+```javascript
+
+{
+  "properties": {
+    "nomPropriete": {
+        "title": "Propriete",
+        "type": "object",
+        "lookups": {}, // source de données lookup
+        "properties": {}, // propriétés de l'objet
+        "links": {}, // liens ou actions de l'objet
+        "states": {} // états de propriétés de l'objet
+    }
+}
+
+```
+
+#### Propriete tableau
+
+```javascript
+// items de type simple
+{
+  "properties": {
+    "nomPropriete": {
+        "title": "Propriete",
+        "type": "array",
+        "$reference": "ds", // nom d'un datasource défini dans le form
+        "items": {"type": "string"}
+    }
+}
+
+// items de type object
+{
+  "properties": {
+    "nomPropriete": {
+        "title": "Propriete",
+        "type": "array",
+        "$reference": "ds",
+        "items": {
+            "type": "object",
+            "properties": {},
+            "links": {},
+            "states": {},
+            "lookups": {}
+        }
+    }
+}
+
+```
+
+
+#### Exemple
 
 ```javascript
 
