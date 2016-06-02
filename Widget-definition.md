@@ -24,7 +24,7 @@
 * [datasets](https://github.com/salviadev/phoenixdoc/wiki/Dataset-definition)
 * [form](https://github.com/salviadev/phoenixdoc/wiki/Widget-Form)
 
-## Exemples
+## Exemple
 
 ```json
 
