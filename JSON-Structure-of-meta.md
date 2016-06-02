@@ -114,6 +114,8 @@
 
 ```
 
+[(voir links)](https://github.com/salviadev/phoenixdoc/wiki/JSON-Schema-Links)
+
 ### States
 
 ```javascript
