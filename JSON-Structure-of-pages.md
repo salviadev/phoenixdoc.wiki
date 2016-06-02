@@ -131,7 +131,7 @@
 ```
 
 * $type : type de conteneur : block (simple) => $type: "block"
-* $ref : nom du sous layout (le sous layout est une page simple)  => $ref: "detail" ![](https://github.com/salviadev/phoenixdoc/wiki/Nested-layouts)
+* $ref : nom du sous layout (le sous layout est une page simple)  => $ref: "detail" [?](https://github.com/salviadev/phoenixdoc/wiki/Nested-layouts)
 
 ## ******* Résumé ********
 
