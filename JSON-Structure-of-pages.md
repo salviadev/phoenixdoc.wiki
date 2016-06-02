@@ -162,7 +162,7 @@
 
 ```
 
-[(voir définition de widget)](https://github.com/salviadev/phoenixdoc/wiki/Widget-definition)
+* $config : configuration d'un widget => $config : {$type: "nomwidget"} [(voir définition de widget)](https://github.com/salviadev/phoenixdoc/wiki/Widget-definition)
 
 ## Inclure un sous layout
 
