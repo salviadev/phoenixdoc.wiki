@@ -117,7 +117,7 @@
 
 ```
 
-.... sous layout
+.... sous layout detail
 
 ```json
 
