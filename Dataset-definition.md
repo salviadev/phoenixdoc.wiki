@@ -22,6 +22,7 @@ Example of dataset:
     "$params": { }, /* input params binding for dataset */ 
     "$output": { }, /* output binding */,
     "$transform": { }, /* custom output binding */,
+    "$beforeExecute": "customParams", /* allow to change dataset $params before execute*/ 
     "$default": true, /* default dataset */,
     "$autoselect": {"idop": "$mem.idop"}, /* find the item with idop="$mem.idop" and select it */, 
     "$emit": {...}, /* emit this event when an item is selected or the dataset is loaded*/ 
@@ -120,6 +121,26 @@ Custom mapping:
 // Output: 
 {"nom": "John"}
 
+```
+
+### ``$beforeExecute``
+
+Use a javascript function to change dataset $params before execute.
+
+
+``"$beforeExecute": "checkOneOperation"``
+
+```javascript
+ 
+  var mt = function (params) {
+     let ctx = _link.context();
+     if (ctx.$url.idop) {
+        params.$filter =  {"$left" : 'idop', "$op" : "eq", "$right" : {"type": "string", value:"$url.idop"};
+    } 
+     }
+     return params;
+  }
+  _customData.register("datasets.transform.checkOneOperation", mt );
 ```
 
 ### ``$transform``
