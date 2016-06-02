@@ -99,7 +99,7 @@
 * $inline: correspond au css display positionné en inline dans une colonne, appliqué sur le contenu => $inline : true
 * $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
 
-## Ajout de contrôles ou widgets dans une form
+## Contrôles ou widgets dans une form
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/controls.png)
 
