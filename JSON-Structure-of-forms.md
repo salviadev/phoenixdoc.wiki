@@ -152,6 +152,15 @@
 * options: définir des options appliquées au composant utilisé (il y a des options générales ou spécifiques aux composants) => options: {horizontal: true}
 
 ### [Sources de données](https://github.com/salviadev/phoenixdoc/wiki/Dataset-definition)
+**Attention ! uniquement ces mots clés**
+* $type
+* $output
+* $transform
+* $main : datasource chargé au chargement de la page => $main : true
+* $method
+* $params
+
+[(voir dataset définition)](https://github.com/salviadev/phoenixdoc/wiki/Dataset-definition)
 
 ### [Inclure un sous formulaire](https://github.com/salviadev/phoenixdoc/wiki/Nested-Forms)
 
