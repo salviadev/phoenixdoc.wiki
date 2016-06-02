@@ -2,7 +2,7 @@
 
 ## Structure
 
-```json
+```javascript
 
 {
     "$config": {
@@ -19,3 +19,7 @@
 }
 
 ```
+
+* [links](https://github.com/salviadev/phoenixdoc/wiki/Links)
+* [datasets](https://github.com/salviadev/phoenixdoc/wiki/Dataset-definition)
+* [form](https://github.com/salviadev/phoenixdoc/wiki/Widget-Form)
