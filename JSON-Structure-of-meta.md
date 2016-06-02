@@ -97,6 +97,64 @@
 
 ```
 
+### links
+
+```javascript
+
+{
+    "links": {
+        "nomPropriete": {
+            "title": "Valider",
+            "isHidden": true, // action nom visible
+            "isDisabled": true, // action désactivée"
+            "confirm": "message de confirmation"
+        }
+    }
+}
+
+```
+
+### States
+
+```javascript
+
+{
+    "states": {
+        "nomPropriete": {
+            "isReadOnly": true,
+            "isHidden": true,
+            "isMandatory": true,
+            "isDisabled": true
+        }
+    }
+}
+
+```
+
+### Lookups
+
+```javascript
+
+{
+    "lookups": {
+        "ds": {
+            "data": {
+                "$type": "odata",
+                "$params": {
+                    "$entity": "MaTable",
+                    "$module": "Monmodule"
+                }
+            },
+            "primaryKey": "id",
+            "mapping": {} // Mapping entre les proprietes de la source et les propriétés du meta
+        }
+    }
+}
+
+```
+
+
+
 #### Exemple
 
 ```javascript
