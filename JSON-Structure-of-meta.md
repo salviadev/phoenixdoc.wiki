@@ -141,13 +141,7 @@
 {
     "lookups": {
         "ds": {
-            "data": {
-                "$type": "odata",
-                "$params": {
-                    "$entity": "MaTable",
-                    "$module": "Monmodule"
-                }
-            },
+            "data": {}, // source de données
             "primaryKey": "id",
             "mapping": {} // Mapping entre les proprietes de la source et les propriétés du meta
         }
@@ -155,6 +149,8 @@
 }
 
 ```
+
+[(voir lookups)](https://github.com/salviadev/phoenixdoc/wiki/JSON-Schema---Lookups)
 
 
 
