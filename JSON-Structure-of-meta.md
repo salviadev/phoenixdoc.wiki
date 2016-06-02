@@ -27,7 +27,7 @@
         "title": "Propriete",
         "type": "string", // string, number, boolean, integer
         "description": "Ma première propriété",
-        "format": "date", // date, date-time, money, ...
+        "format": "date", // date, date-time, money, int16, int64, code, memo, stream, ...
         "enum": ["a", "b", "c"], // enum
         "enumNames": ["A", "B", "C"], // enum
         "$enumref": "Status.codif", // enum
@@ -96,6 +96,8 @@
 }
 
 ```
+
+[(voir propriétés)](https://github.com/salviadev/phoenixdoc/wiki/JSON-Schema)
 
 ### links
 
