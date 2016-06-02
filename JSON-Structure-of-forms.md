@@ -164,6 +164,11 @@
 
 ### [Inclure un sous formulaire](https://github.com/salviadev/phoenixdoc/wiki/Nested-Forms)
 
+* $ref
+* $refProperty
+
+[(Voir detail)](https://github.com/salviadev/phoenixdoc/wiki/Nested-Forms)
+
 ## ******* Résumé ********
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/form.png)
