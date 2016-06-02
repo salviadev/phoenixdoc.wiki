@@ -72,6 +72,8 @@
   }
 }
 
-[(voir détail)](https://github.com/salviadev/phoenixdoc/wiki/JSON-Schema)
 
 ```
+
+[(voir détail)](https://github.com/salviadev/phoenixdoc/wiki/JSON-Schema)
+
