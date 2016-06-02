@@ -25,6 +25,7 @@
 
 
 ###Modules
+* [Widget definition](Widget-definition)
 * [Dataset definition](Dataset-definition)
 * [Links](Links) 
 
