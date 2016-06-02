@@ -153,7 +153,7 @@
 
 ## Sources de données
 
-## [Inclure un formulaire](https://github.com/salviadev/phoenixdoc/wiki/Nested-Forms)
+## [Inclure un sous formulaire](https://github.com/salviadev/phoenixdoc/wiki/Nested-Forms)
 
 ## ******* Résumé ********
 
