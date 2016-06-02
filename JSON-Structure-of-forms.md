@@ -150,6 +150,9 @@
 * $bind : binder avec une propriété défini dans le model (meta) => $bind: "firstName"
 * $widget: composant visuel utilisé, (si pas défini, un par défaut est utilisé selon le type de la propriété) => $widget: "radio"
 * options: définir des options appliquées au composant utilisé (il y a des options générales ou spécifiques aux composants) => options: {horizontal: true}
+* $lookup : nom de lookup définit dans le meta
+* $display : nom du propriété dont la valeur est à afficher si différente de la valeur du propriété associé au $bind exemple lookup ($bind: code et $display: lib)
+* $readOnly : rendre un contrôle éditable en lecture seul => $readOnly: true
 
 ### [Sources de données](https://github.com/salviadev/phoenixdoc/wiki/Dataset-definition)
 **Attention ! uniquement ces mots clés**
