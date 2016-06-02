@@ -247,6 +247,9 @@
 * $bind : binder avec une propriété défini dans le model (meta) => $bind: "firstName"
 * $widget: composant visuel utilisé, (si pas défini, un par défaut est utilisé selon le type de la propriété) => $widget: "radio"
 * options: définir des options appliquées au composant utilisé (il y a des options générales ou spécifiques aux composants) => options: {right: true}
+* datasets: objet contenant de sources de données => datasets: {}
+* $ref: nom du sous formulaire
+* $refProperty: nom du propriété sous lequel est bindé le sous formulaire
 
 
 [Back](./JSON-Structure-of-layouts)
