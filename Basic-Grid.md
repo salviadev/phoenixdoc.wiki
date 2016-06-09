@@ -17,7 +17,8 @@ Grid Options:
 		"border": false,
 		"selecting": {
 			"cell": false,
-			"row": false
+			"row": false,
+			"multiselect": false 
 		},
         "pager": {
              "boundaryLinks": true
@@ -30,6 +31,10 @@ Grid Options:
 ```
 Remarques :
    - Option "pager" : l'option pager est appliquée quand le grid est paginé
+
+Selecting :
+ - `selecting.multiselect` can be true only if `selecting.row` is true.
+
 
 Columns Options:
 
