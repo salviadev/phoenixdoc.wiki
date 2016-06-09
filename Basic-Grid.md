@@ -9,6 +9,7 @@ Grid Options:
 			"horizontal": false,
 			"vertical": false
 		},
+		"allowFrozenColumns": false,
 		"editing": false,
 		"height": "auto",
 		"width": "auto",
@@ -43,6 +44,7 @@ Columns Options:
                     "title": "name", // default value schema.title,
                     "width" : "30%", // default undefined  
                     "minWidth": "10px", // default undefined
+                    "frozen": false, // default undefined
                     "align": "center" //left/right/center -  default left
                 } 
             }
