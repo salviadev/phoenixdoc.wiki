@@ -1,6 +1,7 @@
 ## `$filter` extensions
 
  - Operator `in`
-
-`$filter=browser in ('chrome', 'ie', 'firefox')`
-`$filter=type in (12, 20, 18)`
+```
+$filter=browser in ('chrome', 'ie', 'firefox')
+$filter=type in (12, 20, 18)
+```
