@@ -5,7 +5,7 @@ Example: Customizing enum column:
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/grid/custom-enum.png)
 
-For the column status we use the function `stock_status`  to generate html content: 
+For the column `status` we use the function `stock_status`  to generate html content: 
 ```json
 {
 	"$bind": "documents",
@@ -24,6 +24,22 @@ For the column status we use the function `stock_status`  to generate html conte
 
 	}
 }
+
+```
+
+Code of function `stock_status`: 
+  
+```javascript
+
+function showStockStatus(value, displayValue) {
+	var html = ['<center class="'], css = ['bs-image-center', 'stock_' + value];
+	html.push(css.join(' '));
+	html.push('">');
+	html.push(displayValue);
+	html.push('</center>');
+	return html.join('');
+};
+customData.register('ui.html.stock_status', showStockStatus);
 
 ```
  
