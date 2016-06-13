@@ -48,4 +48,12 @@ customData.register('ui.html.stock_status', showStockStatus);
 ```
 
 ### Enums or booleans as icons
+
+You can define a mapping between values of an enum and icon names.
+
+Example: Show boolean and anums as icons: 
+
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/grid/icon-enum.png)
+
+
 [Back to Grid](./Grid)
