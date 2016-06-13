@@ -2,6 +2,6 @@
 
 Example: Customizing enum column: 
 
-[link](Grid)
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/grid/custom-column.png)
  
 [Back to Grid](./Grid)
