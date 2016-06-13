@@ -1,3 +1,6 @@
+* [Custom transformation](xxxxxxxx)
+* [Enums or booleans  as icons](xxxxxxxx)
+
 ## Custom transformation
  
 You can register an function to generate inner HTML of table cell.  
