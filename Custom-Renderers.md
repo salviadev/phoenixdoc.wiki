@@ -1,6 +1,7 @@
-* Enum/Boolean as image 
-* Enum/Boolean  as css style
 * Custom transformation
 
+Example: Customizing enum column: 
 
+[link](Grid)
+ 
 [Back to Grid](./Grid)
