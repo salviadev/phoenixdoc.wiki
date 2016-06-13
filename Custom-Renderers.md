@@ -43,5 +43,6 @@ function showStockStatus(value, displayValue) {
 customData.register('ui.html.stock_status', showStockStatus);
 
 ```
- 
+
+### Enums or booleans  as icons
 [Back to Grid](./Grid)
