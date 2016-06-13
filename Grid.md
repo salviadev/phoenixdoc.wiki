@@ -6,7 +6,7 @@ The Widget grid is used to show an array relationship as a grid.
 * [Action column](Action column)
 * [Remove item column](Remove column)
 * [Link column](Link Column)
-* [Custom Renderers](Custom Render Column)
+* [Custom Renderers](Custom Renderers)
 
 
 [Back to UX Home](./UX)
