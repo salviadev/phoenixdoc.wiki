@@ -1,4 +1,5 @@
-* Custom transformation: 
+## Custom transformation
+ 
 You can register an function to generate inner HTML of table cell.  
 
 Example: Customizing enum column: 
