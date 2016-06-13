@@ -5,7 +5,7 @@ Example: Customizing enum column:
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/grid/custom-enum.png)
 
-Table options, for the column status we use the function `stock_status`  to generate html content.
+For the column status we use the function `stock_status`  to generate html content: 
 ```json
 {
 	"$bind": "documents",
