@@ -1,5 +1,5 @@
 * [Custom transformation](#custom-transformation)
-* [Enums or booleans  as icons](xxxxxxxx)
+* [Enums or booleans as icons](#enums-or-booleans-as-icons)
 
 ## Custom transformation
  
@@ -47,5 +47,5 @@ customData.register('ui.html.stock_status', showStockStatus);
 
 ```
 
-### Enums or booleans  as icons
+### Enums or booleans as icons
 [Back to Grid](./Grid)
