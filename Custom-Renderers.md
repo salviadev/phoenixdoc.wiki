@@ -55,5 +55,45 @@ Example: boolean and enums  columns as icons:
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/grid/icon-enum.png)
 
+```json
+{
+	"$bind": "documents",
+	"$widget": "basicgrid",
+	"options": {
+		"align": "middle",
+		"border": true,
+		"editing": false,
+		"headerIsHidden": false,
+		"columns": [
+			{ "$bind": "id", "options": { "width": 100 } },
+			{
+				"$bind": "lotplace",
+				"options": {
+					"html": true,
+					"width": 50,
+					"icons": {
+						"true": "map-marker",
+						"false": ""
+					}
+				}
+			},
+			{ "$bind": "status", "options": { "width": 150, transform: "stock_status" } },
+			{ "$bind": "date_status", "options": { "width": 80 } },
+			{
+				"$bind": "currency",
+				"options": {
+					"width": 50,
+					"icons": {
+						"EUR": "euro",
+						"GBP": "gbp",
+						"USD": "usd"
+					}
+				}
+			}
+		]
 
+	}
+}
+
+```
 [Back to Grid](./Grid)
