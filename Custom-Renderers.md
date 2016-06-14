@@ -97,7 +97,7 @@ Example: boolean and enums  columns as icons:
 }
 ```
 
-## Demo
+## [Demo](http://salviadev.github.io/demos/grid_customize_columns.html)
 
 Schema for examples:
 
