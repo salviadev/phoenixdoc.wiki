@@ -77,7 +77,7 @@ Example: boolean and enums  columns as icons:
 					}
 				}
 			},
-			{ "$bind": "status", "options": { "width": 150, transform: "stock_status" } },
+			{ "$bind": "status", "options": { "width": 150, "transform": "stock_status" } },
 			{ "$bind": "date_status", "options": { "width": 80 } },
 			{
 				"$bind": "currency",
