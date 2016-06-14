@@ -49,7 +49,7 @@ customData.register('ui.html.stock_status', showStockStatus);
 
 ### Enums or booleans as icons
 
-You can define a mapping between values of an enum and icon names.
+You can map enum values  to icons.
 
 Example: Show boolean and anums as icons: 
 
