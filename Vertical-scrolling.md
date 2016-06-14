@@ -1,6 +1,6 @@
--height
--scrolling.vertical =true
--example
+* height
+* scrolling.vertical =true
+* example
 
 
 
