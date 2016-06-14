@@ -1,5 +1,6 @@
 * [Custom transformation](#custom-transformation)
 * [Enums or booleans as icons](#enums-or-booleans-as-icons)
+* [Demo](#demo)
 
 ## Custom transformation
  
@@ -94,6 +95,34 @@ Example: boolean and enums  columns as icons:
 
 	}
 }
-
 ```
+
+## Demo
+
+Schema for examples:
+
+```json
+{
+	"type": "object",
+	"properties": {
+		"documents": {
+			"type": "array",
+			"items": {
+				"type": "object",
+				"properties": {
+					"id": { "type": "integer", "title": "Numéro" },
+					"status": { "type": "string", "title": "Statut", "enum": ["R", "S", "V", "O"], "enumNames": ["Réservé", "En Stock", "Vendu", "Options"] },
+					"date_status": { "type": "string", "title": "Date du statut", "format": "date" },
+					"currency": { "type": "string", "title": "Devise", "enum": ["EUR", "GBP", "USD"], "enumNames": ["Euro", "Livre sterline", "Dollar"] },
+					"lib": { "type": "string", "title": "Libelle", "maxLength": 50 },
+					"lotplace": { "type": "boolean", "title": "Lot placé" }
+				}
+
+			}
+		}
+	}
+}
+```
+
+
 [Back to Grid](./Grid)
