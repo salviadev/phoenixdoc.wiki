@@ -51,7 +51,7 @@ customData.register('ui.html.stock_status', showStockStatus);
 
 You can map enum values  to icons.
 
-Example: Show boolean and anums as icons: 
+Example :Boolean and enums  columns as icons: 
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/grid/icon-enum.png)
 
