@@ -1,0 +1,1 @@
+Todo:  structure of config.json file
