@@ -1,4 +1,4 @@
-* [Administration] (./Administration MDR)
+* [Administration] (./MDR Administration)
 * [Aggregations] (./Aggregations)
 * [Odata Extensions] (./Odata-Extensions)
 
