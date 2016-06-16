@@ -10,6 +10,8 @@ Grid Options:
 			"vertical": false
 		},
 		"allowFrozenColumns": false,
+		"allowColumnResize": false,
+		"allowColumnMove": true,
 		"editing": false,
 		"height": "auto",
 		"width": "auto",
