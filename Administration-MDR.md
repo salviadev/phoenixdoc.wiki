@@ -1,6 +1,7 @@
-## Configuration
+* [Configuration](./MDR-Configuration)
+* [Entities management](./Entities-management)
 
-Todo:  structure of config.json file
+
 
 ## Entities management
 
