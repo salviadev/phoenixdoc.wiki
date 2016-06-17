@@ -2,7 +2,7 @@
 * height fixed
 * scrolling.vertical = true
 
-***Grid:***
+***Grid options:***
 ```json
 {
     "$bind": "Pokemon",
@@ -15,13 +15,14 @@
         "selecting": {
             "row": true
         },
+        "border": true,
         "columns": [
-            { "$bind": "$index", "options": { "width": 50, "frozen": true } },
-            { "$bind": "Name", "options": { "width": "200px", "selectable": true } },
-            { "$bind": "Type", "options": { "width": "200px", "selectable": true } },
-            { "$bind": "DateOfBirth", "options": { "width": "200px", "selectable": true } },
-            { "$bind": "PV", "options": { "width": "200px", "selectable": true, "editable": true } },
-            { "$bind": "Price", "options": { "width": "200px", "selectable": true, "editable": true } },
+            { "$bind": "$index", "options": { "width": 50 } },
+            { "$bind": "Name", "options": { "width": 200 } },
+            { "$bind": "Type", "options": { "width": 200 } },
+            { "$bind": "DateOfBirth", "options": { "width": 200 } },
+            { "$bind": "PV", "options": { "width": 200 } },
+            { "$bind": "Price", "options": { "width": 200 } },
         ]
     }
 }
@@ -51,14 +52,11 @@
                 }
             }
         }
-    },
-    "states": {},
-    "links": {}
+    }
 }
 ```
 
 ***Example*** : 
 [Demo](http://salviadev.github.io/demos/grid-scroll-y.html)
-[xx](http://www.google.com)
 
 [Back to Grid](./Grid)
