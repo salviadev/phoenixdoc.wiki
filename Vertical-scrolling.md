@@ -1,23 +1,53 @@
-* height
-* scrolling.vertical =true
-* example
+**Requirements :**
+* height fixed
+* scrolling.vertical = true
 
-Schema: 
+***Grid:***
+```json
+{
+    "$bind": "Pokemon",
+    "$widget": "basicgrid",
+    "options": {
+        "height": "250px",
+        "scrolling": {
+            "vertical": true
+        },
+        "selecting": {
+            "row": true
+        },
+        "columns": [
+            { "$bind": "$index", "options": { "width": 50, "frozen": true } },
+            { "$bind": "Name", "options": { "width": "200px", "selectable": true } },
+            { "$bind": "Type", "options": { "width": "200px", "selectable": true } },
+            { "$bind": "DateOfBirth", "options": { "width": "200px", "selectable": true } },
+            { "$bind": "PV", "options": { "width": "200px", "selectable": true, "editable": true } },
+            { "$bind": "Price", "options": { "width": "200px", "selectable": true, "editable": true } },
+        ]
+    }
+}
+```
+
+***Schema*** : 
 
 ```json
 {
     "type": "object",
     "properties": {
-        "Schema": {
+        "Pokemon": {
             "type": "array",
             "items": {
                 "type": "object",
                 "properties": {
-                    "Name": { "type": "string", title: "Name" },
-                    "Type": { "type": "string", title: "Type", "enum": ['fire', 'grass', 'ground', 'water'], "enumNames": ['Fire', 'Grass', 'Ground', 'Water'], "default": "ground" },
-                    "DateOfBirth": { "type": "string", title: "Date of birth", format: "date" },
-                    "PV": { "type": "integer", title: "PV" },
-                    "Price": { "type": "number", format: "money", title: "Price" }
+                    "Name": { "type": "string", "title": "Name" },
+                    "Type": {
+                        "type": "string", "title": "Type",
+                        "enum": ["fire", "grass", "ground", "water"],
+                        "enumNames": ["Fire", "Grass", "Ground", "Water"],
+                        "default": "ground"
+                    },
+                    "DateOfBirth": { "type": "string", "title": "Date of birth", "format": "date" },
+                    "PV": { "type": "integer", "title": "PV" },
+                    "Price": { "type": "number", "format": "money", "title": "Price" }
                 }
             }
         }
@@ -27,59 +57,6 @@ Schema:
 }
 ```
 
-
-Form:
-
-```json
-{
-    "type": "block",
-    "datasources": {
-        "users": {
-            "$main": true,
-            "$type": "odata",
-            "$method": "GET",
-            "$params": {
-                "$entity": "Users",
-                "$module": "admin",
-                "$top": 10,
-                "$orderby": "firstName,lastName"
-            }
-        }
-    },
-
-    "$items": [
-        {
-            "$bind": "documents",
-            "$widget": "basicgrid",
-            "options": {
-                "border": true,
-                "columns": [
-                    {
-                        "$bind": "firstName",
-                        "options": {
-                            "$link": {
-                                "$page": "edit-user",
-                                "$module": "admin",
-                                "$search": [
-                                    {
-                                        "left": "id",
-                                        "right": "$item.id"
-                                    }
-                                ]
-                            }
-                        }
-                    }
-                ]
-            }
-        }
-    ]
-}
-```
-
-Generated link:  ``<a data-phoenix-href="link://$link>John</a>``.
-
-
-[Back to Grid](./Grid)
-
+***Example*** : http://salviadev.github.io/demos/grid-scroll-y.html
 
 [Back to Grid](./Grid)
