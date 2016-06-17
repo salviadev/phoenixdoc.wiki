@@ -1,11 +1,13 @@
 * [Description of widget example](#description of widget example)
 * [Demo](#demo)
 
-In the widget description, you need to 
+In the widget description, you need to :
+
 1. Specify the option `allowFrozenColumns` to `true`
+
 2. Specify for each column frozen the option `frozen` to `true`
 
-## description of widget example
+## Description of widget example
 
 Here the columns $index, Name and Type have frozen state
 ```json
@@ -34,7 +36,7 @@ Here the columns $index, Name and Type have frozen state
 }
 ```
 
-## Example :
+## Demo :
 [Demo](http://salviadev.github.io/demos/grid-frozen-columns.html)
 
 [Back to Grid](./Grid)
