@@ -58,7 +58,7 @@
 ```
 
 ***Example*** : 
-[Demo](./http://salviadev.github.io/demos/grid-scroll-y.html)
-
+[Demo](http://salviadev.github.io/demos/grid-scroll-y.html)
+[xx](http://www.google.com)
 
 [Back to Grid](./Grid)
