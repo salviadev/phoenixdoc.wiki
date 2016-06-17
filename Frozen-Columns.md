@@ -1,6 +1,40 @@
-1. Grid Option: allowFrozenColumns: true
-2. Column Option:  frozen: true
-3. Limits: explicit width in px   
-4. Live  
+* [Description of widget example](#description of widget example)
+* [Demo](#demo)
+
+In the widget description, you need to 
+1. Specify the option `allowFrozenColumns` to `true`
+2. Specify for each column frozen the option `frozen` to `true`
+
+## description of widget example
+
+Here the columns $index, Name and Type have frozen state
+```json
+{
+	"$bind": "Pokemon",
+	"$widget": "basicgrid",
+	"options": {
+		"height": 250,
+		"scrolling": {
+			"vertical": true
+		},
+		"selecting": {
+			"row": true,
+		},
+		"border": true,
+		"allowFrozenColumns": true,
+		"columns": [
+			{ "$bind": "$index", "options": { "frozen": true, "width": 50 } },
+			{ "$bind": "Name", "options": { "frozen": true, "width": 200 } },
+			{ "$bind": "Type", "options": { "frozen": true, "width": 200 } },
+			{ "$bind": "DateOfBirth", "options": { "width": 300 } },
+			{ "$bind": "PV", "options": { "width": 450 } },
+			{ "$bind": "Price", "options": { "width": 800 } },
+		]
+	}
+}
+```
+
+## Example :
+[Demo](http://salviadev.github.io/demos/grid-frozen-columns.html)
 
 [Back to Grid](./Grid)
