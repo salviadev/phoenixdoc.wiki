@@ -25,7 +25,7 @@
 }
 ```
 
-** For cell selecting : **
+**For cell selecting :**
 * options.selecting.cell = true
 * options.columns[x].options.selectable = true
 
@@ -54,7 +54,7 @@
 }
 ```
 
-** For row selecting : **
+**For row selecting :**
 * options.selecting.row = true
 
 ```json
@@ -82,7 +82,7 @@
 }
 ```
 
-** For multi (row) selecting : **
+**For multi (row) selecting :**
 * options.selecting.row = true
 * options.selection.multiselect = true
 
