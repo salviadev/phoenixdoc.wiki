@@ -57,6 +57,8 @@
 }
 ```
 
-***Example*** : http://salviadev.github.io/demos/grid-scroll-y.html
+***Example*** : 
+[Demo](./http://salviadev.github.io/demos/grid-scroll-y.html)
+
 
 [Back to Grid](./Grid)
