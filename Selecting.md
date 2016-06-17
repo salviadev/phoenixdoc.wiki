@@ -13,11 +13,16 @@
             "items": {
                 "type": "object",
                 "properties": {
-                    "Name": { "type": "string", title: "Name" },
-                    "Type": { "type": "string", title: "Type", "enum": ['fire', 'grass', 'ground', 'water'], "enumNames": ['Fire', 'Grass', 'Ground', 'Water'], "default": "ground" },
-                    "DateOfBirth": { "type": "string", title: "Date of birth", format: "date" },
-                    "PV": { "type": "integer", title: "PV" },
-                    "Price": { "type": "number", format: "money", title: "Price" }
+                    "Name": { "type": "string", "title": "Name" },
+                    "Type": {
+                        "type": "string", "title": "Type",
+                        "enum": ["fire", "grass", "ground", "water"],
+                        "enumNames": ["Fire", "Grass", "Ground", "Water"],
+                        "default": "ground"
+                    },
+                    "DateOfBirth": { "type": "string", "title": "Date of birth", "format": "date" },
+                    "PV": { "type": "integer", "title": "PV" },
+                    "Price": { "type": "number", "format": "money", "title": "Price" }
                 }
             }
         }
