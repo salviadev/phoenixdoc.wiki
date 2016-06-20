@@ -27,7 +27,7 @@ For making the basicgrid widget movable, you have to add the property `"allowCol
 
 ## Resizable columns
 
-For making the basicgrid widget resizable, you have to add the property `"allowColumnMove"` to `true` (default to false)
+For making the basicgrid widget resizable, you have to add the property `"allowColumnResize"` to `true` (default to false)
 ```json
 {
 	"$bind": "Courbes",
