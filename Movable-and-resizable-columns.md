@@ -23,6 +23,8 @@ For making the basicgrid widget movable, you have to...
 }
 ```
 
+## Resizable columns
+
 ## Demo : 
 
 [Back to Grid](./Grid)
