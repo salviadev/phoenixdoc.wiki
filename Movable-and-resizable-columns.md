@@ -6,7 +6,7 @@
  
 You can drag a column and drop it between two others.
 
-Here, two possible comportments :
+Here, two possible display :
 
 * Drop a column in "normal" area :
 
