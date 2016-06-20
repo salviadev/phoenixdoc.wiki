@@ -25,6 +25,7 @@ For making the basicgrid widget movable, you have to...
 
 ## Resizable columns
 
-## Demo : 
+## Demo :
+[Demo](http://salviadev.github.io/demos/grid-drag-resize.html)
 
 [Back to Grid](./Grid)
