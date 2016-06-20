@@ -33,7 +33,7 @@ For making the basicgrid widget resizable, you have to add the property `"allowC
 	"$bind": "Courbes",
 	"$widget": "basicgrid",
 	"options": {
-		"allowColumnMove": true,
+		"allowColumnResize": true,
 		"...": {}
 }
 ```
