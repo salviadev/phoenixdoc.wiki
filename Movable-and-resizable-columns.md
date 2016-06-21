@@ -38,7 +38,7 @@ For making the basicgrid widget resizable, you have to add the property `"allowC
 }
 ```
 
-## Demo :
+## Demo
 [Demo](http://salviadev.github.io/demos/grid-drag-resize.html)
 
 [Back to Grid](./Grid)
