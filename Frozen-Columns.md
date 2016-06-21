@@ -36,7 +36,7 @@ Here the columns $index, Name and Type have frozen state
 }
 ```
 
-## Demo :
+## Demo
 [Demo](http://salviadev.github.io/demos/grid-frozen-columns.html)
 
 [Back to Grid](./Grid)
