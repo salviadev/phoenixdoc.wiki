@@ -1,9 +1,9 @@
-***Capabilities :***
 * Row selecting
 * Cell selecting
 * Multi (row) selecting
 
-**Schéma :**
+Schema: 
+
 ```json
 {
     "type": "object",
@@ -29,8 +29,10 @@
     }
 }
 ```
+## Cell selecting
 
-**For cell selecting :**
+Options :
+
 * options.selecting.cell = true
 * options.columns[x].options.selectable = true
 
@@ -59,7 +61,10 @@
 }
 ```
 
-**For row selecting :**
+## Row selecting
+
+Options :
+
 * options.selecting.row = true
 
 ```json
@@ -87,7 +92,10 @@
 }
 ```
 
-**For multi (row) selecting :**
+## Multi (row) selecting
+
+Options: 
+
 * options.selecting.row = true
 * options.selection.multiselect = true
 
@@ -115,7 +123,7 @@
     }
 }
 ```
-
-http://salviadev.github.io/demos/grid-selecting.html
+## Demo
+[Demo](http://salviadev.github.io/demos/grid-selecting.html)
 
 [Back to Grid](./Grid)
