@@ -1,4 +1,4 @@
-* [Description of widget example](#description of widget example)
+* [Description of widget example](#description-of-widget-example)
 * [Demo](#demo)
 
 In the widget description, you need to :
