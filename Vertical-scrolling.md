@@ -1,8 +1,15 @@
-**Requirements :**
+* [Vertical scrolling](#Vertical-scrolling)
+* [Demo](#Demo)
+
+
+## Vertical scrolling
+
+Requirements :
 * height fixed
 * scrolling.vertical = true
 
-***Grid options:***
+Grid options:
+
 ```json
 {
     "$bind": "Pokemon",
@@ -28,7 +35,7 @@
 }
 ```
 
-***Schema*** : 
+Schema : 
 
 ```json
 {
@@ -56,7 +63,7 @@
 }
 ```
 
-***Example*** : 
+## Demo
 [Demo](http://salviadev.github.io/demos/grid-scroll-y.html)
 
 [Back to Grid](./Grid)
