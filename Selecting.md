@@ -1,6 +1,6 @@
 * [Cell selecting](#cell-selecting)
 * [Row selecting](#row-selecting)
-* [Multi (row) selecting](#cell-selecting)
+* [Multi (row) selecting](#multi-row-selecting)
 
 Schema: 
 
