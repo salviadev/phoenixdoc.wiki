@@ -4,6 +4,8 @@ June 22, 2016
 * [Grid Selecting](Selecting)
 * [Grid Frozen columns](Frozen Columns)
 * [Grid Movable and resizable columns](Movable and resizable columns)
+* [Authoring Live demo](http://salviadev.github.io/demos/authoring/authoring01.html)
+
 
 June 2, 2016
 * [`$beforeExecute` for datasets](./Dataset-definition)
