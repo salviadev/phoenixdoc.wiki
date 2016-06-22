@@ -1,3 +1,6 @@
+June 22, 2016
+* [Grid scrolling](Vertical scrolling)
+
 June 2, 2016
 * [`$beforeExecute` for datasets](./Dataset-definition)
 
