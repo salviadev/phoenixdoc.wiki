@@ -1,5 +1,9 @@
 June 22, 2016
 * [Grid scrolling](Vertical scrolling)
+* [Grid Custom Renderers](Custom Renderers)
+* [Grid Selecting](Selecting)
+* [Grid Frozen columns](Frozen Columns)
+* [Grid Movable and resizable columns](Movable and resizable columns)
 
 June 2, 2016
 * [`$beforeExecute` for datasets](./Dataset-definition)
