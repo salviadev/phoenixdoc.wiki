@@ -1,5 +1,10 @@
+Allow to show hierarchical data.
+
+* [Structure of data]
 * [Configuration](#configuration)
 * [Demo](#demo)
+
+## Structure of data
 
 ## Configuration
 
