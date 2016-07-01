@@ -1,7 +1,10 @@
-* [Movable columns](#movable-columns)
+* [Configuration](#configuration)
 * [Demo](#demo)
 
-## Movable columns
+## Configuration
+
+* `expandingProperty`
+* pseudo column `$expand`
  
 
 ## Demo
