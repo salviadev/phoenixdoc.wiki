@@ -1,6 +1,6 @@
 Allow to show hierarchical data.
 
-* [Structure of data]
+* [Structure of data](#structure-of-data)
 * [Configuration](#configuration)
 * [Demo](#demo)
 
