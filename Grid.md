@@ -12,5 +12,6 @@ The Widget grid is used to show an array relationship as a grid.
 * [Vertical scrolling](Vertical scrolling)
 * [Custom Renderers](Custom Renderers)
 * [Movable and resizable columns](Movable and resizable columns)
+* [Tree Grid](Tree Grid)
 
 [Back to UX Home](./UX)
