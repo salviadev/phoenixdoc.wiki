@@ -1,3 +1,8 @@
+August 15, 2016
+* [Tabs for pages && forms](http://salviadev.github.io/demos/authoring/authoring01.html)
+* Grid totals
+* Save preferences
+
 June 22, 2016
 * [Grid scrolling](Vertical scrolling)
 * [Grid Custom Renderers](Custom Renderers)
