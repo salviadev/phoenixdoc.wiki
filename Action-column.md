@@ -75,7 +75,7 @@ Form:
                     {
                         "$bind": "firstName",
                         "options": {
-                            "$action": "edit",
+                            "actionName": "edit",
                         }
                     }
 
