@@ -88,6 +88,14 @@ In the above example we use $url.idop to refer  the search part of url.(for /xxx
 //GET  /api/rest/users?userId=toto&details=1
 ```
 
+```javascript
+"$params": {
+    "$url": "/api/rest/user({{$url.id}})"
+}
+
+//GET  /api/rest/user(1)
+```
+
 
 
 ### ``$output``
