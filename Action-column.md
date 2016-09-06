@@ -71,7 +71,14 @@ Form:
                             "type": "default", //default/danger/info/important/primary/warning
                             "size": "lg"       //sm/normal/lg default sm
                         }
+                    },
+                    {
+                        "$bind": "firstName",
+                        "options": {
+                            "$action": "edit",
+                        }
                     }
+
                 ]
             }
         }
