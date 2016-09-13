@@ -1,5 +1,6 @@
 September 15, 2016
 * [Inter-form communication by events](Inter-form-communication)
+* [Store data in form](Store any data in form)
 
 August 15, 2016
 * Show images in forms
