@@ -2,7 +2,7 @@
 
 Example
 
-```
+```javascript
 ui.showModalForm({
     name: 'user', // form name 
     meta: 'user', // meta name
