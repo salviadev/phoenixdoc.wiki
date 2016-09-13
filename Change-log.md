@@ -7,7 +7,7 @@ August 15, 2016
 * Grid totals
 * Grid inline editing
 * Save preferences
-* Grid Tree
+* [Grid Tree](Tree Grid)
 
 June 22, 2016
 * [Grid scrolling](Vertical scrolling)
