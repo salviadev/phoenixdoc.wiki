@@ -22,8 +22,7 @@
 * [Popup Boxes](Popup-Boxes)
 * [Authoring](Form-Authoring)
 * [Nested Forms](Nested-Forms)
-
-
+* [Modal Forms](Modal-Forms)
 
 ###Modules
 * [Widget definition](Widget-definition)
