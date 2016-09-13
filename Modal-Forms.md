@@ -3,6 +3,8 @@
 Example
 
 ```javascript
+
+//Open modal form
 ui.showModalForm({
     name: 'user', // form name 
     meta: 'user', // meta name
