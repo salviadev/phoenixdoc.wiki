@@ -1,4 +1,4 @@
-If you have a multi-form page you can access another  form via the Form Manager:
+If you have a multi-form page you can broadcast events between forms:
 
 ```javascript
 
