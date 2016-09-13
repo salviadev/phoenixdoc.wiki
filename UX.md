@@ -18,7 +18,7 @@
 ###Forms
 * [Widget Form](Widget-Form)
 * [Inter-form communication](Inter-form communication)
-* [Store user data](Store any data in form)
+* [Store data in form](Store any data in form)
 * [Popup Boxes](Popup-Boxes)
 * [Authoring](Form-Authoring)
 * [Nested Forms](Nested-Forms)
