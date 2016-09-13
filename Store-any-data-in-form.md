@@ -1,6 +1,6 @@
 [Demo](http://salviadev.github.io/demos/forms/form-data.html)
 
-To store any data in a form add the entry 'data' in the layout of the form.
+To store any data in a form add the property `data` in the layout of the form.
 
 Example: 
 ```javascript
@@ -23,5 +23,7 @@ Example:
 }
 
 ```
+
+
 
 [Back to UX Home](./UX)
