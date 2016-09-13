@@ -1,6 +1,6 @@
 
 
-Example
+Open modal form: 
 
 ```javascript
 
@@ -11,6 +11,27 @@ ui.showModalForm({
     controller: 'fp1.user.controller', // controller
     options: { "title": "Users", "buttons": [{ "pattern": "validate" }] } // modal title && buttons
 })
+```
+
+Controller: 
+
+```javascript
+
+class UserModalFormController extends _ui.FormController {
+    onValidate(action, model, form) {
+        model.$save().then(function (data) {
+            form.broadcast('event-refresh', null);
+        }).catch(function (ex) {
+        });
+    }
+    onEventRefresh(action, model, form) {
+        modal.close();
+    }
+    onModelChanged(action, model, form, modal) {
+        super.onModelChanged(action, model, form, modal);
+   }
+};
+_customData.register('fp1.user-modal.controller', new UserModalFormController());
 ```
 
 [Back to UX Home](./UX)
