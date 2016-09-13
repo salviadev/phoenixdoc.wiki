@@ -9,7 +9,7 @@ Example:
     "form": "true",
     "data": {
         "datasets": {},
-	"defaultUser": {
+        "defaultUser": {
             "firstName": "John",
             "lastName": "Doe"
         }			
