@@ -24,6 +24,31 @@ Example:
 
 ```
 
+Access form's data from controller: 
+
+```javascript
+{
+    "name": "user",
+    "form": "true",
+    "data": {
+        "datasets": {},
+        "defaultUser": {
+            "firstName": "John",
+            "lastName": "Doe"
+        }			
+    },
+    "$type": "block",
+    "$items": [
+        { "$bind": "firstName" },
+        { "$bind": "lastName" },
+        { "$bind": "fullName" }
+    ]
+}
+
+```
+
+ 
+
 
 
 [Back to UX Home](./UX)
