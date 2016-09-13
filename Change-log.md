@@ -1,5 +1,5 @@
 September 15, 2016
-* [Inter-form communication by events](Custom Renderers)
+* [Inter-form communication by events](Inter-form-communication)
 
 August 15, 2016
 * Show images in forms
