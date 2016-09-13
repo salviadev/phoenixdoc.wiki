@@ -1,3 +1,5 @@
+September 15, 2016
+* [Inter-form communication by events](Custom Renderers)
 August 15, 2016
 * Show images in forms
 * [Tabs for pages && forms](http://salviadev.github.io/demos/authoring/authoring01.html)
