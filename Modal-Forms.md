@@ -18,13 +18,13 @@ Controller:
 ```javascript
 
 class UserModalFormController extends _ui.FormController {
-    onValidate(action, model, form) {
+    onValidate(action, model, form, modal) {
         model.$save().then(function (data) {
             form.broadcast('event-refresh', null);
         }).catch(function (ex) {
         });
     }
-    onEventRefresh(action, model, form) {
+    onEventRefresh(action, model, form, modal) {
         modal.close();
     }
     onModelChanged(action, model, form, modal) {
