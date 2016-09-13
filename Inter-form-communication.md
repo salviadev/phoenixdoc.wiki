@@ -1,4 +1,4 @@
-## Demo
+
 [Demo](http://salviadev.github.io/demos/forms/form-ifc.html)
 
 If you have a multi-form page you can broadcast events between forms:
