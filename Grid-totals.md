@@ -48,17 +48,6 @@ You have to know that "total" property isn't really binded to principal grid.
 
 In this example, we update the summary grid like this :
 ``` javascript
-"properties": {
-	"Pokemons": {
-		"type": "array",
-		"items": { "$ref": "#/definitions/Pokemon" }
-	},
-	"Summary": {
-		"type": "array",
-		"items": { "$ref": "#/definitions/Pokemon" }
-	}
-}
-```
 if (action.property === "$links.upd") {
 	data.Summary.get(0).Price = data.Summary.get(0).Price + 20;
 	data.Summary.get(0).PV = data.Summary.get(0).PV + 32;
