@@ -2,6 +2,7 @@ September 15, 2016
 * [Inter-form communication by events](Inter-form-communication)
 * [Store data in form](Store any data in form)
 * [Open Modal Forms ](Modal-Forms)
+* Grid edit bottom
 
 August 15, 2016
 * Show images in forms
