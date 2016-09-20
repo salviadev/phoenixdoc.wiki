@@ -1,1 +1,1 @@
-[Demo](http://salviadev.github.io/grid-detail-bottom-edit.html)
+[Demo](http://salviadev.github.io/demos/grid-detail-bottom-edit.html)
