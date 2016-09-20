@@ -16,7 +16,7 @@ In this case, we manipulate reference of image.
 var data = { firstName: "John", lastName: "Doe", photo: "./camus.jpg" };
 ```
 
-You can see demo for more informations...
+You can see [demo](http://salviadev.github.io/demos/image.html) for more informations...
 
 # Image
 In this case, we manipulate stream of image, in base64 format.
@@ -33,3 +33,5 @@ In this case, we manipulate stream of image, in base64 format.
 	"photo": { "title": "Photo", "type": "string", "format": "stream" }
 },
 ```
+
+You can see [demo](http://salviadev.github.io/demos/imageurl.html) for more informations...
