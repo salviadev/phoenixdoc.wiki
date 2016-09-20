@@ -7,7 +7,7 @@ September 15, 2016
 August 15, 2016
 * [Show images in forms](Show images in forms)
 * [Tabs for pages && forms](http://salviadev.github.io/demos/authoring/authoring01.html)
-* Grid totals
+* [Grid totals](Grid totals)
 * Grid inline editing
 * Save preferences
 * [Grid Tree](Tree Grid)
