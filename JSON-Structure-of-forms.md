@@ -99,6 +99,66 @@
 * $inline: correspond au css display positionné en inline dans une colonne, appliqué sur le contenu => $inline : true
 * $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
 
+
+## Libellés
+Pour des soucis de design et d'ergonomie, plusieurs solutions ont été implémentées afin de placer les libellés :
+### labelCol
+``` javascript
+{
+	"$bind": "toggleRemise",
+	"$widget": "grpbtn",
+	"options": {
+		"columns": true,
+		"labelCol": 4
+	}
+}
+```
+Par défaut, "labelCol" (le nombre de colonnes prévues pour le libellé) est de 3, mais il est possible de changer ce paramètre grâce à cette propriété.
+### metaLabel
+``` javascript
+{
+	"$type": "row",
+	"$items": [
+		{
+			"$items": [
+				{
+					"$type": "block",
+					"$items": [
+						{
+							"$bind": "$$meta-label",
+							"options": {
+								"columns": true,
+								"$bind": "clients.$selected.quotite"
+							}
+						}
+					]
+				}
+			],
+			"$colSize": 2
+		},
+		{
+			"$items": [
+				{
+					"$type": "block",
+					"$items": [
+						{
+							"$bind": "clients.$selected.quotite",
+							"options": {
+								"maxWidth": "12em",
+								"titleIsHidden": true
+							}
+						}
+					]
+				}
+			],
+			"$colSize": 10
+		}
+	]
+}
+```
+Le bind "$$meta-label" permet de définir un libellé d'un champ qu'on référencera avec la propriété "$bind".
+Il est d'usage, et plus pratique, d'expérience, de définir placer les différents champs d'un formulaire comme dans l'exemple ci-dessus.
+
 ## Contrôles ou widgets dans une form
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/forms/controls.png)
