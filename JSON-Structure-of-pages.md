@@ -204,7 +204,7 @@
 
 ## Libellés
 Pour des soucis de design et d'ergonomie, plusieurs solutions ont été implémentées afin de placer les libellés :
-# labelCol
+### labelCol
 ``` javascript
 {
 	"$bind": "toggleRemise",
@@ -216,7 +216,7 @@ Pour des soucis de design et d'ergonomie, plusieurs solutions ont été impléme
 }
 ```
 Par défaut, "labelCol" (le nombre de colonnes prévues pour le libellé) est de 3, mais il est possible de changer ce paramètre grâce à cette propriété.
-# metaLabel
+### metaLabel
 ``` javascript
 {
 	"$type": "row",
