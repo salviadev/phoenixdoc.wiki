@@ -20,6 +20,7 @@ Integer (16 bits)
 ```javascript
 "Count": {
     "title": "Count",
+    "type": "integer",
     "format": "int16" 
 }
 ```
@@ -28,7 +29,7 @@ Integer 64 bits
 ```javascript
 "Count": {
     "title": "Count",
-    "type": "string",
+    "type": "integer",
     "format": "int64" 
 }
 ```
