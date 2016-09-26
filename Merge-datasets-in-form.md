@@ -41,3 +41,5 @@ _**Pour rappel** : la sortie d'un dataset de type "basic" est définie dans "$ou
 _Par défaut, cette valeur est "$data"._
 
 Après ceci, nous pourrons avoir accès aux deux datasets "ds1" et "ds2" dans le **form** et dans le **controller**.
+
+[Back to Change log](./Change log)
