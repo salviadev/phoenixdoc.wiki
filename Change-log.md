@@ -3,6 +3,7 @@ September 15, 2016
 * [Store data in form](Store any data in form)
 * [Open Modal Forms ](Modal-Forms)
 * [Grid edit bottoms](Grid-Edit-Bottom)
+* [Merge datasets in form](Merge datasets in form)
 
 August 15, 2016
 * [Show images in forms](Show images in forms)
