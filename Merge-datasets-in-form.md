@@ -1,4 +1,4 @@
-Demo
+[Demo](http://salviadev.github.io/demos/merge_datasets.html)
 
 ``` javascript
 "datasets": {
