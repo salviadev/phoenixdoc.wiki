@@ -231,6 +231,7 @@ Il est d'usage, et plus pratique, d'expérience, de définir placer les différe
 
 * $ref
 * $refProperty
+* $refController
 
 [(Voir detail)](https://github.com/salviadev/phoenixdoc/wiki/Nested-Forms)
 
