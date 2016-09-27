@@ -8,6 +8,7 @@
     "name": "formname",
     "$type": "block",
     "datasets": {},
+    "data": {},
     "$items": [],
     "form": true
 }
@@ -16,6 +17,7 @@
 * name : nom du form => name: "formname"
 * $type : type de conteneur : block (simple) ou row (en colonne) => $type: "block"
 * $items : contenu du type de conteneur choisi (block ou row) => $items: [{}, {}]
+* data: définir n'importe quelle donnée ici pour s'en servir après => data: {datasets: {}, user: {firstname: "Jean"}}
 * datasets: objet contenant de sources de données => datasets: {}
 * form : la structure est la même qu'une page, à true précise que c'est une form pas une page => "form": true
 
