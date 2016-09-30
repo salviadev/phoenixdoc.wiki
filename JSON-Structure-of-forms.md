@@ -15,7 +15,7 @@
 
 ```
 * name : nom du form => name: "formname"
-* $type : type de conteneur : block (simple) ou row (en colonne) => $type: "block"
+* $type : type de conteneur : block (simple), row (en colonne), html ou accordion => $type: "block"
 * $items : contenu du type de conteneur choisi (block ou row) => $items: [{}, {}]
 * data: définir n'importe quelle donnée ici pour s'en servir après => data: {datasets: {}, user: {firstname: "Jean"}}
 * datasets: objet contenant de sources de données => datasets: {}
@@ -62,7 +62,7 @@
 * $fieldsOptions: les options appliqués sur les noeuds (controles ou widget) contenu dans une block
 * $inline: correspond au css display positionné en inline, appliqué sur le contenu => $inline : true
 * $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
-* "$sticky": Figer un block pour l'empecher d'être caché suite à un scroll. Deux valeurs possibles "top" ou "bottom" => $sticky: "top"
+* $sticky: Figer un block pour l'empecher d'être caché suite à un scroll. Deux valeurs possibles "top" ou "bottom" => $sticky: "top"
 
 ## Row (block de type colonne) dans une form
 
@@ -162,6 +162,50 @@ Par défaut, "labelCol" (le nombre de colonnes prévues pour le libellé) est de
 ```
 Le bind "$$meta-label" permet de définir un libellé d'un champ qu'on référencera avec la propriété "$bind".
 Il est d'usage, et plus pratique, d'expérience, de définir placer les différents champs d'un formulaire comme dans l'exemple ci-dessus.
+
+## accordion ou onglets dans une form
+
+```json
+
+{
+            "$type": "accordion",
+            "$widget": "tabs",
+            "$items": [
+                {
+                    "$type": "accordion-group",
+                    "$title": {
+                        "value": "Options"
+                    },
+                    "opened": true,
+                    "$items": []
+                },
+                {
+                    "$type": "accordion-group",
+                    "$title": {
+                        "value": "Filtre"
+                    },
+                    "$items": []
+                },
+                {
+                    "$type": "accordion-group",
+                    "$title": {
+                        "value": "Choix de colonnes"
+                    },
+                    "$items": []
+                }
+            ]
+}
+
+```
+
+* $type ("accordion") : type de conteneur accordion => $type: "accordion"
+* $widget: défini à "tabs" si l'accordion est de type onglets => $widget: "tabs"
+* $items: une liste d'objets (group ou onglet) où chaque objet a les propriétés suivantes :
+** $type ("accordion-group"): type du contenu d'un group (onglet) => $type: "accordion-group"
+** $title: même que le titre d'un block
+** $items: même que le contenu d'un block
+** opened: l'objet ouvert par défaut parmi la liste
+
 
 ## Contrôles ou widgets dans une form
 
