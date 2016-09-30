@@ -33,6 +33,7 @@
     "$items": [
         {
             "$type": "block",
+            "$sticky": "top"
             "$items": []
         },
         {
@@ -61,6 +62,7 @@
 * $fieldsOptions: les options appliqués sur les noeuds (controles ou widget) contenu dans une block
 * $inline: correspond au css display positionné en inline, appliqué sur le contenu => $inline : true
 * $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
+* "$sticky": Figer un block pour l'empecher d'être caché suite à un scroll. Deux valeurs possibles "top" ou "bottom" => $sticky: "top"
 
 ## Row (block de type colonne) dans une form
 
