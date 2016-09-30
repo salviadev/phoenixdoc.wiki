@@ -103,6 +103,48 @@
 * $inline: correspond au css display positionné en inline dans une colonne, appliqué sur le contenu => $inline : true
 * $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
 
+## accordion ou onglets dans une form
+
+```json
+
+{
+            "$type": "accordion",
+            "$widget": "tabs",
+            "$items": [
+                {
+                    "$type": "accordion-group",
+                    "$title": {
+                        "value": "Options"
+                    },
+                    "opened": true,
+                    "$items": []
+                },
+                {
+                    "$type": "accordion-group",
+                    "$title": {
+                        "value": "Filtre"
+                    },
+                    "$items": []
+                },
+                {
+                    "$type": "accordion-group",
+                    "$title": {
+                        "value": "Choix de colonnes"
+                    },
+                    "$items": []
+                }
+            ]
+}
+
+```
+
+* $type ("accordion") : type de conteneur accordion => $type: "accordion"
+* $widget: défini à "tabs" si l'accordion est de type onglets => $widget: "tabs"
+* $items: une liste d'objets (group ou onglet) où chaque objet a les propriétés suivantes :
+- $type ("accordion-group"): type du contenu d'un group (onglet) => $type: "accordion-group"
+- $title: même que le titre d'un block
+- $items: même que le contenu d'un block
+- opened: l'objet ouvert par défaut parmi la liste
 
 ## Libellés
 Pour des soucis de design et d'ergonomie, plusieurs solutions ont été implémentées afin de placer les libellés :
@@ -162,49 +204,6 @@ Par défaut, "labelCol" (le nombre de colonnes prévues pour le libellé) est de
 ```
 Le bind "$$meta-label" permet de définir un libellé d'un champ qu'on référencera avec la propriété "$bind".
 Il est d'usage, et plus pratique, d'expérience, de définir placer les différents champs d'un formulaire comme dans l'exemple ci-dessus.
-
-## accordion ou onglets dans une form
-
-```json
-
-{
-            "$type": "accordion",
-            "$widget": "tabs",
-            "$items": [
-                {
-                    "$type": "accordion-group",
-                    "$title": {
-                        "value": "Options"
-                    },
-                    "opened": true,
-                    "$items": []
-                },
-                {
-                    "$type": "accordion-group",
-                    "$title": {
-                        "value": "Filtre"
-                    },
-                    "$items": []
-                },
-                {
-                    "$type": "accordion-group",
-                    "$title": {
-                        "value": "Choix de colonnes"
-                    },
-                    "$items": []
-                }
-            ]
-}
-
-```
-
-* $type ("accordion") : type de conteneur accordion => $type: "accordion"
-* $widget: défini à "tabs" si l'accordion est de type onglets => $widget: "tabs"
-* $items: une liste d'objets (group ou onglet) où chaque objet a les propriétés suivantes :
-** $type ("accordion-group"): type du contenu d'un group (onglet) => $type: "accordion-group"
-** $title: même que le titre d'un block
-** $items: même que le contenu d'un block
-** opened: l'objet ouvert par défaut parmi la liste
 
 
 ## Contrôles ou widgets dans une form
