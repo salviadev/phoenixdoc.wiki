@@ -171,7 +171,7 @@
 ```
 
 * $type : type de conteneur html => $type: "html"
-* $html:  contenu html => $html: "<div>Bienvenue</div>"
+* $html:  contenu html => $html: "<span>Bienvenue</span>"
 * $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
 * $items: liste des contrôles bindé avec le contenu html : 
     - $htmlParent: l'id d'une balise html dans le contenu
