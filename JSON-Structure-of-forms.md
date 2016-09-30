@@ -146,6 +146,38 @@
        - $items: même que le contenu d'un block
        - opened: l'objet ouvert par défaut parmi la liste
 
+
+## Html dans une form
+
+```json
+
+{
+				"$type": "html",
+				"$html": "<h1>Name</h1> : <span id='first'></span> <span id='last'></span>",
+				"$items": [
+					{
+						"$htmlParent": "first",
+						"$bind": "firstname",
+						"$readOnly": true
+					},
+					{
+						"$htmlParent": "last",
+						"$bind": "lastname",
+						"$readOnly": true
+					}
+				]
+			}
+
+```
+
+* $type : type de conteneur html => $type: "html",
+* $html:  contenu html => $html: "<h1> Bienvenue </h1>"
+* $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
+* $items: liste des contrôles bindé avec le contenu html : 
+ - $htmlParent: l'id d'une balise html dans le contenu
+ - $bind: nom du contrôle
+ - $readOnly: contrôle en lecture seul
+
 ## Libellés
 Pour des soucis de design et d'ergonomie, plusieurs solutions ont été implémentées afin de placer les libellés :
 ### labelCol
