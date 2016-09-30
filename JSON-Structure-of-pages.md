@@ -53,6 +53,7 @@
 
 * $type : type de conteneur : block (simple) => $type: "block"
 * $items : contenu du conteneur => $items: [{}, {}]
+* $sticky: Figer un block pour l'empecher d'être caché suite à un scroll. Deux valeurs possibles "top" ou "bottom" => $sticky: "top"
 
 ## Row (block de type colonne) dans une page
 
