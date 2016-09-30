@@ -138,10 +138,10 @@
 
 ```
 
-* $type ("accordion") : type de conteneur accordion => $type: "accordion"
+* $type : type de conteneur accordion => $type: "accordion"
 * $widget: défini à "tabs" si l'accordion est de type onglets => $widget: "tabs"
 * $items: une liste d'objets (group ou onglet) où chaque objet a les propriétés suivantes :
-       - $type ("accordion-group"): type du contenu d'un group (onglet) => $type: "accordion-group"
+       - $type : type du contenu d'un group (onglet) => $type: "accordion-group"
        - $title: même que le titre d'un block
        - $items: même que le contenu d'un block
        - opened: l'objet ouvert par défaut parmi la liste
