@@ -96,6 +96,64 @@
 * $colSize : largeur d'une colonne en 12 (voir grid de bootstrap) sans tenir compte de taille d'écran => "$colSize": 6
 * $customColSize: largeur d'une colonne en fonction de différentes tailles d'écran col-lg-x col-md-x col-sm-x col-xs-x (voir grid de bootstrap). Pour aller plus loin que $colSize
 
+## Accordion ou onglet dans une page
+
+```json
+
+{
+            "$type": "accordion",
+            "$widget": "tabs",
+            "$items": [
+                {
+                    "$type": "accordion-group",
+                    "$title": {
+                        "value": "Options"
+                    },
+                    "opened": true,
+                    "$items": []
+                },
+                {
+                    "$type": "accordion-group",
+                    "$title": {
+                        "value": "Filtre"
+                    },
+                    "$items": []
+                },
+                {
+                    "$type": "accordion-group",
+                    "$title": {
+                        "value": "Choix de colonnes"
+                    },
+                    "$items": []
+                }
+            ]
+}
+
+```
+
+* $type : type de conteneur accordion => $type: "accordion"
+* $widget: défini à "tabs" si l'accordion est de type onglets => $widget: "tabs"
+* $items: une liste d'objets (group ou onglet) où chaque objet a les propriétés suivantes :
+       - $type : type du contenu d'un group (onglet) => $type: "accordion-group"
+       - $title: même que le titre d'un block
+       - $items: même que le contenu d'un block
+       - opened: l'objet ouvert par défaut parmi la liste
+
+
+## Html dans une page
+
+```json
+
+{
+	"$type": "html",
+	"$html": "<h1>Bienvenue</h1>"
+}
+
+```
+
+* $type : type de conteneur html => $type: "html"
+* $html:  contenu html => $html: "<balise>Bienvenue</balise>"
+
 ## [Widget dans une page](https://github.com/salviadev/phoenixdoc/wiki/Widget-definition)
 
 ```json
