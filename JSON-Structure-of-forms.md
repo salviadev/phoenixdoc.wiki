@@ -63,6 +63,7 @@
 * $inline: correspond au css display positionné en inline, appliqué sur le contenu => $inline : true
 * $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
 * $sticky: Figer un block pour l'empecher d'être caché suite à un scroll. Deux valeurs possibles "top" ou "bottom" => $sticky: "top"
+* $style: Style du block (classes css) => "$style": "block-order"
 
 ## Row (block de type colonne) dans une form
 
@@ -102,6 +103,7 @@
 * $fieldsOptions: les options appliqués sur les noeuds (controles ou widget) contenu dans une row
 * $inline: correspond au css display positionné en inline dans une colonne, appliqué sur le contenu => $inline : true
 * $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
+* $style: Style du block (classes css) => "$style": "block-order"
 
 ## Accordion ou onglets dans une form
 
@@ -145,6 +147,7 @@
        - $title: même que le titre d'un block
        - $items: même que le contenu d'un block
        - opened: l'objet ouvert par défaut parmi la liste
+* $style: Style du block (classes css) => "$style": "block-order"
 
 
 ## Html dans une form
@@ -177,6 +180,7 @@
     - $htmlParent: l'id d'une balise html dans le contenu
     - $bind: nom du contrôle
     - $readOnly: contrôle en lecture seul
+* $style: Style du block (classes css) => "$style": "block-order"
 
 ## Libellés
 Pour des soucis de design et d'ergonomie, plusieurs solutions ont été implémentées afin de placer les libellés :
