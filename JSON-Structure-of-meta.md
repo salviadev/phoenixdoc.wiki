@@ -10,6 +10,8 @@
   "properties": {}, // propriété de l'objet
   "links": {}, // actions de l'objet
   "states": {}, // états de propriétés de l'objet
+  "definitions": {}, // définir des structures réutilisables, on peut y mettre n'importe quel type
+  "allOf": [], // intégration de plusieurs parties définies séparément
   "name": "formename" // nom du formulaire
 }
 
@@ -58,7 +60,8 @@
         "lookups": {}, // source de données lookup
         "properties": {}, // propriétés de l'objet
         "links": {}, // liens ou actions de l'objet
-        "states": {} // états de propriétés de l'objet
+        "states": {} // états de propriétés de l'objet,
+        "allOf": [], // intégration de plusieurs parties définies séparément
     }
 }
 
