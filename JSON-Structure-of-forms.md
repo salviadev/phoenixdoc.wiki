@@ -174,9 +174,9 @@
 * $html:  contenu html => $html: "<h1> Bienvenue </h1>"
 * $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
 * $items: liste des contrôles bindé avec le contenu html : 
- - $htmlParent: l'id d'une balise html dans le contenu
- - $bind: nom du contrôle
- - $readOnly: contrôle en lecture seul
+    - $htmlParent: l'id d'une balise html dans le contenu
+    - $bind: nom du contrôle
+    - $readOnly: contrôle en lecture seul
 
 ## Libellés
 Pour des soucis de design et d'ergonomie, plusieurs solutions ont été implémentées afin de placer les libellés :
