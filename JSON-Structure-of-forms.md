@@ -141,10 +141,10 @@
 * $type ("accordion") : type de conteneur accordion => $type: "accordion"
 * $widget: défini à "tabs" si l'accordion est de type onglets => $widget: "tabs"
 * $items: une liste d'objets (group ou onglet) où chaque objet a les propriétés suivantes :
-- $type ("accordion-group"): type du contenu d'un group (onglet) => $type: "accordion-group"
-- $title: même que le titre d'un block
-- $items: même que le contenu d'un block
-- opened: l'objet ouvert par défaut parmi la liste
+       - $type ("accordion-group"): type du contenu d'un group (onglet) => $type: "accordion-group"
+       - $title: même que le titre d'un block
+       - $items: même que le contenu d'un block
+       - opened: l'objet ouvert par défaut parmi la liste
 
 ## Libellés
 Pour des soucis de design et d'ergonomie, plusieurs solutions ont été implémentées afin de placer les libellés :
