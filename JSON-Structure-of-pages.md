@@ -54,6 +54,7 @@
 * $type : type de conteneur : block (simple) => $type: "block"
 * $items : contenu du conteneur => $items: [{}, {}]
 * $sticky: Figer un block pour l'empecher d'être caché suite à un scroll. Deux valeurs possibles "top" ou "bottom" => $sticky: "top"
+* $style: Style du block (classes css) => "$style": "block-order"
 
 ## Row (block de type colonne) dans une page
 
@@ -95,6 +96,7 @@
 * $items : contenu du conteneur => $items: [{}, {}]
 * $colSize : largeur d'une colonne en 12 (voir grid de bootstrap) sans tenir compte de taille d'écran => "$colSize": 6
 * $customColSize: largeur d'une colonne en fonction de différentes tailles d'écran col-lg-x col-md-x col-sm-x col-xs-x (voir grid de bootstrap). Pour aller plus loin que $colSize
+* $style: Style du block (classes css) => "$style": "block-order"
 
 ## Accordion ou onglet dans une page
 
@@ -138,6 +140,7 @@
        - $title: même que le titre d'un block
        - $items: même que le contenu d'un block
        - opened: l'objet ouvert par défaut parmi la liste
+* $style: Style du block (classes css) => "$style": "block-order"
 
 
 ## Html dans une page
@@ -153,6 +156,7 @@
 
 * $type : type de conteneur html => $type: "html"
 * $html:  contenu html => $html: "<balise>Bienvenue</balise>"
+* $style: Style du block (classes css) => "$style": "block-order"
 
 ## [Widget dans une page](https://github.com/salviadev/phoenixdoc/wiki/Widget-definition)
 
