@@ -1,5 +1,5 @@
 # Support odata
-* [Verbes (GET, POST, PUT, PATCH, DELETE)](./odata-support-Verbe
+* [Verbes (GET, POST, PUT, PATCH, DELETE)](./odata-support-Verbe)
 
 
 
