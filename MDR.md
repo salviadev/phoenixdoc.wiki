@@ -3,7 +3,7 @@
 * [Odata Extensions] (./Odata-Extensions)
 * [Introduction] (./Odata-Introduction)
 * [Installation et paramétrage] (./Installation-et-paramétrage)
-* [Utilisation] (./Odata-Utilisation)
+* [Utilisation] (./Utilisation)
 * [Support odata] (./Odata-SupportOdata)
 * [Extensions odata] (./Extensions-odata)
 * [Erreurs] (./Odata-Erreurs)
