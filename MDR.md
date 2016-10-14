@@ -5,7 +5,7 @@
 * [Installation et paramétrage] (./Installation-et-paramétrage)
 * [Utilisation] (./Odata-Utilisation)
 * [Support odata] (./Odata-SupportOdata)
-* [Extensions odata] (./Odata-ExtensionsFr)
+* [Extensions odata] (./Extensions-odata)
 * [Erreurs] (./Odata-Erreurs)
 
 [Back to Home](./)
