@@ -1,2 +1,3 @@
 # Support odata
-;## Verbes
+## Verbes (GET, POST, PUT, PATCH, DELETE)
+## sss
