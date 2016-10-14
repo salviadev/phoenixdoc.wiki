@@ -6,6 +6,6 @@
 * [Utilisation] (./Utilisation)
 * [Support odata] (./Support-odata)
 * [Extensions odata] (./Extensions-odata)
-* [Erreurs] (./mdr/Erreurs)
+* [Erreurs] (./Erreurs)
 
 [Back to Home](./)
