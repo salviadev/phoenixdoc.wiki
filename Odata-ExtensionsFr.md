@@ -1,4 +1,4 @@
-# Extensions d'odata
+# Extensions odata
 ## `$filter`
 
  - Opérateur `in`
