@@ -1,5 +1,5 @@
 # Extensions odata
-## `$filter`
+## Paramètre `$filter`
 
  - Opérateur `in`
 ```
