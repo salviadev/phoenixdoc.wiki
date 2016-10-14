@@ -6,3 +6,6 @@
 * [Suppression de schéma du MDR](./odata-utilisation-deleteschema)
 * [Envoie de données d'entité sur le MDR](./odata-utilisation-uploaddataschema)
 * [Visualisation de schéma ou données du MDR](./odata-utilisation-schema)
+
+
+[Back to MDR](./MDR)
