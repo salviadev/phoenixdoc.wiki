@@ -21,13 +21,13 @@ GET {hostname}/data/mdr/{context}/odata/Users(1)
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$select=nom,prenom
 ```
-
+Récupérer le nom et prénom des utilisateurs
 * [$filter](./mdr-support-odata-query-$filter) : 
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Users?$select=nom,prenom&$filter=age lg 18
+GET {hostname}/data/mdr/{context}/odata/Users?$select=nom,prenom&$filter=age ge 18
 ```
-
+Récupérer le nom et prénom des utilisateurs qui ont au moins 18 ans
 
 
 
