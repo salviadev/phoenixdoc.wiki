@@ -207,7 +207,7 @@ Suppression de toutes les utilisateurs
 ```
 DELETE {hostname}/data/mdr/{context}/odata/Users?$filter=age lt 20
 ```
-Suppression de toutes les utilisateurs qui n'ont pas atteint 20 ans
+Suppression des utilisateurs qui n'ont pas encore atteint 20 ans
 
 
 
