@@ -14,7 +14,7 @@ GET {hostname}/data/mdr/{context}/odata/Users
 GET {hostname}/data/mdr/{context}/odata/Users(1)
 ```
 
-**Options : **
+**Options :**
 
 * [$select](./mdr-support-odata-query-$select) : sélectionner les propriétés dont on a besoin
 
