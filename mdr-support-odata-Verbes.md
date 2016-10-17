@@ -5,13 +5,14 @@ On a les quatre types de requêtes possible (GET, POST, PUT, DELETE) pour manipu
 Récupération d'une ou plusieurs ressources avec éventuellement des options. 
 
 **Exemples :**
-* Plusieurs utilisateurs
+* Tous les utilisateurs
 ```
 GET {hostname}/data/mdr/{context}/odata/Users
 ```
 * Un utilisateur par son identifiant
 ```
 GET {hostname}/data/mdr/{context}/odata/Users(1)
+GET {hostname}/data/mdr/{context}/odata/Users(id=1)
 ```
 
 **Options :**
@@ -70,31 +71,52 @@ Récupérer les utilisateurs à partir du 12ième
 GET {hostname}/data/mdr/{context}/odata/Users?$search=
 ```
 
-* [$count](./mdr-support-odata-query-$count) : 
+* [$count](./mdr-support-odata-query-$count) :
+**_.../entity?$count=true :_** ne tient pas compte d'un quelconque filtre
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$count=true
+```
+fournir, avec le résultat de la requête, le nombre total des utilisateurs
+
+**_.../entity/$count :_** tient compte de filtre
+```
+GET {hostname}/data/mdr/{context}/odata/Users/$count?$filter=age ge 20
+```
+récupérer seulement le nombre total des utilisateurs qui ont au moins 20
 
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$count=true
 ```
 fournir, avec le résultat de la requête, le nombre total des utilisateurs
 
-* [$agregation](./mdr-support-odata-query-$agregation) : 
+* [aggregate](./mdr-support-odata-query-aggregate) : $sum, $count
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Users?$agregation=12
+GET {hostname}/data/mdr/{context}/odata/Users?aggregate=$sum(salaire) as totalSalaires
 ```
+Récupérer le total de salaires de tous les utilisateurs
 
-
-* [$format](./mdr-support-odata-query-$format) : 
+* [groupby](./mdr-support-odata-query-groupby) :
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Users?$format=json
+GET {hostname}/data/mdr/{context}/odata/Users?groupby=age
 ```
+Grouper les utilisateurs par age
+
+* [having](./mdr-support-odata-query-having) :
+
+```
+GET {hostname}/data/mdr/{context}/odata/Users?groupby=age&aggregate=$sum(salaire) as totalSalaires&having=totalSaires ge 20000
+```
+Récupérer les groupes d'age qui ont les total de salaires de leurs membres supérieur ou égale 20000
 
 * [$metadata](./mdr-support-odata-query-$metadata) : 
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Users?$metadata=12
+GET {hostname}/data/mdr/{context}/odata/Users(1)/$metadata
 ```
+Récupérer le méta-données de l'utilisateur identifié par 1
+
 
 
 
