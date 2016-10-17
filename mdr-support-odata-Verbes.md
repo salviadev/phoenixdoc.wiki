@@ -29,6 +29,12 @@ GET {hostname}/data/mdr/{context}/odata/Users?$select=nom,prenom&$filter=age ge 
 ```
 Récupérer le nom et prénom des utilisateurs qui ont au moins 18 ans
 
+* [$expand](./mdr-support-odata-query-$expand) : 
+
+```
+GET {hostname}/data/mdr/{context}/odata/Users(3)?$expand=childrens
+```
+Récupérer l'utilisateur qui a l'identifiant 3 avec ses enfants : {id: 3, prenom: "Jean" }
 
 
 [Back to MDR](./MDR)
