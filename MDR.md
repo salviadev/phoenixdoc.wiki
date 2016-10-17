@@ -1,7 +1,7 @@
 * [Administration] (./MDR Administration)
 * [Aggregations] (./Aggregations)
 * [Odata Extensions] (./Odata-Extensions)
-* [Introduction] (./Odata-Introduction)
+* [Introduction] (./mdr-introduction)
 * [Installation et paramétrage] (./mdr-installation-parametrage)
 * [Utilisation] (./mdr-utilisation)
 * [Support odata] (./mdr-support-odata)
