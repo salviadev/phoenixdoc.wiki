@@ -2,7 +2,7 @@
 * [Aggregations] (./Aggregations)
 * [Odata Extensions] (./Odata-Extensions)
 * [Introduction] (./Odata-Introduction)
-* [Installation et paramétrage] (./Installation-et-paramétrage)
+* [Installation et paramétrage] (./mdr-installation-parametrage)
 * [Utilisation] (./mdr-utilisation)
 * [Support odata] (./mdr-support-odata)
 * [Extensions odata] (./mdr-extensions-odata)
