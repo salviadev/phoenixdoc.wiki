@@ -111,6 +111,18 @@ GET {hostname}/data/mdr/{context}/odata/Users(1)/$metadata
 ```
 Récupérer le méta-données de l'utilisateur identifié par 1
 
+### POST
+***
+
+
+
+### PUT
+***
+
+
+
+### DELETE
+***
 
 
 
