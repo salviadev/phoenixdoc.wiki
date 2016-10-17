@@ -1,6 +1,7 @@
 # Support odata
 
-* [Verbes (GET, POST, PUT, PATCH, DELETE)](./odata-support-Verbe)
+* [Verbes (GET, POST, PUT, PATCH, DELETE)](./mdr-support-odata-Verbes)
+* [Query String](./mdr-support-odata-options)
 
 
 
