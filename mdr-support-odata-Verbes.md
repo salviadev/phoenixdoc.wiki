@@ -183,8 +183,6 @@ Accept: application/json
 
 Mettre à jour l'e-mail de Jean (identifié par 5)
 
-
-
 ### DELETE
 ***
 suppression d'une ou plusieurs ressources avec éventuellement des options.
@@ -201,13 +199,13 @@ DELETE {hostname}/data/mdr/{context}/odata/Users(id=5)
 ```
 DELETE {hostname}/data/mdr/{context}/odata/Users
 ```
-Suppression de toutes les utilisateurs
+Suppression de tous les utilisateurs
 
 * Supprimer plusieurs utilisateurs avec filtre ([$filter](./mdr-support-odata-query-$filter))
 ```
 DELETE {hostname}/data/mdr/{context}/odata/Users?$filter=age lt 20
 ```
-Suppression des utilisateurs qui n'ont pas encore atteint 20 ans
+Suppression des tous les utilisateurs qui n'ont pas encore atteint 20 ans
 
 
 
