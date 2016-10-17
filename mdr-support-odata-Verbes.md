@@ -1,10 +1,10 @@
 # Verbes
 On a les quatre types de requêtes possible (GET, POST, PUT, DELETE) pour manipuler des ressources.
 
-# GET
+### GET
 Récupération d'une ou plusieurs ressources avec éventuellement des options. 
 
-;;### Exemples
+**Exemples :**
 * Plusieurs utilisateurs
 GET {hostname}/data/mdr/{context}/odata/Users
 * Un utilisateur
