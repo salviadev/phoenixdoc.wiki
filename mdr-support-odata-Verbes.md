@@ -133,13 +133,16 @@ Accept: application/json
 
 ```
 
-Ajout un nouvelle utilisateur Jean Durant
+Ajout d'un nouvelle utilisateur Jean Durant
 
 
 
 ### PUT
 ***
-* Mettre à jour les propriétés d'un utilisateur par la méthode PUT : 
+Mettre à jour les propriétés d'une ressource par la méthode PUT. La mise à jour est faite intégralement.
+
+**Exemples :**
+* Mettre à jour les propriétés d'un utilisateur : 
 
 ```
 PUT {hostname}/data/mdr/{context}/odata/Users(5)
@@ -161,7 +164,10 @@ Mettre à jour l'e-mail de Jean (identifié par 5)
 
 ### PATCH
 ***
-* Mettre à jour les propriétés d'un utilisateur par la méthode PATCH : 
+Mettre à jour les propriétés d'une ressource par la méthode PATCH. La mise à jour est faite partiellement.
+
+**Exemples :**
+* Mettre à jour les propriétés d'un utilisateur : 
 
 ```
 PATCH {hostname}/data/mdr/{context}/odata/Users(5)
@@ -181,7 +187,27 @@ Mettre à jour l'e-mail de Jean (identifié par 5)
 
 ### DELETE
 ***
-Récupération d'une ou plusieurs ressources avec éventuellement des options. 
+suppression d'une ou plusieurs ressources avec éventuellement des options.
+
+**Exemples :**
+
+* Supprimer un utilisateur identifié
+```
+DELETE {hostname}/data/mdr/{context}/odata/Users(5)
+DELETE {hostname}/data/mdr/{context}/odata/Users(id=5)
+```
+
+* Supprimer plusieurs utilisateurs sans filtre
+```
+DELETE {hostname}/data/mdr/{context}/odata/Users
+```
+Suppression de toutes les utilisateurs
+
+* Supprimer plusieurs utilisateurs avec filtre ([$filter](./mdr-support-odata-query-$filter))
+```
+DELETE {hostname}/data/mdr/{context}/odata/Users?$filter=age lt 20
+```
+Suppression de toutes les utilisateurs qui n'ont pas atteint 20 ans
 
 
 
