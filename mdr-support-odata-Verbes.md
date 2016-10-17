@@ -9,13 +9,23 @@ Récupération d'une ou plusieurs ressources avec éventuellement des options.
 ```
 GET {hostname}/data/mdr/{context}/odata/Users
 ```
-* Un utilisateur
+* Un utilisateur par son identifiant
 ```
 GET {hostname}/data/mdr/{context}/odata/Users(1)
 ```
 
-##Options : 
+**Options : **
 
-la possibilité de ne sélectionner que quelques propriétés ([$select](./mdr-support-odata-query-$select) et d'obtenir un résultat à partir d'un filtre  ([$filter](./mdr-support-odata-query-$filter).
+* ([$select])(./mdr-support-odata-query-$select) : sélectionner les propriétés dont on a besoin
+
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$select=nom,prenom
+```
+
+* ([$filter])(./mdr-support-odata-query-$filter) : 
+
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$select=nom,prenom&$filter=age lg 18
+```
 
 
