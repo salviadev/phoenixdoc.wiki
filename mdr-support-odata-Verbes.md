@@ -1,9 +1,8 @@
 # Verbes
-On a les quatre types de requêtes possible (GET, POST, PUT, DELETE) pour manipuler des ressources.
+On a les quatre types de requêtes possible (GET, POST, PUT, PATCH, DELETE) pour manipuler des ressources.
 
 ### GET
 ***
-
 
 Récupération d'une ou plusieurs ressources avec éventuellement des options. 
 
@@ -113,16 +112,76 @@ Récupérer le méta-données de l'utilisateur identifié par 1
 
 ### POST
 ***
+Création de ressource. 
+
+**Exemples :**
+* Créer un utilisateur  : 
+
+```
+POST {hostname}/data/mdr/{context}/odata/Users
+OData-Version: 4.0
+Content-Type: application/json;odata.metadata=minimal
+Accept: application/json
+
+{
+    "nom": "DURANT",
+    "prenom" : "Jean",
+    "age" : 21,
+    "gender" : "Male",
+    "email" : "jean.durant@example.com"
+}
+
+```
+
+Ajout un nouvelle utilisateur Jean Durant
 
 
 
 ### PUT
 ***
+* Mettre à jour les propriétés d'un utilisateur par la méthode PUT : 
+
+```
+PUT {hostname}/data/mdr/{context}/odata/Users(5)
+OData-Version: 4.0
+Content-Type: application/json;odata.metadata=minimal
+Accept: application/json
+
+{
+    "nom": "DURANT",
+    "prenom" : "Jean",
+    "age" : 21,
+    "gender" : "Male",
+    "email" : "jean@gmail.com"
+}
+
+```
+
+Mettre à jour l'e-mail de Jean (identifié par 5)
+
+### PATCH
+***
+* Mettre à jour les propriétés d'un utilisateur par la méthode PATCH : 
+
+```
+PATCH {hostname}/data/mdr/{context}/odata/Users(5)
+OData-Version: 4.0
+Content-Type: application/json;odata.metadata=minimal
+Accept: application/json
+
+{
+    "email" : "jean@gmail.com"
+}
+
+```
+
+Mettre à jour l'e-mail de Jean (identifié par 5)
 
 
 
 ### DELETE
 ***
+Récupération d'une ou plusieurs ressources avec éventuellement des options. 
 
 
 
