@@ -1,7 +1,7 @@
 # Verbes
-On a les quatre types de requêtes possible (GET, POST, PUT, PATCH, DELETE) pour manipuler des ressources.
+On a les cinq types de requêtes possible (GET, POST, PUT, PATCH, DELETE) pour manipuler des ressources.
 
-### GET
+### 1. GET
 ***
 
 Récupération d'une ou plusieurs ressources avec éventuellement des options. 
@@ -110,7 +110,7 @@ GET {hostname}/data/mdr/{context}/odata/Users(1)/$metadata
 ```
 Récupérer le méta-données de l'utilisateur identifié par 1
 
-### POST
+### 2. POST
 ***
 Création de ressource. 
 
@@ -137,7 +137,7 @@ Ajout d'un nouvelle utilisateur Jean Durant
 
 
 
-### PUT
+### 3. PUT
 ***
 Mettre à jour les propriétés d'une ressource par la méthode PUT. La mise à jour est faite intégralement.
 
@@ -162,7 +162,7 @@ Accept: application/json
 
 Mettre à jour l'e-mail de Jean (identifié par 5)
 
-### PATCH
+### 4. PATCH
 ***
 Mettre à jour les propriétés d'une ressource par la méthode PATCH. La mise à jour est faite partiellement.
 
@@ -183,7 +183,7 @@ Accept: application/json
 
 Mettre à jour l'e-mail de Jean (identifié par 5)
 
-### DELETE
+### 5. DELETE
 ***
 suppression d'une ou plusieurs ressources avec éventuellement des options.
 
