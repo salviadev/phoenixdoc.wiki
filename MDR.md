@@ -4,7 +4,7 @@
 * [Introduction] (./Odata-Introduction)
 * [Installation et paramétrage] (./Installation-et-paramétrage)
 * [Utilisation] (./Utilisation)
-* [Support odata] (./Support-odata)
+* [Support odata] (./mdr-support-odata)
 * [Extensions odata] (./mdr-extensions-odata)
 * [Erreurs] (./Mdr-erreurs)
 
