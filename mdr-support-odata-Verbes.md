@@ -65,13 +65,8 @@ GET {hostname}/data/mdr/{context}/odata/Users?$skip=12
 ```
 Récupérer les utilisateurs à partir du 12ième
 
-* [$search](./mdr-support-odata-query-$search) : 
-
-```
-GET {hostname}/data/mdr/{context}/odata/Users?$search=
-```
-
 * [$count](./mdr-support-odata-query-$count) :
+
 **_.../entity?$count=true :_** ne tient pas compte d'un quelconque filtre
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$count=true
