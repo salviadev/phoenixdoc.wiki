@@ -7,6 +7,8 @@
 * [groupby](./mdr-support-odata-query-groupby)
 * [having](./mdr-support-odata-query-having)
 * [$metadata](./mdr-support-odata-query-$metadata)
-
+* [$top](./mdr-support-odata-query-$top)
+* [$skip](./mdr-support-odata-query-$skip)
+* [$orderby](./mdr-support-odata-query-$orderby)
 
 [Back to Support odata](./mdr-support-odata)
