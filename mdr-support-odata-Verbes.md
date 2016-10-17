@@ -2,6 +2,8 @@
 On a les quatre types de requêtes possible (GET, POST, PUT, DELETE) pour manipuler des ressources.
 
 ### GET
+***
+
 Récupération d'une ou plusieurs ressources avec éventuellement des options. 
 
 **Exemples :**
