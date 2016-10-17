@@ -6,9 +6,13 @@ Récupération d'une ou plusieurs ressources avec éventuellement des options.
 
 **Exemples :**
 * Plusieurs utilisateurs
+```
 GET {hostname}/data/mdr/{context}/odata/Users
+```
 * Un utilisateur
+```
 GET {hostname}/data/mdr/{context}/odata/Users(1)
+```
 
 ##Options : 
 
