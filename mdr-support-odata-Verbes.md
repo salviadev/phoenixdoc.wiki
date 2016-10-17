@@ -79,10 +79,6 @@ GET {hostname}/data/mdr/{context}/odata/Users/$count?$filter=age ge 20
 ```
 récupérer seulement le nombre total des utilisateurs qui ont au moins 20
 
-```
-GET {hostname}/data/mdr/{context}/odata/Users?$count=true
-```
-fournir, avec le résultat de la requête, le nombre total des utilisateurs
 
 * [aggregate](./mdr-support-odata-query-aggregate) : $sum, $count
 
