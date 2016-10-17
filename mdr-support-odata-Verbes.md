@@ -16,13 +16,13 @@ GET {hostname}/data/mdr/{context}/odata/Users(1)
 
 **Options : **
 
-* ([$select])(./mdr-support-odata-query-$select) : sélectionner les propriétés dont on a besoin
+* [$select](./mdr-support-odata-query-$select) : sélectionner les propriétés dont on a besoin
 
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$select=nom,prenom
 ```
 
-* ([$filter])(./mdr-support-odata-query-$filter) : 
+* [$filter](./mdr-support-odata-query-$filter) : 
 
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$select=nom,prenom&$filter=age lg 18
