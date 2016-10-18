@@ -6,7 +6,7 @@ l'option **$metadata** permet de récupérer les méta-données des entités sou
 GET {hostname}/data/mdr/{context}/odata/$metadata
 ```
 
-* Récupérer les méta-données d'une entité avec ses propriétés
+* Récupérer les méta-données d'une entité
 ```
 GET {hostname}/data/mdr/{context}/odata/$metadata#entity / entity : une entité
 GET {hostname}/data/mdr/{context}/odata/$metadata#Users
