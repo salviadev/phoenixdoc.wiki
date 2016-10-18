@@ -1,11 +1,12 @@
 # Tri ($orderby)
 l'option **$orderby** nous permet de faire des tri (ascendant ou descendant) sur une ou plusieurs propriétés.
 
-Synthaxe : **$orderby=propriete1,propriete2 asc,propriete3 desc,...**
+Synthaxe : **$orderby=parti1, parti2, parti3, parti4,...**
 
-* propriete      : tri ascendant
-* propriete asc  : tri ascendant
-* propriete desc : tri descendant
+Parti peut se présenter dans trois cas : 
+* **propriete**      : tri ascendant
+* **propriete asc**  : tri ascendant
+* **propriete desc** : tri descendant
 
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$orderby=nom  // Tri croissant
