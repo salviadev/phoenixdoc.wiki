@@ -1,5 +1,5 @@
 # Filtrer ($filter)
-Faire une requête sur une entité avec un filtre nous permettra de récupérer des ressources à partir des critères précises. Un filtre est une combinaison d'opérateurs et de fonctions.
+Faire une requête sur une entité avec un filtre nous permettra de récupérer des ressources à partir des critères précises. Un filtre est une combinaison d'une ou plusieurs opérateurs et/ou fonctions.
 
 ### Opérateurs
 ***
