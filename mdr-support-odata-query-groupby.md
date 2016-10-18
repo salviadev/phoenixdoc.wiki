@@ -1,5 +1,5 @@
 # Regroupement par propriétés (groupby)
-l'option **groupby** permet de regrouper des ressources par des propriétés.
+l'option **groupby** permet de regrouper des ressources par propriétés.
 
 Synthaxe : **groupby=propriete1,propriete2, propriete3, ...**
 
