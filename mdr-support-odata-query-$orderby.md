@@ -1,7 +1,7 @@
 # Tri ($orderby)
 l'option **$orderby** nous permet de faire des tri (ascendant ou descendant) sur une ou plusieurs propriétés.
 
-Synthaxe : **$orderby=parti1, parti2, parti3, parti4,...**
+Synthaxe : **$orderby=propriete [asc ou desc],propriete [asc ou desc],...**
 
 Parti peut se présenter dans trois cas : 
 * **propriete**      : tri ascendant
