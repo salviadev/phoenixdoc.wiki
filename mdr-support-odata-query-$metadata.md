@@ -8,8 +8,8 @@ GET {hostname}/data/mdr/{context}/odata/$metadata
 
 * Récupérer les méta-données d'une entité
 ```
-GET {hostname}/data/mdr/{context}/odata/$metadata#entity / entity : une entité
-GET {hostname}/data/mdr/{context}/odata/$metadata#Users
+GET {hostname}/data/mdr/{context}/odata/$metadata#entity // entity : une entité
+GET {hostname}/data/mdr/{context}/odata/$metadata#Users // Méta-données de l'entité Users
 ```
 
 
