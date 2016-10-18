@@ -46,6 +46,25 @@ GET {hostname}/data/mdr/{context}/odata/Users?$filter=age ge 20 and age le 30
 // Récupérer les utilisateurs qui ont entre 20 ans et 30 ans
 ```
 
+* or (ou)
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=age eq 6 or age eq 12
+// Récupérer les utilisateurs qui ont 6 ans ou 12 ans
+```
+
+* () (entre parenthèse)
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=(age ge 6 and age le 12) or (age ge 26 and age le 32)
+// Récupérer les utilisateurs qui ont entre 6 ou 12 ans ou entre 26 et 32 ans
+```
+
+* not (Négation)
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=not (age ge 20 and age le 30)
+// Récupérer les utilisateurs qui n'ont pas entre 20 et 30 ans
+```
+
+
 ### Fonctions
 ***
 
