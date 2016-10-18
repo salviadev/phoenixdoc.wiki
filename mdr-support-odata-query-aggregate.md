@@ -1,5 +1,5 @@
 # Agrégation (aggregate)
-l'option **aggregate** permet de faire des agrégations telles que $sum (faire la somme), $count (compter), $sum, $avg, $max, $min, $first ou $last
+l'option **aggregate** permet de faire des agrégations telles que $sum (faire la somme), $count (compter), $avg, $max, $min, $first ou $last
 
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?aggregate=$sum(salaire) as totalSalaires 
