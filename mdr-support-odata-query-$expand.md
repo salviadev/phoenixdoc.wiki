@@ -1,6 +1,10 @@
 # Entités ($expand)
 l'option **$expand** permet de regrouper des ressources par propriétés.
 
+GET {hostname}/data/mdr/{context}/odata/Users(3)?$expand=adresses
+
+Récupérer l'utilisateur identifié par 3 avec ses adresses
+
 Synthaxe : **groupby=propriete1,propriete2, propriete3, ...**
 
 ```
