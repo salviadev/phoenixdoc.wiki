@@ -9,10 +9,20 @@ Parti peut se présenter dans trois cas :
 * **propriete desc** : tri descendant
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Users?$orderby=nom  // Tri croissant
-GET {hostname}/data/mdr/{context}/odata/Users?$orderby=nom desc // Tri décroissant
-GET {hostname}/data/mdr/{context}/odata/Users?$orderby=nom,age // Tri croissant sur deux propriétés
-GET {hostname}/data/mdr/{context}/odata/Users?$orderby=nom asc,age desc // Tri croissant sur le nom et décroissant sur l'age
+GET {hostname}/data/mdr/{context}/odata/Users?$orderby=nom  
+// Tri croissant
+```
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$orderby=nom desc 
+// Tri décroissant
+```
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$orderby=nom,age 
+// Tri croissant sur deux propriétés
+```
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$orderby=nom asc,age desc 
+// Tri croissant sur le nom et décroissant sur l'age
 ```
 
 
