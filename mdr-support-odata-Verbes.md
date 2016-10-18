@@ -106,9 +106,9 @@ Récupérer les groupes d'age qui ont les total de salaires de leurs membres sup
 * [$metadata](./mdr-support-odata-query-$metadata) : 
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Users(1)/$metadata
+GET {hostname}/data/mdr/{context}/odata/$metadata // Collection d'entités
+GET {hostname}/data/mdr/{context}/odata/$metadata#Users // Meta-données de l'entité Users
 ```
-Récupérer le méta-données de l'utilisateur identifié par 1
 
 ### 2. POST
 ***
