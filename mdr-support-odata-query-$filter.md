@@ -34,11 +34,14 @@ GET {hostname}/data/mdr/{context}/odata/Users?$filter=age gt 20
 // Récupérer les utilisateurs qui ont plus que 20 ans
 ```
 
-* gt (Supérieur ou égal)
+* ge (Supérieur ou égal)
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$filter=age ge 20
 // Récupérer les utilisateurs qui ont 20 ans ou plus
 ```
+
+### Fonctions
+***
 
 
 
