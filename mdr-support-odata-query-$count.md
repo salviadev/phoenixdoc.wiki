@@ -1,5 +1,5 @@
 # Nombre total de ressources ($count)
-l'option **$count** permet de connaitre le nombre total de ressources d'une entité.
+l'option **$count** permet de connaitre le nombre total de ressources d'une entité. Deux manières de faire :
 
 * Fournir, dans le résultat de la requête, le nombre total de ressources ne tenant pas compte d'un quelconque filtre
 **.../entity?$count=true**
