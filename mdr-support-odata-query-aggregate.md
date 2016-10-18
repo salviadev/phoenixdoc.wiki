@@ -1,0 +1,15 @@
+# Agrégation (aggregate)
+l'option **aggregate** permet de regrouper des ressources par propriétés.
+
+Synthaxe : **groupby=propriete1,propriete2, propriete3, ...**
+
+```
+GET {hostname}/data/mdr/{context}/odata/Users?groupby=age,sex
+```
+
+Récupérer tous les utilisateurs regroupés par age et par sexe
+
+
+
+
+[Back to Support odata options](./mdr-support-odata-options)
