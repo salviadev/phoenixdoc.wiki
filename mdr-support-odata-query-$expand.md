@@ -1,7 +1,7 @@
 # Relation entre entités ($expand)
 Par défaut, une propriété référençant une ou plusieurs ressources d'une autre entité n'est pas fournie dans le résultat d'une requête, l'option **$expand** permet de le fournir. Par exemple, grâce à cette option, on peut fournir dans la même requête une ressource avec d'autres ressources issues d'entité différente avec qui elle est liées.
 
-Synthaxe : **$expand=propriete1[([$select][,$filter])],propriete2[([$select][,$filter])],...**
+Synthaxe : **$expand=propriete1[([[$select](./mdr-support-odata-query-$select)][,[$filter](./mdr-support-odata-query-$filter)])],propriete2[([[$select](./mdr-support-odata-query-$select)][,[$filter](./mdr-support-odata-query-$filter)])],...**
 
 Exemple :
 Client (1,1)----------------(1..*) Compte
