@@ -1,17 +1,19 @@
-# Entités ($expand)
-l'option **$expand** permet de regrouper des ressources par propriétés.
+# Relation entre entités ($expand)
+Par défaut, une propriété référençant une ou plusieurs ressources d'une autre entité n'est pas fournie dans le résultat d'une requête, l'option **$expand** permet de le fournir. Par exemple, grâce à cette option, on peut fournir dans la même requête une ressource avec d'autres ressources issues d'entité différente avec qui elle est liées.
 
-GET {hostname}/data/mdr/{context}/odata/Users(3)?$expand=adresses
+Synthaxe : **$expand=propriete1[([$select][,$filter])],propriete2[([$select][,$filter])],...**
 
-Récupérer l'utilisateur identifié par 3 avec ses adresses
-
-Synthaxe : **groupby=propriete1,propriete2, propriete3, ...**
+Exemple :
+Client (1,1)----------------(1..*) Compte
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Users?groupby=age,sex
+GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes // Récupérer le client 3 avec ses comptes
+GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes($select=numero) // Récupérer le client 3 avec ses numéros de compte
+GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes($select=numero,$filter=solde ge 100000) // Récupérer le client 3 avec ses numéros de compte qui ont un solde supérieur ou égal 10000
+GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes,adresses // Récupérer le client 3 avec ses comptes et ses adresses
 ```
 
-Récupérer tous les utilisateurs regroupés par age et par sexe
+
 
 
 
