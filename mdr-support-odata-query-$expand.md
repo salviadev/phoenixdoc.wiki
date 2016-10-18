@@ -16,7 +16,7 @@ GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes($select=numero
 ```
 ```
 GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes($select=numero,$filter=solde ge 100000) 
-// Récupérer le client 3 avec ses numéros de compte qui ont un solde supérieur ou égal 10000
+// Récupérer le client 3 avec ses numéros des comptes qui ont un solde supérieur ou égal 10000
 ```
 ```
 GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes,adresses 
