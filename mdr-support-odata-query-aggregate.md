@@ -1,14 +1,10 @@
 # Agrégation (aggregate)
-l'option **aggregate** permet de regrouper des ressources par propriétés.
-
-Synthaxe : **groupby=propriete1,propriete2, propriete3, ...**
+l'option **aggregate** permet de faire des agrégations telles que $sum (faire la somme), $count (compter), ...
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Users?groupby=age,sex
+GET {hostname}/data/mdr/{context}/odata/Users?aggregate=$sum(salaire) as totalSalaires // obtenir le total de salaires
+GET {hostname}/data/mdr/{context}/odata/Users?aggregate=$count() as nbUsers // obtenir le nombre d'utilisateurs
 ```
-
-Récupérer tous les utilisateurs regroupés par age et par sexe
-
 
 
 
