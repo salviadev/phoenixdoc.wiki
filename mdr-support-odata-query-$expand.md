@@ -7,10 +7,20 @@ Exemple :
 Client (1,1)----------------(1..*) Compte
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes // Récupérer le client 3 avec ses comptes
-GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes($select=numero) // Récupérer le client 3 avec ses numéros de compte
-GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes($select=numero,$filter=solde ge 100000) // Récupérer le client 3 avec ses numéros de compte qui ont un solde supérieur ou égal 10000
-GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes,adresses // Récupérer le client 3 avec ses comptes et ses adresses
+GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes 
+// Récupérer le client 3 avec ses comptes
+```
+```
+GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes($select=numero) 
+// Récupérer le client 3 avec ses numéros de compte
+```
+```
+GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes($select=numero,$filter=solde ge 100000) 
+// Récupérer le client 3 avec ses numéros de compte qui ont un solde supérieur ou égal 10000
+```
+```
+GET {hostname}/data/mdr/{context}/odata/Client(3)?$expand=comptes,adresses 
+// Récupérer le client 3 avec ses comptes et ses adresses
 ```
 
 
