@@ -1,6 +1,6 @@
 # Utilisation
 
-* [Créer un schéma d'entité](./mdr-utilisation-create-schema)
+* [Créer un schéma d'entité](./mdr-utilisation-schema-create)
 * [Envoie de schéma nouvellement créé sur le MDR](./mdr-utilisation-upload-schema)
 * [Envoie de schéma mise à jour sur le MDR](./mdr-utilisation-uploadmodifschema)
 * [Suppression de schéma du MDR](./mdr-utilisation-deleteschema)
