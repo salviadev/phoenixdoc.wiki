@@ -6,6 +6,11 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
 * Besoin : gestion des utilisateurs avec leurs différents comptes et leurs différentes adresses
 * Model : 
 
+|User|(1..1)-------------------adresses(1..*)|Address|
+
+|User|(1..1)-------------------comptes(1..*)|Compte|
+
+
 ```json
 
 {
@@ -16,7 +21,8 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
     "properties": {
         "numero" : { "type": "integer", "title" : "Numéro" },
         "solde": { "type": "number", "format": "money",  "title": "Solde"},
-        "libelle" : { "type": "string", "title": "Libellé" }
+        "libelle" : { "type": "string", "title": "Libellé" },
+        "refUser": { "type": "string", "format": "code"}
     },
     "primaryKey": "numero"
 }
@@ -35,7 +41,8 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
         "rue": { "type": "string",  "title": "Rue"},
         "codePostal" : { "type": "integer", "title": "Code postal"},
         "ville" : { "type": "string", "title": "Ville" },
-        "pays" : { "type": "string", "title" : "Pays" }
+        "pays" : { "type": "string", "title" : "Pays" },
+        "refUser": { "type": "string", "format": "code"}
     },
     "primaryKey": "numero,rue,codePostal"
 }
