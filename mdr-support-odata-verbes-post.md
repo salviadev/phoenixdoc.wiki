@@ -28,4 +28,4 @@ Ajout d'un nouvelle utilisateur Jean Durant
 
 
 
-[Back to Support odata](./mdr-support-odata-verbes)
+[Back to Support odata verbes](./mdr-support-odata-verbes)
