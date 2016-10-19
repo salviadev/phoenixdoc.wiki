@@ -4,73 +4,159 @@ Faire une requête sur une entité avec un filtre nous permettra de récupérer 
 ### Opérateurs
 ***
 
-* eq (égal)
+* eq (Equal)
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$filter=nom eq 'DURANT'
 // Récupérer les utilisateurs dont le nom est DURANT
 ```
 
-* ne (not égal)
+* ne (Not equal)
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$filter=nom ne 'DURANT'
 // Récupérer les utilisateurs dont le nom n'est pas DURANT
 ```
 
-* lt (Inférieur)
+* lt (Less than)
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$filter=age lt 20
 // Récupérer les utilisateurs qui ont moins de 20 ans
 ```
 
-* le (Inférieur ou égal)
+* le (Less than or equal to)
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$filter=age le 20
 // Récupérer les utilisateurs qui ont moins ou égal à 20 ans
 ```
 
-* gt (Supérieur)
+* gt (Greater than)
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$filter=age gt 20
 // Récupérer les utilisateurs qui ont plus que 20 ans
 ```
 
-* ge (Supérieur ou égal)
+* ge (Greater than or equal to)
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$filter=age ge 20
 // Récupérer les utilisateurs qui ont 20 ans ou plus
 ```
 
-* and (et)
+* and
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$filter=age ge 20 and age le 30
 // Récupérer les utilisateurs qui ont entre 20 ans et 30 ans
 ```
 
-* or (ou)
+* or
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$filter=age eq 6 or age eq 12
 // Récupérer les utilisateurs qui ont 6 ans ou 12 ans
 ```
 
-* () (entre parenthèse)
+* ()
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$filter=(age ge 6 and age le 12) or (age ge 26 and age le 32)
 // Récupérer les utilisateurs qui ont entre 6 ou 12 ans ou entre 26 et 32 ans
 ```
 
-* not (Négation)
+* not
 ```
 GET {hostname}/data/mdr/{context}/odata/Users?$filter=not (age ge 20 and age le 30)
 // Récupérer les utilisateurs qui n'ont pas entre 20 et 30 ans
 ```
 
+* add (Addition)
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=(age add 5) eq 20
+// Récupérer les utilisateurs qui ont 15 ans
+```
+
+* sub (Subtraction)
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=(age sub 5) eq 10
+// Récupérer les utilisateurs qui ont 15 ans
+```
+
+* mul (Multiplication)
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=(salaire mul 2) eq 3000
+// Récupérer les utilisateurs qui ont un salaire multiplié 2 égal à 3000
+```
+
+* div (Division)
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=(salaire div 2) eq 1500
+// Récupérer les utilisateurs qui gagne 3000 par mois
+```
+
+* mod (Modulo)
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=(salaire mod 3) eq 300
+// Récupérer les utilisateurs dont le reste du salaire divisé par 3 égal à 300
+```
 
 ### Fonctions
 ***
 
+* startswith
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=startswith(nom, 'S')
+// Récupérer les utilisateurs dont le nom commence par la lettre S
+```
 
+* endswith
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=endswith(nom,'T')
+// Récupérer les utilisateurs dont le nom termine par la lettre T
+```
 
+* contains
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=contains(prenom,'fred')
+// Récupérer les utilisateurs dont le prénom contient la chaine 'fred'
+```
 
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=not contains(prenom,'fred')
+// Récupérer les utilisateurs dont le prénom ne contient pas la chaine 'fred'
+```
+
+* length
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=length(nom) le 20
+// Récupérer les utilisateurs dont le nom ne dépasse pas 20 caractères
+```
+
+* indexof
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=indexof(prenom,'fred') eq 0
+// Récupérer les utilisateurs dont le prénom commence par la chaine fred
+```
+
+* substring
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=substring(nom,0,3) eq 'fred'
+// Récupérer les utilisateurs dont le prénom commence par la chaine fred
+```
+
+* tolower
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=tolower(prenom) eq 'jean'
+// Récupérer les utilisateurs dont le prénom est égal à la chaine jean (ignore la casse)
+```
+
+* toupper
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=toupper(nom) eq 'DURANT'"
+// Récupérer les utilisateurs dont le nom est égal à la chaine jean (ignore la casse)
+```
+
+* trim
+```
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=trim(nom) eq nom
+// Récupérer les utilisateurs dont le nom ne commence et ne se termine pas par du blanc
+```
+
+********************************** * *******************************************************
 
 
 [Back to Support odata options](./mdr-support-odata-options)
