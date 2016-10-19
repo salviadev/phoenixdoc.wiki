@@ -1,6 +1,42 @@
 # Créer un schéma d'entité
 
 ```json
+
+{
+    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
+    "name": "Compte",
+    "type": "object",
+    "title": "Compte",
+    "properties": {
+        "numero" : { "type": "integer", "title" : "Numéro" },
+        "solde": { "type": "string",  "title": "Rue"},
+        "libelle" : { "type": "string", "title": "Libellé" }
+    },
+    "primaryKey": "numero"
+}
+
+```
+
+```json
+
+{
+    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
+    "name": "Address",
+    "type": "object",
+    "title": "Adresse",
+    "properties": {
+        "numero" : { "type": "integer", "title" : "Numéro" },
+        "rue": { "type": "string",  "title": "Rue"},
+        "codePostal" : { "type": "integer", "title": "Code postal"},
+        "ville" : { "type": "string", "title": "Ville" },
+        "Pays" : { "type": "string", "title" : "Pays" }
+    },
+    "primaryKey": "numero,rue,codePostal"
+}
+
+```
+
+```json
 {
     "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
     "name": "User",
