@@ -1,5 +1,11 @@
 # Créer un schéma d'entité
 
+Dans la création d'une entité, on cherchera surtout à définir dans l'entité son nom, se(s) propriété(s), se(s) clé(s) primaire(s) ou se(s) relation(s) avec d'autre(s) entité(s). Éventuellement, ses indexes, ... 
+
+**Exemples :** 
+* Besoin : gestion des utilisateurs avec leurs différents comptes et leurs différentes adresses
+* Model : 
+
 ```json
 
 {
@@ -9,7 +15,7 @@
     "title": "Compte",
     "properties": {
         "numero" : { "type": "integer", "title" : "Numéro" },
-        "solde": { "type": "string",  "title": "Rue"},
+        "solde": { "type": "number", "format": "money",  "title": "Solde"},
         "libelle" : { "type": "string", "title": "Libellé" }
     },
     "primaryKey": "numero"
@@ -29,7 +35,7 @@
         "rue": { "type": "string",  "title": "Rue"},
         "codePostal" : { "type": "integer", "title": "Code postal"},
         "ville" : { "type": "string", "title": "Ville" },
-        "Pays" : { "type": "string", "title" : "Pays" }
+        "pays" : { "type": "string", "title" : "Pays" }
     },
     "primaryKey": "numero,rue,codePostal"
 }
