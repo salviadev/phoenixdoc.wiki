@@ -6,9 +6,9 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
 * Besoin : gestion des utilisateurs avec leurs différents comptes et leurs différentes adresses
 * Model : 
 
-;; |User| -(1..1)-------------------(1..*)-> |Address|
+         |User| -(1..1)-------------------(1..*)-> |Address|
 
-|User| -(1..1)-------------------(1..*)-> |Compte|
+         |User| -(1..1)-------------------(1..*)-> |Compte|
 
 
 ```json
