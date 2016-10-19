@@ -1,5 +1,4 @@
-# 1. GET
-***
+# GET
 
 Récupération d'une ou plusieurs ressources avec éventuellement des options. 
 
