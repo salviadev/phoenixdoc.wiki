@@ -156,12 +156,12 @@ GET {hostname}/data/mdr/{context}/odata/Users?$filter=trim(nom) eq nom
 // Récupérer les utilisateurs dont le nom ne commence et ne se termine pas par du blanc
 ```
 
-### Autres exemples
+### Exemples complexes
 ********************************** * *******************************************************
 ```
-GET {hostname}/data/mdr/{context}/odata/Users?$filter=startswith(tolower(prenom), 'i') and (age ge 20 and age le 30) and (salaire ge 3000) and (toupper(nom) eq 'DURANT' or toupper(nom) eq 'SALE')
-// Récupérer les utilisateurs dont le prénom commence par le caractère i, le nom est soit DURANT ou soit SALE, l'age entre 20 et 30 ans et qui touchent au moins 3000 euros.
+GET {hostname}/data/mdr/{context}/odata/Users?$filter=startswith(tolower(prenom), 'i') and (age ge 20 and age le 30) and (salaire ge 3000) and (toupper(nom) eq 'DURANT' or toupper(nom) eq 'SALE') 
 ```
+Récupérer les utilisateurs dont le prénom commence par le caractère i, le nom est soit DURANT ou soit SALE, l'age entre 20 et 30 ans et qui touchent au moins 3000 euros.
 
 
 
