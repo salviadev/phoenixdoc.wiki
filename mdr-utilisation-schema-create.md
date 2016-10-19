@@ -13,7 +13,7 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
 
 ***
 ### Compte
-Définition du compte : nom (Address), propriétés (numéro, solde, libellé, refUser), clé primaire (numero)
+Définition du compte : nom (Compte), propriétés (numéro, solde, libellé, refUser), clé primaire (numero)
 
 ```json
 
@@ -37,7 +37,7 @@ Définition du compte : nom (Address), propriétés (numéro, solde, libellé, r
 ***
 ### Address
 
-Définition de l'adresse : nom (Address), propriétés (numéro, solde, libellé, refUser), clé primaire (numero)
+Définition de l'adresse : nom (Address), propriétés (numéro, rue, code postal, ville, pays, refUser), clé primaire (numero, rue, code postal)
 
 ```json
 
@@ -63,7 +63,7 @@ Définition de l'adresse : nom (Address), propriétés (numéro, solde, libellé
 ***
 ### User
 
-Définition de l'utilisateur : nom (Address), propriétés (numéro, solde, libellé, refUser), clé primaire (numero)
+Définition de l'utilisateur : nom (User), propriétés (matricule, nom, prénom, age, salaire, genre), clé primaire (matricule), relations (comptes, adresses)
 
 ```json
 {
@@ -107,6 +107,8 @@ Définition de l'utilisateur : nom (Address), propriétés (numéro, solde, libe
 }
 ```
 **User.json**
+
+
 
 
 
