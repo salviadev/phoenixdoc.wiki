@@ -4,7 +4,7 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
 
 **Exemples :** 
 * Besoin : gestion des utilisateurs avec leurs différents comptes et leurs différentes adresses
-* Model : on a trois entités l'entité User qui est en relation avec l'entité Address et l'entité Compte 
+* Model : on a trois entités. L'entité User est en relation avec l'entité Address et l'entité Compte 
 
          |User| -(1..1)-------------------(1..*)-> |Address|
 
