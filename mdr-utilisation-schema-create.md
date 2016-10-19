@@ -11,6 +11,8 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
          |User| -(1..1)-------------------(1..*)-> |Compte|
 
 
+#### Compte
+***
 Définition du compte : nom (Address), propriétés (numéro, solde, libellé, refUser), clé primaire (numero)
 
 **Compte.json**
@@ -32,6 +34,12 @@ Définition du compte : nom (Address), propriétés (numéro, solde, libellé, r
 
 ```
 
+#### Address
+***
+Définition de l'adresse : nom (Address), propriétés (numéro, solde, libellé, refUser), clé primaire (numero)
+
+**Address.json**
+
 ```json
 
 {
@@ -51,6 +59,12 @@ Définition du compte : nom (Address), propriétés (numéro, solde, libellé, r
 }
 
 ```
+
+#### User
+***
+Définition de l'utilisateur : nom (Address), propriétés (numéro, solde, libellé, refUser), clé primaire (numero)
+
+**User.json**
 
 ```json
 {
