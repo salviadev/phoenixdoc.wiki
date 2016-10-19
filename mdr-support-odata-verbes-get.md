@@ -107,4 +107,4 @@ GET {hostname}/data/mdr/{context}/odata/$metadata#Users // Meta-données de l'en
 ```
 
 
-[Back to Support odata](./mdr-support-odata-verbes)
+[Back to Support odata verbes](./mdr-support-odata-verbes)
