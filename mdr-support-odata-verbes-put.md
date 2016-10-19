@@ -29,4 +29,4 @@ Mettre à jour l'e-mail de Jean (identifié par 5)
 
 
 
-[Back to Support odata](./mdr-support-odata-verbes)
+[Back to Support odata verbes](./mdr-support-odata-verbes)
