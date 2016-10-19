@@ -1,16 +1,19 @@
 # Créer un schéma d'entité
 
-Dans la création d'une entité, on cherchera surtout à définir dans l'entité son nom, se(s) propriété(s), se(s) clé(s) primaire(s) ou se(s) relation(s) avec d'autre(s) entité(s). Éventuellement, ses indexes, ... 
+Dans la création d'une entité, on cherchera surtout à définir dans l'entité son nom, se(s) propriété(s), se(s) clé(s) primaire(s) ou se(s) relation(s) avec d'autre(s) entité(s). Éventuellement, ses indexes, ... Une entité est définit en format JSON.
 
 **Exemples :** 
 * Besoin : gestion des utilisateurs avec leurs différents comptes et leurs différentes adresses
-* Model : 
+* Model : on a trois entités l'entité User qui est en relation avec l'entité Address et l'entité Compte 
 
          |User| -(1..1)-------------------(1..*)-> |Address|
 
          |User| -(1..1)-------------------(1..*)-> |Compte|
 
 
+Définition du compte : nom (Address), propriétés (numéro, solde, libellé, refUser), clé primaire (numero)
+
+**Compte.json**
 ```json
 
 {
