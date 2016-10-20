@@ -108,6 +108,10 @@ Définition de l'utilisateur : nom (User), propriétés (matricule, nom, prénom
 ```
 **User.json**
 
+*************
+
+* **"$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json"** : cette ligne permet d'avoir l'intellisence sur l'ensemble de mot clés possibles à la création des schémas d'entité
+
 
 
 
