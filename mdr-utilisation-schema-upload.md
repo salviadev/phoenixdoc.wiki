@@ -1,6 +1,4 @@
-# Upload et mise à jour de schémas
-
-## Entities management
+# Gérer des schémas d'entité sur le MDR
 
 ### Create a json schema:    
 `curl  -H "Content-Type: application/json" --data @SpoCommune.json -X POST "http://localhost:7000/sms/odata/$entities"`
