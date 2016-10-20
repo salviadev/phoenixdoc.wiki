@@ -14,13 +14,24 @@ Attention ! si l'entité existe, il est modifié
 
 Avec curl, on fait une requête PUT en passant le nom du fichier schéma mis à jour de l'entité
 
-POST permet aussi de faire la même chose. Donc, on peut utiliser le POST pour cette tâche
+POST permet aussi de faire la même chose. Donc, on peut utiliser le POST pour cette tâche.
 
 ### Supprimer une entité :
 
 `curl -X DELETE  "http://localhost:7000/data/mdr/banque/odata/$entities('User')"`
 
 Avec curl, on fait une requête DELETE pour supprimer l'entité
+
+
+**********************
+### Paramètre manuelUpdate
+Dans le requête POST et PUT, on peut aussi utiliser le paramètre manuelUpdate à true. Par défaut, il est à false.
+Il permet de dire au MDR de ne pas mettre à jour la table physique de l'entité dans le SGBD mais seulement le modèle (schéma).
+La mise à jour de la est fait par la suite sur le SGBD lui même.
+
+`curl  -H "Content-Type: application/json" --data @Users.json -X POST "http://localhost:7000/data/mdr/banque/odata/$entities?manuelUpdate=true"`
+
+
 
  
 
