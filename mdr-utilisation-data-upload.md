@@ -6,13 +6,47 @@ Exemple :
 
 * Schéma :
 ```json
-
+{
+    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
+    "name": "Compte",
+    "type": "object",
+    "title": "Compte",
+    "properties": {
+        "numero" : { "type": "integer", "title" : "Numéro" },
+        "solde": { "type": "number", "format": "money",  "title": "Solde"},
+        "libelle" : { "type": "string", "title": "Libellé" },
+        "refUser": { "type": "string", "format": "code"}
+    },
+    "primaryKey": "numero"
+}
 ```
+Compte-schema.json
 
 * Données :
 ```json
-
+[
+    {
+        "numero": 1001,
+        "solde": 100000.00,
+        "libelle": "Compte principal",
+        "refUser": "aaa"
+    },
+    {
+        "numero": 1002,
+        "solde": 200000.00,
+        "libelle": "Livret A",
+        "refUser": "aaa"
+    },
+    {
+        "numero": 1003,
+        "solde": 300000.00,
+        "libelle": "Compte principal",
+        "refUser": "bbb"
+    }
+]
 ```
+compte-data.json
+
 ### Créer une entité (POST) :    
 `curl  -H "Content-Type: application/json" --data @Users.json -X POST "http://localhost:7000/data/mdr/banque/odata/$entities"`
 
