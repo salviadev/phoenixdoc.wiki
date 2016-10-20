@@ -48,7 +48,20 @@ Pour inter-agir avec le MDR, on utilise l'outil curl. Les données qu'on voudrai
 ```
 `compte-data.json`
 ********************
+#### Import de données sur un MDR simple
 
+`curl -v -F file=@compte-data.json -X POST "http://localhost:7000/data/mdr/banque/api/upload/Compte`
+
+#### Import de données sur un MDR multitenant
+
+`curl -v -F file=@compte-data.json -X POST "http://localhost:7000/data/mdr/banque/api/upload/Compte?tenantId=1`
+
+Il faut mettre l'identifiant du tenant en paramètre
+
+#### Paramètre truncate
+
+
+### Import de données binaire
 
 ### Créer une entité (POST) :    
 `curl  -H "Content-Type: application/json" --data @Users.json -X POST "http://localhost:7000/data/mdr/banque/odata/$entities"`
