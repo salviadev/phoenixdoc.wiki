@@ -9,6 +9,9 @@ Pour utiliser le MDR, il faut d'abord définir les schémas d'entités manipulé
 
 
 
+
+
+
 **{hostname}/data/mdr/{namespace}/odata/...** : Racine pour inter-agir avec un MDR
 
 ```
