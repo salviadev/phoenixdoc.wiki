@@ -2,7 +2,8 @@
 
 Pour inter-agir avec le MDR, on utilise l'outil curl. Les données qu'on voudrait importer sur une entité doivent être compatible avec ce dernier. Les données sont dans des fichiers json.
 
-Exemple :
+**********************
+#### Exemple :
 
 * Schéma :
 ```json
@@ -20,7 +21,7 @@ Exemple :
     "primaryKey": "numero"
 }
 ```
-Compte-schema.json
+`Compte-schema.json`
 
 * Données :
 ```json
@@ -45,7 +46,9 @@ Compte-schema.json
     }
 ]
 ```
-compte-data.json
+`compte-data.json`
+********************
+
 
 ### Créer une entité (POST) :    
 `curl  -H "Content-Type: application/json" --data @Users.json -X POST "http://localhost:7000/data/mdr/banque/odata/$entities"`
