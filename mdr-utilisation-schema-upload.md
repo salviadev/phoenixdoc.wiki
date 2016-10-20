@@ -1,27 +1,28 @@
-# Gérer des schémas d'entité sur le MDR
+# Gérer des entités sur le MDR
+Dans cette gestion, on est amené à créer, modifier et supprimer des entités. Pour y parvenir, on inter-agit avec le MDR à l'aide de l'outil curl. Les schémas d'entités sont dans des fichiers json.
 
-### Create a json schema:    
-`curl  -H "Content-Type: application/json" --data @SpoCommune.json -X POST "http://localhost:7000/sms/odata/$entities"`
+### Créer une entité (POST) :    
+`curl  -H "Content-Type: application/json" --data @Users.json -X POST "http://localhost:7000/data/mdr/banque/odata/$entities"`
 
-### Update  a json schema: 
-`curl  -H "Content-Type: application/json" --data @SpoCommune.json -X PUT "http://localhost:7000/sms/odata/$entities('SpoCommune')"`
+Avec curl, on fait une requête POST en passant le nom du fichier schéma de l'entité
 
-### Remove  a json schema:
+Attention ! si l'entité existe, il est modifié
 
-`curl -X DELETE  "http://localhost:7000/sms/odata/$entities('SpoCommune')"`
+### Mettre à jour une entité (PUT) : 
+
+`curl  -H "Content-Type: application/json" --data @Users.json -X PUT "http://localhost:7000/mdr/data/banque/odata/$entities('User')"`
+
+Avec curl, on fait une requête PUT en passant le nom du fichier schéma mis à jour de l'entité
+
+POST permet aussi de faire la même chose. Donc, on peut utiliser le POST pour cette tâche
+
+### Supprimer une entité :
+
+`curl -X DELETE  "http://localhost:7000/data/mdr/banque/odata/$entities('User')"`
+
+Avec curl, on fait une requête DELETE pour supprimer l'entité
+
  
-## Import Data
-
-Mode insert: 
-
-`curl -v -F file=@SpoCommune.json -X POST "http://localhost:7000/sms/api/upload/SpoCommune?truncate=true&tenantId=1`
-
-Mode insert/update: 
-
-`curl -v -F file=@SpoCommune.json -X POST "http://localhost:7000/sms/api/upload/SpoCommune?tenantId=1`
-
-## Upload binary property
-`curl -v -F file=@john.smith.jpg -X POST "http://localhost:7000/data/sms/odata/SPO_IMAGES(img='john.smith.jpg')/photo?tenantId=1"`
 
 
 
