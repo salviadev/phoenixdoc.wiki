@@ -1,6 +1,6 @@
 # Import de données sur le MDR
 
-Pour inter-agir avec le MDR, on utilise l'outil curl. Les données qu'on voudrait importer sur une entité doivent être compatible avec ce dernier. Les données sont dans des fichiers json.
+Pour inter-agir avec le MDR, on utilise l'outil curl. Les données qu'on voudrait importer sur une entité doivent être compatible avec ce dernier (propriétés et type et format des propriétés identiques). Les données sont dans des fichiers json.
 
 **********************
 #### Exemple :
