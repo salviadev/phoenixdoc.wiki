@@ -1,6 +1,6 @@
 # Visualisation de schémas et de données
 
-Pour la manipulation de ressources, les méthodes du protocole http (GET, POST, PUT, PATCH, DELETE) rentre en jeux. On utilise un client qui supporte ces méthodes. Exemple, un simple navigateur (mozilla, internet explorer, chrome, ...) permet de faire une requête GET (visualisation).
+Pour la visualisation de ressources, la méthode GET du protocole http rentre en jeux. On utilise un client qui supporte cette méthode. Exemple, un simple navigateur (mozilla, internet explorer, chrome, ...) permet de faire la visualisation.
 
 *************
 #### Visualisation de schémas
