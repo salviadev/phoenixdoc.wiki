@@ -4,7 +4,7 @@ l'option **$skip** permet de récupérer des ressources à partir d'un début.
 Synthaxe : **$skip={entier}**
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Users?$skip=10
+GET {hostname}/data/mdr/{namespace}/odata/Users?$skip=10
 ```
 
 Récupérer à partir du 10ième utilisateurs
