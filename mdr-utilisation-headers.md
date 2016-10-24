@@ -13,9 +13,9 @@ Dans chaque requête GET, le propriété `@odata.context` est retourné dans l'o
 }
 ```
 * Solution : Avec le header `refer-metadata`, on peut masquer le nom du MDR par l'intermédiaire d'un médiateur :
-       ** un client fait la requête au médiateur,
-       ** le médiateur redirige la requête en ajoutant l'entête `refer-metadata` avec son propre nom (path)
-       ** le MDR va mettre dans "@odata.context" le nom contenu dans le `refer-metadata` au lieu de son propre nom
+       - un client fait la requête au médiateur,
+       - le médiateur redirige la requête en ajoutant l'entête `refer-metadata` avec son propre nom (path)
+       - le MDR va mettre dans "@odata.context" le nom contenu dans le `refer-metadata` au lieu de son propre nom
 
 Exemples :
    Avec `refer-metadata`= "http://localhost:6000/mediateur/banque/odata/Compte"
