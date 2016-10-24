@@ -72,7 +72,7 @@ Il faut mettre l'identifiant du tenant en paramètre (exemple : tenant 1)
 
 Le paramètre truncate à true, permet de vider la table avant de mettre les nouvelles données. Dans le cas contraire, il fait un merge entre les anciennes et les nouvelles données. Par défaut, il est à false.
 
-#### Import de données binaire
+#### Import de données binaires
 
 `curl -v -F file=@john.smith.jpg -X POST "http://localhost:7000/data/mdr/odata/Compte(img='john.smith.jpg')/photo?tenantId=1"`
 
