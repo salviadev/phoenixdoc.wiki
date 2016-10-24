@@ -6,7 +6,7 @@ Création de ressource.
 * Créer un utilisateur  : 
 
 ```
-POST {hostname}/data/mdr/{context}/odata/Users
+POST {hostname}/data/mdr/{namespace}/odata/Users
 OData-Version: 4.0
 Content-Type: application/json;odata.metadata=minimal
 Accept: application/json
