@@ -118,11 +118,11 @@ L'image dont le fichier à le nom "john.smith.jpg" (file=@john.smith.jpg) est sa
 ```
 * Dowlodader un fichier (GET)
 ```json
-  GET http://localhost:7000/data/mdr/banque/api/$file/{filename}
+  GET http://localhost:7000/data/mdr/banque/api/$file/filename
 ```
 * Supprimer un fichier (DELETE)
 ```json
-  DELETE http://localhost:7000/data/mdr/banque/api/$file/{filename}
+  DELETE http://localhost:7000/data/mdr/banque/api/$file/filename
 ```
 `filename`: nom du fichier
 
