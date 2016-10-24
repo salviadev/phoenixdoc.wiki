@@ -7,8 +7,10 @@ Pour la manipulation de ressources, les méthodes du protocole http (GET, POST, 
 
 * Plusieurs entités :
 
-      `http://localhost:7000/data/mdr/banque/odata/$entities`
-      Visualisation de toutes les entités du namespace banque
+```
+     http://localhost:7000/data/mdr/banque/odata/$entities`
+     Visualisation de toutes les entités du namespace banque
+```
 
 * Une entité :
 
