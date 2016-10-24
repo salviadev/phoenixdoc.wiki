@@ -111,6 +111,13 @@ Le paramètre format à odata permet d'importer de données sous format odata su
 
 L'image dont le fichier à le nom "john.smith.jpg" (file=@john.smith.jpg) est sauvegardé dans la propriété "photo" de la ressource dont la propriété "img" est égal à "john.smith.jpg" (img='john.smith.jpg').
  
+#### Fichiers
+* Uploader un fichier (POST)
+  `POST http://localhost:7000/data/mdr/banque/api/$file`
+* Dowlodader un fichier (GET)
+  `GET http://localhost:7000/data/mdr/banque/api/$file/{filename}`
+* Supprimer un fichier (DELETE)
+  `DELETE http://localhost:7000/data/mdr/banque/api/$file/{filename}`
 
 
 
