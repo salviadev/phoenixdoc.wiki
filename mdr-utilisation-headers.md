@@ -9,7 +9,7 @@ Dans chaque requête GET, le propriété `@odata.context` est retourné dans l'o
 ```json
 {
     "@odata.context": "http://localhost:7000/data/mdr/banque/odata/$metadata#Compte",
-    /* ... */
+    ...
 }
 ```
 * Solution : Avec le header `refer-metadata`, on peut masquer le nom du MDR par l'intermédiaire un médiateur :
@@ -24,14 +24,14 @@ Exemples :
 ```json
 {
     "@odata.context": "http://localhost:7000/data/mdr/banque/odata/$metadata#Compte",
-    /* ... */
+    ...
 }
 ```
 `On a`
 ```json
 {
     "@odata.context": "http://localhost:6000/mediateur/banque/odata/$metadata#Compte",
-    /* ... */
+    ...
 }
 ```
 
