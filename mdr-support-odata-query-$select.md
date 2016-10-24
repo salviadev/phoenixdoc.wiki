@@ -4,7 +4,7 @@ Faire une requête sur une entité avec une sélection de propriétés dont on a
 Synthaxe : **$select=propriete1,propriete2,propriete3**
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Users?$select=nom,prenom
+GET {hostname}/data/mdr/{namespace}/odata/Users?$select=nom,prenom
 ```
 
 
