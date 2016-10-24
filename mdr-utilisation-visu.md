@@ -7,7 +7,7 @@ Pour la manipulation de ressources, les méthodes du protocole http (GET, POST, 
 
 * Plusieurs schémas :
 ```
-http://localhost:7000/data/mdr/banque/odata/$entities`
+http://localhost:7000/data/mdr/banque/odata/$entities
 Visualisation des schémas de toutes les entités du namespace banque
 ```
 
@@ -18,22 +18,11 @@ Visualisation d'une entité à partir de sa clé primaire (id et _nameSpace)
 ```
 
 #### Visualisation de données
-
-* Plusieurs schémas :
 ```
-http://localhost:7000/data/mdr/banque/odata/$entities`
-Visualisation des schémas de toutes les entités du namespace banque
+http://localhost:7000/data/mdr/banque/odata/Compte // Visualisation des comptes
+http://localhost:7000/data/mdr/banque/odata/Compte(numero=10001) // Visualisation du compte 10001
 ```
-
-* Un schéma :
-```
-http://localhost:7000/data/mdr/banque/odata/$entities(id='Compte',_nameSpace='banque')
-Visualisation d'une entité à partir de sa clé primaire (id et _nameSpace)
-```
-
-#### Import de données sur un MDR
-
-`curl -v -F file=@compte-data.json -X POST "http://localhost:7000/data/mdr/banque/api/upload/Compte`
+[Aller plus loin ...](./)
 
 
  
