@@ -3,12 +3,12 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
 
 ```json
 {
-    error : {
-         "status": {entier},
-         "message": {chaine de caractères},
-         "details": {chaine de caractères}, // eventuellement détails
+    "error" : {
+         "status": {/* entier */},
+         "message": {/* chaine de caractères */},
+         "details": {/* chaine de caractères */}, // eventuellement détails
          "innererror": { // eventuellement la pile d'exécution
-            "trace": {chaine de caractères}
+            "trace": {/* chaine de caractères */}
          } 
     }
 }
@@ -22,9 +22,9 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
 #### Exemple :
 ```json
 {
-     error: {
-         status: 400,
-         message: 'les fichiers autorisés sont : .json , .png , .jpeg , .jpg , .gz'
+     "error": {
+         "status": 400,
+         "message": "les fichiers autorisés sont : .json , .png , .jpeg , .jpg , .gz"
      }
 }
 ```
