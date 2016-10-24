@@ -72,6 +72,39 @@ Il faut mettre l'identifiant du tenant en paramètre (exemple : tenant 1)
 
 Le paramètre truncate à true, permet de vider la table avant de mettre les nouvelles données. Dans le cas contraire, il fait un merge entre les anciennes et les nouvelles données. Par défaut, il est à false.
 
+#### Paramètre format
+
+`curl -v -F file=@compte-data.json -X POST "http://localhost:7000/data/mdr/banque/api/upload/Compte?format=odata`
+
+Le paramètre format=odata permet d'importer de données sous format odata sur le MDR. Par défaut, les données sont importés sous format json c'est-à-dire un tableau de données.
+
+`format odata` de données précédentes
+```json
+{
+    "@odata.context": "http://localhost:7000/data/mdr/banque/odata/$metadata#Compte",
+    "value": [
+        {
+            "numero": 1001,
+            "solde": 100000.00,
+            "libelle": "Compte principal",
+            "refUser": "aaa"
+        },
+        {
+            "numero": 1002,
+            "solde": 200000.00,
+            "libelle": "Livret A",
+            "refUser": "aaa"
+        },
+        {
+            "numero": 1003,
+            "solde": 300000.00,
+            "libelle": "Compte principal",
+            "refUser": "bbb"
+        }
+    ]
+}
+```
+
 #### Import de données binaires
 
 `curl -v -F file=@john.smith.jpg -X POST "http://localhost:7000/data/mdr/odata/Compte(img='john.smith.jpg')/photo?tenantId=1"`
