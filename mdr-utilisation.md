@@ -4,7 +4,7 @@ Pour utiliser le MDR, il faut d'abord définir les schémas d'entités manipulé
 
 * [Définir un schéma d'entité](./mdr-utilisation-schema-create)
 * [Upload et mise à jour de schémas](./mdr-utilisation-schema-upload)
-* [Upload de données et de fichiers](./mdr-utilisation-data-upload)
+* [Upload de données](./mdr-utilisation-data-upload)
 * [Visualisation de schéma ou données](./mdr-utilisation-visu)
 * [Headers](./mdr-utilisation-headers)
 
