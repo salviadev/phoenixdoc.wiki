@@ -6,7 +6,7 @@ Mettre à jour les propriétés d'une ressource par la méthode PATCH. La mise �
 * Mettre à jour les propriétés d'un utilisateur : 
 
 ```
-PATCH {hostname}/data/mdr/{context}/odata/Users(5)
+PATCH {hostname}/data/mdr/{namespace}/odata/Users(5)
 OData-Version: 4.0
 Content-Type: application/json;odata.metadata=minimal
 Accept: application/json
