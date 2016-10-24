@@ -18,7 +18,7 @@ Dans chaque requête GET, le propriété `@odata.context` est retourné dans l'o
        - le MDR va mettre dans "@odata.context" le nom contenu dans le `refer-metadata` au lieu de son propre nom
 
 Exemples :
-   Avec `refer-metadata`= "http://localhost:6000/mediateur/banque/odata/Compte"
+   Avec `refer-metadata = "http://localhost:6000/mediateur/banque/odata/Compte"`
 
 `Au lieu de`
 ```json
