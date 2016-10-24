@@ -113,11 +113,18 @@ L'image dont le fichier à le nom "john.smith.jpg" (file=@john.smith.jpg) est sa
  
 #### Fichiers
 * Uploader un fichier (POST)
-  `POST http://localhost:7000/data/mdr/banque/api/$file`
+```json
+  POST http://localhost:7000/data/mdr/banque/api/$file
+```
 * Dowlodader un fichier (GET)
-  `GET http://localhost:7000/data/mdr/banque/api/$file/{filename}`
+```json
+  GET http://localhost:7000/data/mdr/banque/api/$file/{filename}
+```
 * Supprimer un fichier (DELETE)
-  `DELETE http://localhost:7000/data/mdr/banque/api/$file/{filename}`
+```json
+  DELETE http://localhost:7000/data/mdr/banque/api/$file/{filename}
+```
+`filename`: nom du fichier
 
 
 
