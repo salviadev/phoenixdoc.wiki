@@ -76,9 +76,8 @@ Le paramètre truncate à true, permet de vider la table avant de mettre les nou
 
 `curl -v -F file=@compte-data.json -X POST "http://localhost:7000/data/mdr/banque/api/upload/Compte?format=odata`
 
-Le paramètre format=odata permet d'importer de données sous format odata sur le MDR. Par défaut, les données sont importés sous format json c'est-à-dire un tableau de données.
+Le paramètre format à odata permet d'importer de données sous format odata sur le MDR. Par défaut, les données sont importés sous format json c'est-à-dire un tableau de données.
 
-`format odata` de données précédentes
 ```json
 {
     "@odata.context": "http://localhost:7000/data/mdr/banque/odata/$metadata#Compte",
@@ -104,6 +103,7 @@ Le paramètre format=odata permet d'importer de données sous format odata sur l
     ]
 }
 ```
+`format odata de données précédentes`
 
 #### Import de données binaires
 
