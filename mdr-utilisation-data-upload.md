@@ -70,7 +70,7 @@ Il faut mettre l'identifiant du tenant en paramètre (exemple : tenant 1)
 
 `curl -v -F file=@compte-data.json -X POST "http://localhost:7000/data/mdr/banque/api/upload/Compte?truncate=true`
 
-Le paramètre truncate à true, permet de vider la table et de mettre les nouvelles données. Dans le cas contraire, il fait un merge entre les anciennes et les nouvelles données. Par défaut, il est à false.
+Le paramètre truncate à true, permet de vider la table avant de mettre les nouvelles données. Dans le cas contraire, il fait un merge entre les anciennes et les nouvelles données. Par défaut, il est à false.
 
 #### Import de données binaire
 
