@@ -4,7 +4,7 @@ l'option **$count** permet de connaitre le nombre total de ressources d'une enti
 * Fournir, dans le résultat de la requête, le nombre total de ressources ne tenant pas compte d'un quelconque filtre
 (**.../entity?$count=true**)
 ```
-GET {hostname}/data/mdr/{context}/odata/Users?$filter=age ge 20&$count=true
+GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=age ge 20&$count=true
 ```
 fournir, avec le résultat de la requête, le nombre total des utilisateurs
 
@@ -12,7 +12,7 @@ fournir, avec le résultat de la requête, le nombre total des utilisateurs
 (**.../entity/$count**)
 
 ```
-GET {hostname}/data/mdr/{context}/odata/Users/$count?$filter=age ge 20
+GET {hostname}/data/mdr/{namespace}/odata/Users/$count?$filter=age ge 20
 ````
 récupérer seulement le nombre total des utilisateurs qui ont au moins 20
 
