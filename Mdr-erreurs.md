@@ -6,8 +6,8 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
     "error" : {
          "status": /* entier */,
          "message": /* chaine de caractères */,
-         "details": /* chaine de caractères */, // eventuellement détails
-         "innererror": { // eventuellement la pile d'exécution
+         "details": /* chaine de caractères */,
+         "innererror": {
             "trace": /* chaine de caractères */
          } 
     }
