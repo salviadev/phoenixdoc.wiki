@@ -3,16 +3,16 @@ l'option **$metadata** permet de récupérer les méta-données des entités sou
 
 * Récupérer une collection de tous les entités d'un context
 ```
-GET {hostname}/data/mdr/{context}/odata/$metadata
+GET {hostname}/data/mdr/{namespace}/odata/$metadata
 ```
 
 * Récupérer les méta-données d'une entité
 ```
-GET {hostname}/data/mdr/{context}/odata/$metadata#entity 
+GET {hostname}/data/mdr/{namespace}/odata/$metadata#entity 
 // entity : une entité
 ```
 ```
-GET {hostname}/data/mdr/{context}/odata/$metadata#Users 
+GET {hostname}/data/mdr/{namespace}/odata/$metadata#Users 
 // Méta-données de l'entité Users
 ```
 
