@@ -22,7 +22,7 @@ Visualisation d'une entité à partir de sa clé primaire (id et _nameSpace)
 http://localhost:7000/data/mdr/banque/odata/Compte // Visualisation des comptes
 http://localhost:7000/data/mdr/banque/odata/Compte(numero=10001) // Visualisation du compte 10001
 ```
-[Aller plus loin ...](./)
+[Aller plus loin ...](./mdr-support-odata-verbes-get)
 
 
  
