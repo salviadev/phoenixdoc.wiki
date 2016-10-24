@@ -6,7 +6,7 @@ Mettre à jour les propriétés d'une ressource par la méthode PUT. La mise à 
 * Mettre à jour les propriétés d'un utilisateur : 
 
 ```
-PUT {hostname}/data/mdr/{context}/odata/Users(5)
+PUT {hostname}/data/mdr/{namespace}/odata/Users(5)
 OData-Version: 4.0
 Content-Type: application/json;odata.metadata=minimal
 Accept: application/json
