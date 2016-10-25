@@ -78,27 +78,6 @@ GET {hostname}/data/mdr/{namespace}/odata/Users/$count?$filter=age ge 20
 récupérer seulement le nombre total des utilisateurs qui ont au moins 20
 
 
-* [aggregate](./mdr-support-odata-query-aggregate) : $sum, $count
-
-```
-GET {hostname}/data/mdr/{namespace}/odata/Users?aggregate=$sum(salaire) as totalSalaires
-```
-Récupérer le total de salaires de tous les utilisateurs
-
-* [groupby](./mdr-support-odata-query-groupby) :
-
-```
-GET {hostname}/data/mdr/{namespace}/odata/Users?groupby=age
-```
-Grouper les utilisateurs par age
-
-* [having](./mdr-support-odata-query-having) :
-
-```
-GET {hostname}/data/mdr/{namespace}/odata/Users?groupby=age&aggregate=$sum(salaire) as totalSalaires&having=totalSaires ge 20000
-```
-Récupérer les groupes d'age qui ont les total de salaires de leurs membres supérieur ou égale 20000
-
 * [$metadata](./mdr-support-odata-query-$metadata) : 
 
 ```
