@@ -42,7 +42,7 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?groupby=age,sex
 Récupérer tous les utilisateurs regroupés par age et par sexe
 
 
-## Paramètre having (Filtrer dans le cas d’agrégation)
+## 4. Paramètre having (Filtrer dans le cas d’agrégation)
 
 l'option **having** permet de filtrer sur une requête avec agrégation.
 
