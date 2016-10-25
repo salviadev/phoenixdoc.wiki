@@ -4,7 +4,7 @@
 ***
 Possibilités de rajouter différentes entêtes dans les requêtes
 
-#### refer-metadata
+#### 1. refer-metadata
 
 * Problème :
 Dans chaque requête GET, le propriété `@odata.context` est retourné dans l'objet avec le nom du MDR, cela pose de problème de sécurité sur le MDR.
