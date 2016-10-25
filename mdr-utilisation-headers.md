@@ -1,7 +1,9 @@
-# Entêtes de requête
+# Options
+
+*****************
+## Entêtes de requête
 Possibilités de rajouter différentes entêtes dans les requêtes
 
-***************
 #### refer-metadata
 
 * Problème :
