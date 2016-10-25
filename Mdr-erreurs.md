@@ -22,6 +22,11 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
 
 * `status` : code d’erreur en entier (voir le protocole http),
 * `message` : un message
+* `details` : éventuellement les détails de l'erreur. Par exemple, dans le cas de la création d'une ressource
+* `innererror` : éventuellement la pile d’exécution de la requête sur le MDR
+
+#### Exemples :
+
 ```json
 {
      "error": {
@@ -29,8 +34,8 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
          "message": "les fichiers autorisés sont : .json , .png , .jpeg , .jpg , .gz"
      }
 }
+// Création d'un fichier
 ```
-* `details` : éventuellement les détails de l'erreur. Par exemple, dans le cas de la création d'une ressource
 
 ```json
 {
@@ -38,17 +43,16 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
          "status": 400,
          "message": "les données du fichier uploadé ne sont pas correctes",
          "details": [
-           {
-              "message": "doublons detectés",
-              "target": "Compte.[5] et Compte.[numero]"
-           }
+             {
+                "message": "doublons detectés",
+                "target": "Compte.[5] et Compte.[numero]"
+             }
          ]
      }
 }
+
+// Upload de comptes
 ```
-* `innererror` : éventuellement la pile d’exécution de la requête sur le MDR
-
-
 
 
 [Back to MDR](./MDR)
