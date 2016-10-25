@@ -41,7 +41,17 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?groupby=age,sex
 
 Récupérer tous les utilisateurs regroupés par age et par sexe
 
+
+## Paramètre having (Filtrer dans le cas d’agrégation)
+
+l'option **having** permet de filtrer sur une requête avec agrégation.
+
+```
+GET {hostname}/data/mdr/{namespace}/odata/Users?groupby=age&aggregate=$sum(salaire) as totalSalaires&having=totalSaires ge 20000
+```
+
+Récupérer les groupes d'age qui ont les total de salaires de leurs membres supérieur ou égale 20000
+
 ***
-* [having](./mdr-support-odata-query-having)
 
 [Back to MDR](./MDR)
