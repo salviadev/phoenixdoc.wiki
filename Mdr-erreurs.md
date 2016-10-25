@@ -68,5 +68,14 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
 // Visualisation du compte (11)
 ```
 
+```json
+{
+    "error" : { 
+          message: "Exception Transformation Type entier To SQL Type", 
+          status: 500 
+    }
+}
+```
+
 
 [Back to MDR](./MDR)
