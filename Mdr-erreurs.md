@@ -64,9 +64,8 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
             "trace": "Error: Invalid entityId.\n    at HttpError (E:\\wwwroot\\data\\Mdr\\node_modules\\mdr\\node_modules\\node-utils\\lib\\utils\\http.js:44:14)\n    at throwInvalidEntityId (E:\\wwwroot\\data\\Mdr\\node_modules\\mdr\\node_modules\\node-utils\\lib\\odata\\odata\\odata.js:6:11)\n    at Object.checkAndParseEntityId (E:\\wwwroot\\data\\Mdr\\node_modules\\mdr\\node_modules\\node-utils\\lib\\odata\\odata\\odata.js:52:13)\n    at Object.<anonymous> (E:\\wwwroot\\data\\Mdr\\node_modules\\mdr\\lib\\routes\\odata\\odata-verbs.js:22:56)\n    at next (native)\n    at E:\\wwwroot\\data\\Mdr\\node_modules\\mdr\\lib\\routes\\odata\\odata-verbs.js:7:65\n    at __awaiter (E:\\wwwroot\\data\\Mdr\\node_modules\\mdr\\lib\\routes\\odata\\odata-verbs.js:3:12)\n    at Object.doGet (E:\\wwwroot\\data\\Mdr\\node_modules\\mdr\\lib\\routes\\odata\\odata-verbs.js:13:12)\n    at E:\\wwwroot\\data\\Mdr\\node_modules\\mdr\\lib\\routes\\odata\\odata-admin-routes.js:65:15\n    at Layer.handle [as handle_request] (E:\\wwwroot\\data\\Mdr\\node_modules\\express\\lib\\router\\layer.js:95:5)"
         }
     }
-
 }
-
+// Visualisation du compte (11)
 ```
 
 
