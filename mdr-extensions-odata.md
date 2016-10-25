@@ -1,7 +1,7 @@
 # Extensions odata
 
 ## Paramètre `$filter`
-***
+
 Ajout des nouvels opérateurs
 
  - Opérateur `in`
@@ -17,7 +17,6 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=nom in ('DURANT','KAMARA
 
 
 ## Paramètre aggregate (Agrégation)
-***
 
 l'option **aggregate** permet de faire des agrégations telles que $sum (faire la somme), $count (compter), $avg, $max, $min, $first ou $last
 
@@ -31,7 +30,7 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?aggregate=$count() as nbUsers
 ```
 
 ## Paramètre groupby (Regroupement par propriétés)
-***
+
 l'option **groupby** permet de regrouper des ressources par propriétés.
 
 Synthaxe : **groupby=propriete1,propriete2, propriete3, ...**
