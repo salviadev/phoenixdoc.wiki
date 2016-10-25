@@ -6,9 +6,15 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
     "error" : {
          "status": /* entier */,
          "message": /* chaine de caractères */,
-         "details": /* chaine de caractères */,
+         "details": [
+             {
+                  "message": /* chaine de caractères */,
+                  "target": /* chaine de caractères */
+             }
+             ...
+         ],
          "innererror": {
-            "trace": /* chaine de caractères */
+             "trace": /* chaine de caractères */
          } 
     }
 }
@@ -16,10 +22,6 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
 
 * `status` : code d’erreur en entier (voir le protocole http),
 * `message` : un message
-* `details` : éventuellement un message détaillé pour appuyer le message
-* `innererror` : éventuellement la pile d’exécution de la requête sur le MDR
-
-#### Exemple :
 ```json
 {
      "error": {
@@ -28,7 +30,23 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
      }
 }
 ```
+* `details` : éventuellement les détails de l'erreur. Par exemple, dans le cas de la création d'une ressource
 
+```json
+{
+     "error": {
+         "status": 400,
+         "message": "les données du fichier uploadé ne sont pas correctes",
+         "details": [
+           {
+              "message": "doublons detectés",
+              "target": "Compte.[5] et Compte.[numero]"
+           }
+         ]
+     }
+}
+```
+* `innererror` : éventuellement la pile d’exécution de la requête sur le MDR
 
 
 
