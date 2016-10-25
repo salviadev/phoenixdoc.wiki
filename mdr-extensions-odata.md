@@ -16,7 +16,7 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=nom in ('DURANT','KAMARA
 ```
 
 
-## 2. Paramètre aggregate (Agrégation)
+## 2. Paramètre `aggregate` (Agrégation)
 
 l'option **aggregate** permet de faire des agrégations telles que $sum (faire la somme), $count (compter), $avg, $max, $min, $first ou $last
 
@@ -30,7 +30,7 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?aggregate=$count() as nbUsers
 ```
 
 
-## 3. Paramètre groupby (Regroupement par propriétés)
+## 3. Paramètre `groupby` (Regroupement par propriétés)
 
 l'option **groupby** permet de regrouper des ressources par propriétés.
 
@@ -47,7 +47,7 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?groupby=age,sex
 ```
 
 
-## 4. Paramètre having (Filtrer dans le cas d’agrégation)
+## 4. Paramètre `having` (Filtrer dans le cas d’agrégation)
 
 l'option **having** permet de filtrer sur une requête avec agrégation.
 
