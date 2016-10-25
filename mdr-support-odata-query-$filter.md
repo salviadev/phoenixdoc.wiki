@@ -163,7 +163,7 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=startswith(tolower(preno
 ```
 Récupérer les utilisateurs dont le prénom commence par le caractère i, le nom est soit DURANT ou soit SALE, l'age entre 20 et 30 ans et qui touchent au moins 3000 euros.
 
-
+* [voir des extensions du $filtre] (./mdr-extensions-odata)
 
 
 [Back to Support odata options](./mdr-support-odata-options)
