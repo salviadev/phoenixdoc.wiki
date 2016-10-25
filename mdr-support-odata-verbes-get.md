@@ -85,5 +85,7 @@ GET {hostname}/data/mdr/{namespace}/odata/$metadata // Collection d'entités
 GET {hostname}/data/mdr/{namespace}/odata/$metadata#Users // Meta-données de l'entité Users
 ```
 
+* [Extensions odata] (./mdr-extensions-odata)
+
 
 [Back to Support odata verbes](./mdr-support-odata-verbes)
