@@ -4,6 +4,7 @@
 * [Support odata] (./mdr-support-odata)
 * [Extensions odata] (./mdr-extensions-odata)
 * [Erreurs] (./Mdr-erreurs)
+* [Documentations] (./mdr-documentations)
 * [Administration] (./MDR Administration)
 * [Aggregations] (./Aggregations)
 * [Odata Extensions] (./Odata-Extensions)
