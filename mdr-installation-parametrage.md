@@ -118,7 +118,7 @@ Si tout se passe bien, on aura le message `MDR server started at port 7000`
 ```
 
 **Remarques** : 
-* Dans une base multiTenant (multiTenant à shared), pour dire qu'une table en particulier n'est pas multi-tenants, il faut rajouter, à la création du schéma, le propriété _multiTenant à "none".
+* Dans une base multi-tenants (multiTenant à shared), pour dire qu'une table en particulier n'est pas multi-tenants, il faut rajouter, à la création du schéma, le propriété _multiTenant à "none".
 
 ```json
 {
