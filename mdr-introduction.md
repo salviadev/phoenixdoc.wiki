@@ -9,12 +9,10 @@ Il permet :
 * de faire des requêtes OData
 * d'administrer à partir d'une API REST,
 * d'uploader et de downloader des fichiers,
-* de valider,
 * de journaliser,
-* de documenter
+* de documenter.
 
 Ce Wiki est un document permettant de montrer comment installer un MDR et comment l'utiliser.
-
 
 
 
