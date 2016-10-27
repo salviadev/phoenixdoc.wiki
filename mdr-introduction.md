@@ -6,7 +6,7 @@ Il permet :
 * une multitude de SGBD : MongoDB et SQL
 * d'avoir plusieurs namespace (multi namespace)
 * d'avoir plusieurs tenants (multi tenants)
-* de faire des requêtes OData (/odata/...)
+* de faire des requêtes OData
 * d'administrer à partir d'une API REST,
 * d'uploader et de downloader des fichiers,
 * de valider,
