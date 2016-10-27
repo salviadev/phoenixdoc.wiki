@@ -10,8 +10,8 @@ Il permet :
 * d'administrer à partir d'une API REST,
 * d'uploader et de downloader des fichiers,
 * de valider,
-* de journiser,
-* de documenter à l'aide de swagger
+* de journaliser,
+* de documenter
 
 
 
