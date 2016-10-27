@@ -40,7 +40,7 @@ Database Admin Roles: dbAdmin|dbOwner|userAdmin
 Pour stocker les données, on peut soit utilisé MongoDB ou soit utilisé un autre SGBD (SQL Server ou PostgreSQL). L'importance pour ce cas aussi, c'est de créer une base de données et un utilisateur pour l'utiliser. `Une base de données pour chaque namespace`.
 
 
-### 2. Configuration du MDR
+### 3. Configuration du MDR
 Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au format json nommé `config` à modifier. Dans ce fichier, on y configure le port de connexion du MDR et les bases de données des namespaces. 
 
 ```
@@ -97,12 +97,32 @@ Pour démarrer un serveur MDR, on reste positionner dans la racine du MDR dans u
 Si tout se passe bien, on aura le message `MDR server started at port 7000`
  
 ********
-## Tout sur la configuration de données d'unenamespace 
+## Autres possibilités sur la configuration de données d'une namespace 
+
+```json
+{
+    "multiTenant": "shared", // ou "none" (pas multi-tenants)
+    "storage": {
+          "type": "mongodb", // ou "mssql" (SQL Server) ou "pg" (PostgreSQL)
+          "connect": {
+               "database": "banquedb",
+               "user": "salvia",
+               "password": "salvia",
+               "server": "http://monserveur.com", // nom du serveur dans le cas d'une base de type SQL Server ou PostgreSQL, default (localhost)
+               "host": "http://monserveur.com", // nom du serveur dans le cas d'une base de type MongoDB, default (localhost)
+               "port": 9000, // port du serveur, default (port par défaut du type de base)
+               "verbose": true, // Activer le log du serveur
+          }
+    }
+}
+```
+
+** Remarques** : 
+* Dans une base multiTenant (multiTenant à shared), pour dire qu'une table en particulier n'est pas multi-tenants, il faut rajouter, à la création du schéma, le propriété _multiTenant à "none".
+
 ```json
 
 ```
-
- (pour utiliser le données, on doit connaitre l'identifiant du tenant). Dans une base multiTenant, pour dire qu'une table en particuler n'est pas multinant, "_multiTenant": "none",
 
 
 
