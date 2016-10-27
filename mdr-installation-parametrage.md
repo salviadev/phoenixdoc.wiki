@@ -10,7 +10,7 @@ Pour installer le MDR, on récupère d'abord le source ... On se positionne dans
 
 ## Paramétrage
 ### 1. Création d'une base pour les modèles (schémas)
-Dans `mongoDB`, on crée une base de données pour stocker nos modèles (schémas) et un utilisateur pour utiliser la base. `Une bases de données pour stocker tous les modèles (schémas) de tous les namespaces du MDR`.
+Dans `mongoDB`, on crée une base de données pour stocker nos modèles (schémas) et un utilisateur pour utiliser la base. `Une base de données pour stocker tous les modèles (schémas) de tous les namespaces du MDR`.
 
 * Aide pour créer une base et un utilisateur dans MongoDB : 
 
