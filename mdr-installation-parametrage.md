@@ -80,16 +80,18 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 ```
 
 * Le namespace `$admin` est un namespace particulié. C'est le namespace où on paramètre le stockage de modèles (schémas) de tous les namespaces. On paramètre la base de stockage (type et nom de base et login et mot de passe de l'utilisateur)
-     * type : "mongodb",
-     * database : "modelsdb",
-     * user : "modeluser",
-     * password : "modeluser"
+     * type (mongodb) : type de base MongoDB,
+     * database (modelsdb): nom de base,
+     * user (modeluser) : login de l'utilisateur,
+     * password (modeluser) : mot de passe de l'utilisateur
 
 * Ensuite, vient le paramétrage des namespaces.
-
-```json
-
-    
+     * multiTenant : une base multitenant (pour utiliser le données, on doit connaitre l'identifiant du tenant)
+     * type (mssql) : type de base Microsoft SQL Server,
+     * database (banquedb): nom de base,
+     * user (salvia) : login de l'utilisateur,
+     * password (salvia) : mot de passe de l'utilisateur
+********
 
 
 
@@ -99,5 +101,5 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 
 
 
-
+*******
 [Back to MDR](./MDR)
