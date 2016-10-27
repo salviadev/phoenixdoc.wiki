@@ -97,6 +97,10 @@ Pour démarrer un serveur MDR, on reste positionner dans la racine du MDR dans u
 Si tout se passe bien, on aura le message `MDR server started at port 7000`
  
 ********
+## Tout sur la configuration de données d'unenamespace 
+```json
+
+```
 
  (pour utiliser le données, on doit connaitre l'identifiant du tenant). Dans une base multiTenant, pour dire qu'une table en particuler n'est pas multinant, "_multiTenant": "none",
 
