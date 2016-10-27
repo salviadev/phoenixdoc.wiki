@@ -41,7 +41,7 @@ Pour stocker les données, on peut soit utilisé MongoDB ou soit utilisé un aut
 
 
 ### 2. Configuration du MDR
-Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au format json nommé `config` à modifier. Dans ce fichier, on y configure le port de connexion du MDR et les namespaces. 
+Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au format json nommé `config` à modifier. Dans ce fichier, on y configure le port de connexion du MDR et les bases de données des namespaces. 
 
 ```
 {
@@ -77,19 +77,28 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 // Exemple de fichier de config.json
 ```
 
-* Le namespace `$admin` est un namespace particulié. C'est le namespace où on paramètre le stockage de modèles (schémas) de tous les namespaces. On y paramètre la base de stockage (type et nom de base et login et mot de passe de l'utilisateur)
+* Le namespace `$admin` est un namespace particulié. C'est le namespace où on paramètre le stockage de modèles (schémas) de tous les namespaces. On y paramètre la base de stockage :
      * type (mongodb) : type de base MongoDB,
      * database (modelsdb): nom de base,
      * user (modeluser) : login de l'utilisateur,
      * password (modeluser) : mot de passe de l'utilisateur
 
-* Ensuite, vient le paramétrage des namespaces.
-     * multiTenant : une base multitenant (pour utiliser le données, on doit connaitre l'identifiant du tenant)
+* Ensuite, vient le paramétrage des namespaces ordinaires.
+     * multiTenant (shared) : base de données de type multi-tenants,
      * type (mssql) : type de base Microsoft SQL Server,
      * database (banquedb): nom de base,
      * user (salvia) : login de l'utilisateur,
-     * password (salvia) : mot de passe de l'utilisateur
+     * password (salvia) : mot de passe de l'utilisateur.
+
+## Démarrage du serveur MDR
+
+Pour démarrer un serveur MDR, on reste positionner dans la racine du MDR dans une invite de commandes et on lance la commande `node server`.
+
+Si tout se passe bien, on aura le message `MDR server started at port 7000`
+ 
 ********
+
+ (pour utiliser le données, on doit connaitre l'identifiant du tenant). Dans une base multiTenant, pour dire qu'une table en particuler n'est pas multinant, "_multiTenant": "none",
 
 
 
