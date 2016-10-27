@@ -13,6 +13,8 @@ Il permet :
 * de journaliser,
 * de documenter
 
+Ce Wiki est un document permettant de montrer comment installer un MDR et comment l'utiliser.
+
 
 
 
