@@ -80,10 +80,10 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 ```
 
 * Le namespace `$admin` est un namespace particulié. C'est le namespace où on paramètre le stockage de modèles (schémas) de tous les namespaces. On paramètre la base de stockage (type et nom de base et login et mot de passe de l'utilisateur)
-** type : "mongodb",
-** database : "modelsdb",
-** user : "modeluser",
-** password : "modeluser"
+     * type : "mongodb",
+     * database : "modelsdb",
+     * user : "modeluser",
+     * password : "modeluser"
 
 * Ensuite, vient le paramétrage des namespaces.
 
