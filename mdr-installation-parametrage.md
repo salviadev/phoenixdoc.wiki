@@ -121,7 +121,20 @@ Si tout se passe bien, on aura le message `MDR server started at port 7000`
 * Dans une base multiTenant (multiTenant à shared), pour dire qu'une table en particulier n'est pas multi-tenants, il faut rajouter, à la création du schéma, le propriété _multiTenant à "none".
 
 ```json
-
+{
+    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
+    "name": "Compte",
+    "type": "object",
+    "title": "Compte",
+    "properties": {
+        "numero" : { "type": "integer", "title" : "Numéro" },
+        "solde": { "type": "number", "format": "money",  "title": "Solde"},
+        "libelle" : { "type": "string", "title": "Libellé" },
+        "refUser": { "type": "string", "format": "code"}
+    },
+    "primaryKey": "numero",
+    "_multiTenant": "none"
+}
 ```
 
 
