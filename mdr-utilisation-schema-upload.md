@@ -16,7 +16,7 @@ Avec curl, on fait une requête PUT en passant le nom du fichier schéma mis à 
 
 POST permet aussi de faire la même chose. Donc, on peut utiliser le POST pour cette tâche.
 
-### Supprimer une entité :
+### Supprimer une entité (DELETE) :
 
 `curl -X DELETE  "http://localhost:7000/data/mdr/banque/odata/$entities('User')"`
 
