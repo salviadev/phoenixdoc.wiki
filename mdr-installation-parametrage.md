@@ -1,9 +1,7 @@
 # Installation et paramétrage
-La mise en place d'un serveur MDR nécessite d'avoir installé au minimun MongoDB et éventuellement un autre SGBD pour stocker des bases de modèles (schémas) et des bases de données.
-* MongoDB : pour stocker des bases de modèles et éventuellement des bases de données;
-* Autre SGBD : éventuellement pour stocker des bases de données.
+La mise en place d'un serveur MDR nécessite d'avoir installé au minimun MongoDB pour stocker des bases de modèles (schémas) et éventuellement des bases de données. A la place de mongoDB, on peut éventuellement avoir un autre SGBD pour stocker des bases de données.
 
-**Attension ! pour les modèles (schémas), on utilise toujours une base mongoDB**
+**Attension ! pour les modèles (schémas), on utilise uniquement une base mongoDB**
 
 ## Installation du MDR
 
