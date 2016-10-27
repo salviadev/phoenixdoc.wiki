@@ -4,11 +4,14 @@ MDR (Multi Data Repository) est une librairie développé en Nodejs qui facilite
 Il permet :
 * de créer dynamiquement d'entité décrit au format json
 * une multitude de SGBD : MongoDB et SQL
+* d'avoir plusieurs contextes (multi contextes)
 * d'avoir plusieurs tenants (multi tenants)
 * de faire des requêtes OData (/odata/...)
 * d'administrer à partir d'une API REST,
 * d'uploader et de downloader des fichiers,
-* 
+* de valider,
+* de journiser,
+* de documenter à l'aide de swagger
 
 
 
