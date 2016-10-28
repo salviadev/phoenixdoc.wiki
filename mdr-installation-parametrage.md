@@ -34,6 +34,10 @@ db.createUser(
 Les rôles :
 Database User Roles: read|readWrite
 Database Admin Roles: dbAdmin|dbOwner|userAdmin
+Cluster Admin Roles: clusterAdmin|clusterManager|clusterMonitor|hostManager
+Backup and Restoration Roles: backup|restore
+All-Database Roles: readAnyDatabase|readWriteAnyDatabase|userAdminAnyDatabase|dbAdminAnyDatabase
+Superuser Roles: root
 ```
 
 ### 2. Création d'une base pour les données
