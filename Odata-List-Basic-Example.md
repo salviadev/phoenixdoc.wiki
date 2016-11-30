@@ -4,7 +4,7 @@ Schema:
 Form
 ```javascript
 {
-  "type": "block",
+    "$type": "block",
     "datasets": {
         //Dataset odata
         "users": {   
