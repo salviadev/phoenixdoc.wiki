@@ -102,35 +102,33 @@
 
 ```json
 {
-	"type": "object",
-	"lookups": {
-		"Country": {
-			"data": {
-				"$params": {
-					"$url": "/api/rest/codif",
-					"$query": {
-						"table": "Products"
-					}
-				},
-				"$output": { "documents": "$data.value" }
-			},
-			"primaryKey": "Code",
-			"mapping": {
-				"countryCode": "Code"
-			}
-		}
-	},
-	"properties": {
-		"Code": {
-			"type": "string"
-		},
-		"PostalCode": {
-			"type": "string"
-		},
-		"countryCode": {
-			"type": "string"
-		}
-	}
+    "type": "object",
+    "lookups": {
+        "Country": {
+            "data": {
+                "$type": "odata",
+                "$params": {
+                    "$entity": "Country",
+                }
+            },
+            "schema": "CountryQuery",
+            "primaryKey": "Code",
+            "mapping": {
+                "countryCode": "Code"
+            }
+        }
+    },
+    "properties": {
+        "Code": {
+            "type": "string"
+        },
+        "PostalCode": {
+            "type": "string"
+        },
+        "countryCode": {
+            "type": "string"
+        }
+    }
 }
 
 ```
