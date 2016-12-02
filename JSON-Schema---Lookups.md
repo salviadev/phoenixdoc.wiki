@@ -50,6 +50,28 @@
                         }
 
                     },
+                    "schema": {
+                        "type": "object",
+                        "properties": {
+                            "documents": {
+                                "type": "array",
+                                "items": {
+                                    "type": "object",
+                                    "properties": {
+                                        "Code": {
+                                            "type": "string"
+                                        },
+                                        "PostalCode": {
+                                            "type": "string"
+                                        },
+                                        "countryCode": {
+                                            "type": "string"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    },
 
                     "primaryKey": "countryCode,Code,PostalCode",
                     "mapping": {
