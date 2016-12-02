@@ -27,6 +27,7 @@
 							"$entity": "Country",
 						}
 					},
+                                        "schema": "CountryQuery"
 					"primaryKey": "Code", 
 					"mapping": {
 						"countryCode": "Code",
@@ -71,19 +72,27 @@
 
 ```
 
-### Json schema for Country
+### Json schema for Country (CountryQuery)
 
 ```json
 {
-	"type": "object",
-	"properties": {
-		"Code": {
-			"type": "string"
-		},
-		"Title": {
-			"type": "string"
-		}
-	}
+    "type": "object",
+    "properties": {
+        "documents": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "Code": {
+                        "type": "string"
+                    },
+                    "Title": {
+                        "type": "string"
+                    }
+                }
+            }
+        }
+    }
 }
 
 
