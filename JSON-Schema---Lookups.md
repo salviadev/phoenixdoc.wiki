@@ -52,6 +52,7 @@
                     },
                     "schema": {
                         "type": "object",
+                        "type": "CityQuery",
                         "properties": {
                             "documents": {
                                 "type": "array",
@@ -99,6 +100,7 @@
 ```json
 {
     "type": "object",
+    "name": "CountryQuery",
     "properties": {
         "documents": {
             "type": "array",
@@ -125,6 +127,7 @@
 ```json
 {
     "type": "object",
+    "name": "City",
     "lookups": {
         "Country": {
             "data": {
