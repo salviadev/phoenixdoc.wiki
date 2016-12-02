@@ -52,7 +52,7 @@
                     },
                     "schema": {
                         "type": "object",
-                        "type": "CityQuery",
+                        "name": "CityQuery",
                         "properties": {
                             "documents": {
                                 "type": "array",
