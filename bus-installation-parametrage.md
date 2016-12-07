@@ -35,15 +35,17 @@ Le paramétrage consiste à définir des routes et à configurer le service de l
 
 {
   "name": "nom_du_route",
-  "routePattern": "*/sms/*", // route prise si l'uri d'une requête au bus contient sms
-  "regex": "^\/", // premier / rencontré dans remplacé par la valeur de la propriété replace /data/mdr/
-  "replace": "/data/mdr/", // remplace / par
-  "hostname": "http://phenix.salviadeveloppement.com",
-  "needAuth": false,
-  "uriModuleAdmin": "/data/PhenixAdmin/odata/Authentif"
+  "routePattern": "*/sms/*", // Route prise si l'uri d'une requête au bus contient sms
+  "regex": "^\/", // Premier / rencontré dans l'uri
+  "replace": "/data/mdr/", // Remplace le résultat obtenu à partir de la propriété regex par /data/mdr/ dans l'uri
+  "hostname": "http://phenix.salviadeveloppement.com", // Machine sur laquelle il faut redirigé la requette (default = localhost)
+  "needAuth": false, // Ne nécessite pas une authentification (default = true)
+  "uriModuleAdmin": "/data/PhenixAdmin/odata/Authentif" // L'utiliser au lieu de regex et replace si on ne veut pas se contenter juste d'un seulement remplacement de l'uri.
 }
 
 ```
+
+
 
 
 
