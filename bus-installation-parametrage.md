@@ -101,7 +101,7 @@ Si needAuth = true pour une route, il faut obligatoirement avoir une route pour 
 }
 ```
 
-Exemple de bus qui sert uniquement de proxy pour un autre bus sur http://xxxxxxxxxx
+Exemple de bus qui sert uniquement de proxy pour un autre bus sur http://xxxxxxxxxx mais qui logue
 
 
 ```json
