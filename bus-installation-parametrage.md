@@ -30,7 +30,7 @@ Le paramétrage consiste à définir des routes et à configurer le service de l
 }
 
 ```
-`PhenixBusServer/rules.json`
+*PhenixBusServer/rules.json*
 
 
 
