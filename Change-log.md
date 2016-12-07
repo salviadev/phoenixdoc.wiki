@@ -1,8 +1,8 @@
 December 07, 2016
-* Create Document [BUS](./BUS)
+* Creation of [BUS](./BUS) documentation
 
 October 26, 2016
-* Create Document [MDR](./MDR)
+* Create of [MDR](./MDR) documentation
 
 September 15, 2016
 * [Inter-form communication by events](Inter-form-communication)
