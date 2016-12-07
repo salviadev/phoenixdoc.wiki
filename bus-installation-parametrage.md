@@ -77,7 +77,132 @@ Si needAuth = true pour une route, il faut obligatoirement avoir une route pour 
 }
 ```
 
+**************************** EXEMPLES ************************************
 
+```json
+{
+  "routes": [
+    {
+      "name": "Mediateur preferences",
+      "routePattern": "*/perso/*",
+      "regex": "^\/perso/",
+      "replace": "/perso/"
+    },
+    {
+      "name": "ChangePassword",
+      "routePattern": "*/authentif/api/ChangePwd",
+      "uriModuleAdmin": "/data/PhenixAdmin/api/ChangePwd"
+    },
+    {
+      "name": "sessionService",
+      "routePattern": "*/authentif/api/session",
+      "dureeSessionEnMin": "120",
+      "checkExpirationIntervalEnMin": "120",
+      "uriModuleAdmin": "/data/PhenixAdmin/odata/Authentif"
+    },
+    {
+      "name": "ResetPWD",
+      "routePattern": "*/authentif/api/ResetPwd",
+      "regex": ".*\/authentif/api/ResetPwd",
+      "replace": "/data/OOBServer/api/ResetPwd",
+      "needAuth": false
+    },
+    {
+      "name": "metadata",
+      "routePattern": "*/\\$metadata*",
+      "regex": "^\/",
+      "replace": "/data/mdr/",
+      "needAuth": false
+    },
+    {
+      "name": "metadata",
+      "routePattern": "*/\\$metadata*",
+      "regex": "^\/",
+      "replace": "/data/mdr/",
+      "needAuth": false
+    },
+    {
+      "name": "sms",
+      "routePattern": "*/sms/*",
+      "regex": "^\/",
+      "replace": "/data/mdr/"
+    },
+    {
+      "name": "OOB",
+      "routePattern": "*/OOB/*",
+      "regex": "^\/OOB/",
+      "replace": "/data/"
+    },
+    {
+      "name": "SuperAdmin",
+      "routePattern": "*/SuperAdmin/*",
+      "regex": "^\/",
+      "replace": "/data/PhenixAdmin/"
+    },
+    {
+      "name": "FP1",
+      "routePattern": "*/fp1/*",
+      "regex": "^\/",
+      "replace": "/data/mdr/"
+    },
+    {
+      "name": "SData SDVersion",
+      "routePattern": "*/SDVersion*",
+      "regex": "^\/",
+      "replace": "/data/"
+    },
+    {
+      "name": "meta SData",
+      "routePattern": "*/SData/meta/*",
+      "regex": "^\/",
+      "replace": "/data/"
+    },
+    {
+      "name": "mediateur SData",
+      "routePattern": "*/SData/mediateur/*",
+      "regex": "^\/",
+      "replace": "/data/"
+    },
+    {
+      "name": "MDR SData",
+      "routePattern": "*/SData/*",
+      "regex": "^\/",
+      "replace": "/data/mdr/"
+    }
+  ],
+  "logService": {
+    "logInDB": true,
+    "logProxy": true,
+    "logAuth": true,
+    "logBodyReq": false,
+    "uriServiceLogProxy": "/data/mdr/appLogs/odata/PFActivites",
+    "uriServiceLogAuth": "/data/mdr/appLogs/odata/PFAuthentif"
+  }
+}
+```
+
+```json
+{
+  "routes": [
+    {
+      "name": "routes",
+      "routePattern": "*/*",
+      "regex": "^\/",
+      "replace": "/bus/",
+      "hostname": "http://phenix.salviadeveloppement.com",
+      "needAuth" :  false
+    }
+  ],
+  "logService": {
+    "logInDB": true,
+    "logProxy": true,
+    "logAuth": true,
+    "logBodyReq": false,
+    "uriServiceLogProxy": "/data/mdr/appLogs/odata/PFActivites",
+    "uriServiceLogAuth": "/data/mdr/appLogs/odata/PFAuthentif"
+  }
+}
+```
 
 
 *******
