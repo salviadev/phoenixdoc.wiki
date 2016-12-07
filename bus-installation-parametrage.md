@@ -43,10 +43,17 @@ Le paramétrage consiste à définir des routes et à configurer le service de l
   "uriModuleAdmin": "/data/PhenixAdmin/odata/Authentif" // L'utiliser au lieu de regex et replace si on ne veut pas se contenter juste d'un seulement remplacement de l'uri.
 }
 
+** Autres options :** des options pour une route de session
+
+```json
+{
+  "name": "sessionService",
+  "routePattern": "*/authentif/api/session", 
+  "uriModuleAdmin": "/data/PhenixAdmin/odata/Authentif",
+  "dureeSessionEnMin": "120", // Durée de session en minutes
+  "simulateAuthentif": true // Pour simuler l'authentification
+}
 ```
-
-
-
 
 
 
