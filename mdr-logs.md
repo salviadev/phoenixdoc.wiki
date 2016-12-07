@@ -1,5 +1,5 @@
 28 Octobre 2016
-* [Création de la document du MDR](./MDR) avec des parties comme :
+* [Création de la documentation du MDR](./MDR) avec des parties comme :
      * Introduction,
      * Installation et paramétrage,
      * Utilisation,
