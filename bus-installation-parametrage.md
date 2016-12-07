@@ -45,7 +45,7 @@ Le paramétrage consiste à définir des routes et à configurer le service de l
 
 ```
 
-** Autres options :** des options pour une route de session
+**Autres options de routes :** des options pour une route de session
 
 ```json
 {
