@@ -78,6 +78,31 @@ Si needAuth = true pour une route, il faut obligatoirement avoir une route pour 
 ```
 
 **************************** EXEMPLES ************************************
+```json
+{
+  "routes": [
+    {
+      "name": "routes",
+      "routePattern": "*/*",
+      "regex": "^\/",
+      "replace": "/bus/",
+      "hostname": "http://xxxxxxxxxxxx",
+      "needAuth" :  false
+    }
+  ],
+  "logService": {
+    "logInDB": true,
+    "logProxy": true,
+    "logAuth": true,
+    "logBodyReq": false,
+    "uriServiceLogProxy": "/data/mdr/appLogs/odata/PFActivites",
+    "uriServiceLogAuth": "/data/mdr/appLogs/odata/PFAuthentif"
+  }
+}
+```
+
+Exemple de bus qui sert uniquement de proxy pour un autre bus sur http://xxxxxxxxxx
+
 
 ```json
 {
@@ -182,30 +207,6 @@ Si needAuth = true pour une route, il faut obligatoirement avoir une route pour 
 ```
 Exemple de bus qui gère plusieurs routes de plusieurs services et qui logue toutes les requêtes.
 
-```json
-{
-  "routes": [
-    {
-      "name": "routes",
-      "routePattern": "*/*",
-      "regex": "^\/",
-      "replace": "/bus/",
-      "hostname": "http://xxxxxxxxxxxx",
-      "needAuth" :  false
-    }
-  ],
-  "logService": {
-    "logInDB": true,
-    "logProxy": true,
-    "logAuth": true,
-    "logBodyReq": false,
-    "uriServiceLogProxy": "/data/mdr/appLogs/odata/PFActivites",
-    "uriServiceLogAuth": "/data/mdr/appLogs/odata/PFAuthentif"
-  }
-}
-```
-
-Exemple de bus qui sert uniquement de proxy pour un autre bus sur http://xxxxxxxxxx
 
 *******
 [Back to BUS](./BUS)
