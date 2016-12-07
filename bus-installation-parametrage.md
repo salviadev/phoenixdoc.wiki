@@ -22,17 +22,28 @@ npm install
 Le paramétrage consiste à définir des routes et à configurer le service de logs. Il y a un seul fichier de configuration nommé `rules.json` (un fichier json). Le fichier se trouve à la racine du bus.
 
 ```json
-
 {
-  "routes": [],
-  "logService": {}
-
+  "routes": [], // une liste de routes (une route = objet)
+  "logService": {} // service du log
 }
-
 ```
 **PhenixBusServer/rules.json**
 
+* Une route : c'est un objet qui peut avoir les propriétés ci-dessous. Toutes ou quelques unes.
 
+```json
+
+{
+  "name": "nom_du_route",
+  "routePattern": "*/sms/*", // route prise si l'uri d'une requête au bus contient sms
+  "regex": "^\/", // premier / rencontré dans remplacé par la valeur de la propriété replace /data/mdr/
+  "replace": "/data/mdr/", // remplace / par
+  "hostname": "http://phenix.salviadeveloppement.com",
+  "needAuth": false,
+  "uriModuleAdmin": "/data/PhenixAdmin/odata/Authentif"
+}
+
+```
 
 
 
