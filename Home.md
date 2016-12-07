@@ -3,5 +3,6 @@
 * [JSON Schema] (./JSON-Schema)
 * [UX] (./UX)
 * [MDR] (./MDR)
+* [BUS] (./BUS)
 * [Change log] (./Change-log)
 
