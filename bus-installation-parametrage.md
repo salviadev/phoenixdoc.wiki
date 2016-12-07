@@ -38,7 +38,7 @@ Le paramétrage consiste à définir des routes et à configurer le service de l
   "routePattern": "*/sms/*", // Route prise si l'uri d'une requête au bus contient sms
   "regex": "^\/", // Premier / rencontré dans l'uri
   "replace": "/data/mdr/", // Remplace le résultat obtenu à partir de la propriété regex par /data/mdr/ dans l'uri
-  "hostname": "http://phenix.salviadeveloppement.com", // Machine sur laquelle il faut redirigé la requette (default = localhost)
+  "hostname": "http://xxxxxxxxxxx", // Machine sur laquelle il faut redirigé la requette (default = localhost)
   "needAuth": false, // Ne nécessite pas une authentification (default = true)
   "uriModuleAdmin": "/data/PhenixAdmin/odata/Authentif" // L'utiliser au lieu de regex et replace si on ne veut pas se contenter juste d'un seulement remplacement de l'uri.
 }
@@ -180,6 +180,7 @@ Si needAuth = true pour une route, il faut obligatoirement avoir une route pour 
   }
 }
 ```
+Exemple de bus qui gère plusieurs routes de plusieurs services et qui logue toutes les requêtes.
 
 ```json
 {
@@ -189,7 +190,7 @@ Si needAuth = true pour une route, il faut obligatoirement avoir une route pour 
       "routePattern": "*/*",
       "regex": "^\/",
       "replace": "/bus/",
-      "hostname": "http://phenix.salviadeveloppement.com",
+      "hostname": "http://xxxxxxxxxxxx",
       "needAuth" :  false
     }
   ],
@@ -204,6 +205,7 @@ Si needAuth = true pour une route, il faut obligatoirement avoir une route pour 
 }
 ```
 
+Exemple de bus qui sert uniquement de proxy pour un autre bus sur http://xxxxxxxxxx
 
 *******
 [Back to BUS](./BUS)
