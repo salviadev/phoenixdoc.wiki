@@ -21,7 +21,7 @@ npm install
 ## Paramétrage
 Le paramétrage consiste à définir des routes et à configurer le service de logs. Il y a un seul fichier de configuration nommé `rules.json` (un fichier json). Le fichier se trouve à la racine du bus.
 
-```json
+```javascript
 {
   "routes": [], // une liste de routes (une route = objet)
   "logService": {} // service du log
@@ -31,7 +31,7 @@ Le paramétrage consiste à définir des routes et à configurer le service de l
 
 * Une route : c'est un objet qui peut avoir les propriétés ci-dessous. Toutes ou quelques unes.
 
-```json
+```javascript
 
 {
   "name": "nom_du_route",
@@ -47,7 +47,7 @@ Le paramétrage consiste à définir des routes et à configurer le service de l
 
 **Autres options de routes :** des options pour une route de session
 
-```json
+```javascript
 {
   "name": "sessionService",
   "routePattern": "*/authentif/api/session", 
@@ -78,7 +78,7 @@ Si needAuth = true pour une route, il faut obligatoirement avoir une route pour 
 ```
 
 **************************** EXEMPLES ************************************
-```json
+```javascript
 {
   "routes": [
     {
@@ -104,7 +104,7 @@ Si needAuth = true pour une route, il faut obligatoirement avoir une route pour 
 Exemple de bus qui sert uniquement de proxy pour un autre bus sur http://xxxxxxxxxx mais qui logue
 
 
-```json
+```javascript
 {
   "routes": [
     {
