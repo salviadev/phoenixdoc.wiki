@@ -1,5 +1,5 @@
 # Introduction
-BUS est une librairie développé en Nodejs qui sert de passerelle pour différents serveurs. Il permet :
+BUS est une librairie développé en Nodejs qui sert de passerelle pour différents serveurs. Il permet:
 * de servir de proxy
 * de gérer l'authentification et les droits d'utilisateurs
 * de gérer les sessions.
