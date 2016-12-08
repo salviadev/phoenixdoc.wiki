@@ -13,7 +13,7 @@ Ensuite, il faut se positionner dans le répertoire de sources récupérés et i
 
 ```json
 cd PhenixBusServer
-npm install
+npm install --production
 // En ligne de commandes
 ```
 
