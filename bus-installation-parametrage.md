@@ -63,7 +63,7 @@ Si needAuth = true pour une route, il faut obligatoirement avoir une route pour 
 
 * service log : c'est un objet qui peut avoir les propriétés ci-dessous. Toutes ou quelques unes.
 
-```json
+```javascript
 {
   "logService": {
     "logInDB": true, // Activation du log
@@ -71,7 +71,7 @@ Si needAuth = true pour une route, il faut obligatoirement avoir une route pour 
     "logAuth": true, // Logger tous les requêtes d'authentification
     "logBodyReq": false, // Logger le body des requêtes
     "uriServiceLogProxy": "/data/mdr/appLogs/odata/Activites", // L'uri du service log d'activités
-    "uriServiceLogAuth": "/data/mdr/appLogs/odata/Authentif" // L'uri du service log d'authentification
+    "uriServiceLogAuth": "/data/mdr/appLogs/odata/Authentif", // L'uri du service log d'authentification
     "MaxTailleBodyToLog": 1000 // Logger le body de la requête si sa taille ne dépasse pas cette valeur
   }
 }
