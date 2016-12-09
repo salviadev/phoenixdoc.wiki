@@ -42,9 +42,9 @@
                         "$params": {
                             "$entity": "City",
                             "$filter": {
-                                "op": "=",
-                                "left": "countryCode",
-                                "right": "{{countryCode}}"
+                                "$op": "=",
+                                "$left": "countryCode",
+                                "$right": "$context.countryCode"
                             }
 
                         }
