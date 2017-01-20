@@ -411,11 +411,11 @@ export {User}
         "code" : { "type": "string", "title": "Identifiant", "format": "code"},
         "phone" : { "type": "string", "title": "Phone"},
         "email" : { "type": "string", "title": "E-mail" },
-        "address": {"#ref": "#/definitions/Addressee"}
+        "address": {"#ref": "#/definitions/Address"}
     },
     "primaryKey": "tel",
     "definitions": {
-        "Addressee": {
+        "Address": {
             "type": "object",
             "properties":{
                 "rue": {"type": "string"}
@@ -425,6 +425,8 @@ export {User}
 }
 
 ```
+
+
 * [Logs](./ServiceRoute-logs)
 
 [Back to Home](./)
