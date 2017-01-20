@@ -150,13 +150,6 @@ apis:
 
 ```
 
-```javascript
-
-// Route créé
-app.get('/api/export ', (req, res) => {  exportGET(req, res, route) });
-
-```
-
 * Contrôleur de type class
 
 ```javascript
@@ -384,21 +377,6 @@ export {User}
 
 ```
 
-```javascript
-
-// Routes créés
-app.post('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.post(req, res, route); });
-app.get('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.get(req, res, route); });
-app.get('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.getOne(req, res, route); });
-app.put('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.put(req, res, route); });
-app.patch('/odata/User(:key)', (req, res) => {  let ctr = new Ctr(config); ctr.patch(req, res, route); });
-app.delete('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.delete(req, res, route); });
-app.get('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.getProperty(req, res, route); });
-app.put('/odata/User(:key)/:property', (req, res) => { let ctr = new Ctr(config); ctr.putProperty(req, res, route); });
-app.post('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.postProperty(req, res, route); });
-
-```
-
 ### 4 Modèle
 
 ** Un modèle peut être défini dans le même fichier que le contrôleur comme dans l'exemple précédant :
@@ -450,7 +428,41 @@ app.post('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config)
 
 ### 5. Résultat produit
 
-#####* r
+#####* Controleur
+
+```javascript
+
+// Route créé pour une fonction
+app.get('/api/export ', (req, res) => {  exportGET(req, res, route) });
+
+```
+
+```javascript
+
+// Routes créés pour une class
+app.post('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.post(req, res, route); });
+app.get('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.get(req, res, route); });
+app.get('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.getOne(req, res, route); });
+app.put('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.put(req, res, route); });
+app.patch('/odata/User(:key)', (req, res) => {  let ctr = new Ctr(config); ctr.patch(req, res, route); });
+app.delete('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.delete(req, res, route); });
+app.get('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.getProperty(req, res, route); });
+app.put('/odata/User(:key)/:property', (req, res) => { let ctr = new Ctr(config); ctr.putProperty(req, res, route); });
+app.post('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.postProperty(req, res, route); });
+
+```
+
+#####* Doc swagger
+La doc est repartie sur différents fichiers logiques
+
+http://localhost:3000/swagger.json // Fichier principal : collection des autres fichiers
+http://localhost:3000/swagger.json/User // Fichier User : la doc des contrôleurs du fichier user
+
+#####* Interface intégré de test
+L'interface pour tester est accessible à partir de 
+
+http://localhost:3000/swagger
+
 
 
 * [Logs](./ServiceRoute-logs)
