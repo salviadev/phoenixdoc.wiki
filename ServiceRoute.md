@@ -53,7 +53,52 @@ app.listen(port, function () {
 
 ```
 
+### Fichier de configuration (`config.json`)
 
+```javascript
+
+{
+    ...,
+    "serviceRoute": {
+        "name": "Mon server",
+        "description": "Mon server xxxxxxx",
+        "version": "1.0.0",
+        "licence": "Salvia developpement",
+        "controllersBaseDir": "resources",
+        "modelsBaseDir": "resources",
+        "routes": [
+            {
+                "path": "/api/export",
+                "controller": {
+                    "get": "exportGET",
+                    "post": "exportPOST"
+                },
+                "file": "fichier_controllers_export"
+            },
+            {
+                "path": "/odata/User",
+                "controller": "User",
+                "file": "user_ctr" 
+            },
+            {
+                "path": "/api/{entity}",
+                "controller": "Entity"
+            },
+            {
+                "path": "/api/fichier/rename",
+                "controller": {
+                    "get": "renameGET",
+                    "post": "renamePost"
+                },
+                "file": ["renameGET", "renamePOST"]
+            },
+
+        ],
+        "models": ["User"]
+    }
+}
+
+```
 
 * [Logs](./ServiceRoute-logs)
 
