@@ -28,26 +28,30 @@ Dans le fichier (`package.json`) de dépendances de module, il faut ajouter le m
 Puis l'installer avec la commande `npm install`
 
 ## Utilisation du module
-### Importer et l'utiliser le `server.js`
+### Importer et l'utiliser dans son services web (`server.js`)
+L'interface de service route propose deux methodes :
+* init(app, config) : c'est la methode par defaut à utiliser pour faire fonctionner service route dans son projet. Il crée les routes, génère la doc swagger et fournit l'interface intégrée.
+* test(
 
 ```javascript
 
 import * as express from 'express'
 import * as fs from 'fs'
-import serviceRoute from 'ServiceRoute'
+import * as serviceRoute from 'ServiceRoute'
 
 let app = express();
 let config: any = JSON.parse(fs.readFileSync("./config.json", 'utf8'));
 let port = process.env.port || config.server.port || 1337;
 
-serviceRoute(app, config);
+serviceRoute.init(app, config);
 
 app.listen(port, function () {
     console.log("Server started at port %d", port);
 });
 
-
 ```
+
+
 
 * [Logs](./ServiceRoute-logs)
 
