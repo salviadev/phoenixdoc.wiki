@@ -378,6 +378,7 @@ export {User}
 ```
 
 * Modèle
+
 ** Un modèle peut être défini dans le même fichier que le contrôleur comme dans l'exemple précédant :
 
 ```javascript 
