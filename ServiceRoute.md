@@ -30,8 +30,8 @@ Puis l'installer avec la commande `npm install`
 ## Utilisation du module
 ### 1. Importer et l'utiliser dans son services web (`server.js`)
 L'interface de service route propose deux methodes :
-* init(app, config) : c'est la méthode par défaut à utiliser pour faire fonctionner le service route dans son projet. Il vérifie (fichiers, controllers, models, doc swagger), crée les routes, génère la doc swagger et fournit l'interface intégrée.
-* test(config, opts?) : Cette méthode sert juste à la vérification (fichiers, contrôleurs, modèles, doc swagger). Il pourrait être utilisé notamment à la compilation. Mais cette partie est déjà fait par la méthode init.
+* init(app, config) : c'est la méthode par défaut à utiliser pour faire fonctionner le service route dans son projet. Il vérifie (fichiers, controllers, models, doc swagger), crée les routes, génère la doc swagger et fournit l'interface intégrée. Il attend un objet supportant les verbes http (get, post, put, patch, delete) et la configuration (routes, ...).
+* test(config, opts?) : Cette méthode sert juste à la vérification (fichiers, contrôleurs, modèles, doc swagger). Il pourrait être utilisé notamment à la compilation. Mais cette partie est déjà fait par la méthode init. Il attend la configuration (routes, ...) et des options (baseDir => default cwd()).
 
 
 `server.js`
@@ -102,28 +102,6 @@ app.listen(port, function () {
 
 * Un contrôleur : c'est soit une class (`controller: "User"`) ou soit une ou plusieurs fonctions accompagnées de leur méthode (GET, POST, PUT, PATCH, DELETE).
 
-```javascript
-
-// Routes créés pour une Function
-app.get('/api/export ', (req, res) => {  exportGET(req, res, route) });
-
-```
-
-```javascript
-
-// Routes créés pour une Class
-app.post('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.post(req, res, route); });
-app.get('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.get(req, res, route); });
-app.get('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.getOne(req, res, route); });
-app.put('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.put(req, res, route); });
-app.patch('/odata/User(:key)', (req, res) => {  let ctr = new Ctr(config); ctr.patch(req, res, route); });
-app.delete('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.delete(req, res, route); });
-app.get('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.getProperty(req, res, route); });
-app.put('/odata/User(:key)/:property', (req, res) => { let ctr = new Ctr(config); ctr.putProperty(req, res, route); });
-app.post('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.postProperty(req, res, route); });
-
-```
-
 * Un file : un fichier (`file: "filename"`) ou plusieurs fichiers (`file: ["filename1", "filename2"]`) dans le cas de fonctions séparées dans différents fichiers. Dans le cas d'un contrôleur de type class où file n'est pas défini, son nom sera considéré (`controller: "User"` => `file: "User"`). 
 
 * Un tableau de modèles (`models: ["User"]`) correspondant aux noms de fichiers modèle.
@@ -169,6 +147,13 @@ apis:
   operations:
      summary: get export json
      notes: Returns result export
+
+```
+
+```javascript
+
+// Route créé
+app.get('/api/export ', (req, res) => {  exportGET(req, res, route) });
 
 ```
 
@@ -396,6 +381,21 @@ export {User}
 *       password:
 *         type: String    
 */
+
+```
+
+```javascript
+
+// Routes créés
+app.post('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.post(req, res, route); });
+app.get('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.get(req, res, route); });
+app.get('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.getOne(req, res, route); });
+app.put('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.put(req, res, route); });
+app.patch('/odata/User(:key)', (req, res) => {  let ctr = new Ctr(config); ctr.patch(req, res, route); });
+app.delete('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.delete(req, res, route); });
+app.get('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.getProperty(req, res, route); });
+app.put('/odata/User(:key)/:property', (req, res) => { let ctr = new Ctr(config); ctr.putProperty(req, res, route); });
+app.post('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.postProperty(req, res, route); });
 
 ```
 
