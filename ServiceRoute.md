@@ -102,27 +102,25 @@ app.listen(port, function () {
 
 * Un contrôleur : c'est soit une class (`controller: "User"`) ou soit une ou plusieurs fonctions accompagnées de leur méthode (GET, POST, PUT, PATCH, DELETE).
 
-`Routes créés pour une Function`
 ```javascript
 
-app.get('/api/export ', (req, res) => {
-    exportGET(req, res, route)
-});
+// Routes créés pour une Function
+app.get('/api/export ', (req, res) => {  exportGET(req, res, route) });
 
 ```
 
-`Routes créés pour une Class`
-
 ```javascript
-app.post('/odata/User', (req, res) => {});
-app.get('/odata/User', (req, res) => {});
-app.get('/odata/User(:key)', (req, res) => {});
-app.put('/odata/User(:key)', (req, res) => {});
-app.patch('/odata/User(:key)', (req, res) => {});
-app.delete('/odata/User(:key)', (req, res) => {});
-app.get('/odata/User(:key)/property', (req, res) => {});
-app.put('/odata/User(:key)/:property', (req, res) => {});
-app.post('/odata/User(:key)/property', (req, res) => {});
+
+// Routes créés pour une Class
+app.post('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.post(req, res, route); });
+app.get('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.get(req, res, route); });
+app.get('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.getOne(req, res, route); });
+app.put('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.put(req, res, route); });
+app.patch('/odata/User(:key)', (req, res) => {  let ctr = new Ctr(config); ctr.patch(req, res, route); });
+app.delete('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.delete(req, res, route); });
+app.get('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.getProperty(req, res, route); });
+app.put('/odata/User(:key)/:property', (req, res) => { let ctr = new Ctr(config); ctr.putProperty(req, res, route); });
+app.post('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.postProperty(req, res, route); });
 
 ```
 
