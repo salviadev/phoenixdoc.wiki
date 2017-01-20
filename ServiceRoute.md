@@ -66,20 +66,20 @@ app.listen(port, function () {
     "modelsBaseDir": "resources",
     "routes": [
         {
-            "path": "/api/export",
-            "controller": { // 
-                "get": "exportGET",
+            "path": "/api/export", // uri de route
+            "controller": { // controllers de type Function de route 
+                "get": "exportGET", // Methode (get) et controller (exportGET)
                 "post": "exportPOST"
             },
-            "file": "fichier_controllers_export"
+            "file": "fichier_controllers_export" // Fichier où sont définies les fonctions exportGET ET exportPOST
         },
         {
             "path": "/odata/User",
-            "controller": "User",
-            "file": "user_ctr"
+            "controller": "User", // Controller de type Class
+            "file": "user_ctr" // si file du controller pas défini, file = User.js
         },
         {
-            "path": "/api/{entity}",
+            "path": "/api/{entity}", // {} permet de déclarer une variable dans le path
             "controller": "Entity"
         },
         {
