@@ -102,6 +102,30 @@ app.listen(port, function () {
 
 * Un contrôleur : c'est soit une class (`controller: "User"`) ou soit une ou plusieurs fonctions accompagnées de leur méthode (GET, POST, PUT, PATCH, DELETE).
 
+`Routes créés pour une Function`
+```javascript
+
+app.get('/api/export ', (req, res) => {
+    exportGET(req, res, route)
+});
+
+```
+
+`Routes créés pour une Class`
+
+```javascript
+app.post('/odata/User', (req, res) => {});
+app.get('/odata/User', (req, res) => {});
+app.get('/odata/User(:key)', (req, res) => {});
+app.put('/odata/User(:key)', (req, res) => {});
+app.patch('/odata/User(:key)', (req, res) => {});
+app.delete('/odata/User(:key)', (req, res) => {});
+app.get('/odata/User(:key)/property', (req, res) => {});
+app.put('/odata/User(:key)/:property', (req, res) => {});
+app.post('/odata/User(:key)/property', (req, res) => {});
+
+```
+
 * Un file : un fichier (`file: "filename"`) ou plusieurs fichiers (`file: ["filename1", "filename2"]`) dans le cas de fonctions séparées dans différents fichiers. Dans le cas d'un contrôleur de type class où file n'est pas défini, son nom sera considéré (`controller: "User"` => `file: "User"`). 
 
 * Un tableau de modèles (`models: ["User"]`) correspondant aux noms de fichiers modèle.
@@ -377,7 +401,7 @@ export {User}
 
 ```
 
-* Modèle
+### 4 Modèle
 
 ** Un modèle peut être défini dans le même fichier que le contrôleur comme dans l'exemple précédant :
 
@@ -425,6 +449,10 @@ export {User}
 }
 
 ```
+
+### 5. Résultat produit
+
+#####* r
 
 
 * [Logs](./ServiceRoute-logs)
