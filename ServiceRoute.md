@@ -377,7 +377,52 @@ export {User}
 
 ```
 
+* Modèle
+** Un modèle peut être défini dans le même fichier que le contrôleur comme dans l'exemple précédant :
 
+```javascript 
+
+...
+/**
+* @swagger
+* models:
+*   User:
+*     id: User
+*     properties:
+*       username:
+*         type: String
+*       password:
+*         type: String    
+*/
+...
+
+```
+** Il peut être réutilisé à partir de schéma de modèle
+
+```javascript
+
+{
+    "name": "Contact",
+    "type": "object",
+    "title": "Contact", 
+    "properties": {
+        "code" : { "type": "string", "title": "Identifiant", "format": "code"},
+        "phone" : { "type": "string", "title": "Phone"},
+        "email" : { "type": "string", "title": "E-mail" },
+        "address": {"#ref": "#/definitions/Addressee"}
+    },
+    "primaryKey": "tel",
+    "definitions": {
+        "Addressee": {
+            "type": "object",
+            "properties":{
+                "rue": {"type": "string"}
+            }
+        }
+    }
+}
+
+```
 * [Logs](./ServiceRoute-logs)
 
 [Back to Home](./)
