@@ -397,6 +397,7 @@ export {User}
 ...
 
 ```
+
 ** Il peut être réutilisé à partir de schéma de modèle
 
 ```javascript
