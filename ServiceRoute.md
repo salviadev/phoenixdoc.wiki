@@ -62,8 +62,8 @@ app.listen(port, function () {
     "description": "Mon server xxxxxxx",
     "version": "1.0.0",
     "licence": "Salvia developpement",
-    "controllersBaseDir": "resources",
-    "modelsBaseDir": "resources",
+    "controllersBaseDir": "controllers",
+    "modelsBaseDir": "models",
     "routes": [
         {
             "path": "/api/export", // Uri
@@ -83,7 +83,7 @@ app.listen(port, function () {
             "controller": "Entity"
         },
         {
-            "path": "/api/fichier/rename",
+            "path": "/api/fichier/\\$rename",
             "controller": {
                 "get": "renameGET",
                 "post": "renamePost"
@@ -96,7 +96,61 @@ app.listen(port, function () {
 
 ```
 
-Une route est composé d'une uri (`path`), d'un contrôleur (`controller`) et d'un ou plusieurs fichiers de contrôleurs (`file`). Dans une path, on peut avoir des variables (`{entity}`). Un controleur : c'est soit une class (`controller: "User"`) ou soit une ou plusieurs fonctions accompagnées de leur methode (GET, POST, PUT, PATCH, DELETE).
+* Une route est composé d'une uri (`path`), d'un contrôleur (`controller`) et d'un ou plusieurs fichiers de contrôleurs (`file`). 
+
+* Dans une path, on peut avoir des variables (`{entity}`). Attention ! à l'utilisation de mot clé de pattern d'expression régulière (ex : $). La solution est de faire précédé le mot clé par deux backslash (une pour le mot clé et une autre pour le deuxième backslash car le format json considère un backslash comme mot clé).
+
+* Un contrôleur : c'est soit une class (`controller: "User"`) ou soit une ou plusieurs fonctions accompagnées de leur méthode (GET, POST, PUT, PATCH, DELETE).
+
+* Un file : un fichier (`file: "filename"`) ou plusieurs fichiers (`file: ["filename1", "filename2"]`) dans le cas de fonctions séparées dans différents fichiers. Dans le cas d'un contrôleur de type class où file n'est pas défini, son nom sera considéré (`controller: "User"` => `file: "User"`). 
+
+* Un tableau de modèles (`models: ["User"]`) correspondant aux noms de fichiers modèle.
+
+* Si `"controllersBaseDir": "controllers"` et/ou `"modelsBaseDir": "models"` ne sont pas définis les chemins de fichier seront relatives à la racine.
+
+### 3. Contrôleur
+Pour un contrôleur, il faut à la fois son implémentation et sa documentation. La documentation est possible dans le même fichier `ts` (ou `js`) que le contrôleur ou dans un fichier `yaml`. Exemples :
+
+* Contrôleur de type fonction :
+
+ ```javascript
+
+/**
+* @swagger
+* resourcePath: /export
+* description: All export apis
+*/
+
+/**
+* @swagger
+* path: exportGET
+* operations:
+*      summary: get export json
+*      notes: Returns result export
+*/
+export function exportGET(req: any, res: any){
+    res.setHeader('Content-Type', 'application/json');
+    res.end('{"x": 2, "y": 5}');
+}
+
+```
+
+`ou`
+
+```yaml
+
+resourcePath: /export
+description: All export apis
+
+apis:
+- path: exportGET
+  operations:
+     summary: get export json
+     notes: Returns result export
+
+```
+
+#### contrôleur de type class
 
 * [Logs](./ServiceRoute-logs)
 
