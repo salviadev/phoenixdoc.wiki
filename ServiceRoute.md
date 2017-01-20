@@ -9,6 +9,7 @@ Ce Wiki est un document permettant de montrer comment l'utiliser.
 # Intégration du module dans un projet services web
 
 ## Installation du module
+Dans le fichier (`package.json`) de dépendances de module, il faut ajouter le module service route :
 
 ```javascript
 
@@ -24,6 +25,7 @@ Ce Wiki est un document permettant de montrer comment l'utiliser.
 
 ```
 
+Puis l'installer avec la commande `npm install`
 
 * [Logs](./ServiceRoute-logs)
 
