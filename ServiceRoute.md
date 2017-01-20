@@ -66,17 +66,17 @@ app.listen(port, function () {
     "modelsBaseDir": "resources",
     "routes": [
         {
-            "path": "/api/export", // uri de route
-            "controller": { // controllers de type Function de route 
-                "get": "exportGET", // Methode (get) et controller (exportGET)
+            "path": "/api/export", // Uri
+            "controller": { // contrôleur de Fonctions
+                "get": "exportGET", // Méthode (get) et fonction (exportGET)
                 "post": "exportPOST"
             },
             "file": "fichier_controllers_export" // Fichier où sont définies les fonctions exportGET ET exportPOST
         },
         {
             "path": "/odata/User",
-            "controller": "User", // Controller de type Class
-            "file": "user_ctr" // si file du controller pas défini, file = User.js
+            "controller": "User", // Contrôleur de Class
+            "file": "user_ctr" // Si file du contrôleur pas défini, file = User.js
         },
         {
             "path": "/api/{entity}", // {} permet de déclarer une variable dans le path
@@ -88,18 +88,15 @@ app.listen(port, function () {
                 "get": "renameGET",
                 "post": "renamePost"
             },
-            "file": [
-                "renameGET",
-                "renamePOST"
-            ]
+            "file": ["renameGET", "renamePOST"] // Dans le cas où les contrôleurs sont séparés
         }
     ],
-    "models": [
-        "User"
-    ]
+    "models": ["User"] // Réutilisation de modèles existants
 }
 
 ```
+
+Une route est composé d'une uri (`path`), d'un contrôleur (`controller`) et d'un ou plusieurs fichiers de contrôleurs (`file`). Dans une path, on peut avoir des variables (`{entity}`). Un controleur : c'est soit une class (`controller: "User"`) ou soit une ou plusieurs fonctions accompagnées de leur methode (GET, POST, PUT, PATCH, DELETE).
 
 * [Logs](./ServiceRoute-logs)
 
