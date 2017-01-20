@@ -113,7 +113,7 @@ Pour un contrôleur, il faut à la fois son implémentation et sa documentation.
 
 * Contrôleur de type fonction :
 
- ```javascript
+```javascript
 
 /**
 * @swagger
@@ -129,13 +129,13 @@ Pour un contrôleur, il faut à la fois son implémentation et sa documentation.
 *      notes: Returns result export
 */
 export function exportGET(req: any, res: any){
-    res.setHeader('Content-Type', 'application/json');
-    res.end('{"x": 2, "y": 5}');
+       res.setHeader('Content-Type', 'application/json');
+       res.end('{"x": 2, "y": 5}');
 }
 
 ```
 
-`ou`
+ou
 
 ```yaml
 
@@ -150,7 +150,7 @@ apis:
 
 ```
 
-#### contrôleur de type class
+* contrôleur de type class
 
 * [Logs](./ServiceRoute-logs)
 
