@@ -33,6 +33,8 @@ L'interface de service route propose deux methodes :
 * init(app, config) : c'est la méthode par défaut à utiliser pour faire fonctionner le service route dans son projet. Il vérifie (fichiers, controllers, models, doc swagger), crée les routes, génère la doc swagger et fournit l'interface intégrée.
 * test(config, opts?) : Cette méthode sert juste à la vérification (fichiers, contrôleurs, modèles, doc swagger). Il pourrait être utilisé notamment à la compilation. Mais cette partie est déjà fait par la méthode init.
 
+
+`server.js`
 ```javascript
 
 import * as express from 'express'
