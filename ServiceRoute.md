@@ -128,7 +128,7 @@ Pour un contrôleur, il faut à la fois son implémentation et sa documentation.
 *      summary: get export json
 *      notes: Returns result export
 */
-export function exportGET(req: any, res: any){
+export function exportGET(req: any, res: any, route?: any){
        res.setHeader('Content-Type', 'application/json');
        res.end('{"x": 2, "y": 5}');
 }
@@ -150,7 +150,233 @@ apis:
 
 ```
 
-* contrôleur de type class
+* Contrôleur de type class
+
+```javascript
+
+/**
+* @swagger
+* resourcePath: /User
+* description: User controller
+*/
+
+class User {
+    private _config: any;
+    constructor(config?){
+        let that = this;
+        that._config = config || {};
+    }
+
+    /**
+    * @swagger
+    * path: User/get
+    * operations:
+    *      summary: get uers
+    *      notes: retourne users
+    *      responseClass: User
+    */
+    public get(req: any, res: any, route?: any){
+        res.setHeader('Content-Type', 'application/json');
+        res.end('{"data": "get all users"}');
+    }
+
+    /**
+    * @swagger
+    * path: User/getOne
+    * operations:
+    *      summary: get user
+    *      notes: returne user
+    *      responseClass: User
+    *      parameters:
+    *        - name: key
+    *          description: primaryKey
+    *          paramType: path
+    *          required: true
+    *          dataType: string
+    */
+    public getOne(req: any, res: any, route?: any){
+        res.setHeader('Content-Type', 'application/json');
+        res.end('{"data": "get one user"}');
+    }
+
+    /**
+    * @swagger
+    * path: User/post
+    * operations:
+    *      summary: post user
+    *      notes: crée un user
+    *      parameters:
+    *        - name: body
+    *          description: Corps de la requette
+    *          paramType: body
+    *          required: true
+    *          dataType: User
+    */
+    public post(req: any, res: any, route?: any) {
+        res.setHeader('Content-Type', 'application/json');
+        res.end('{"data": "post user"}');
+    }
+
+    /**
+    * @swagger
+    * path: User/put
+    * operations:
+    *      summary: put user
+    *      notes: modifie un user
+    *      parameters:
+    *        - name: key
+    *          description: primaryKey
+    *          paramType: path
+    *          required: true
+    *          dataType: string
+    *        - name: body
+    *          description: Corps de la requette
+    *          paramType: body
+    *          required: true
+    *          dataType: User
+    */
+    public put(req: any, res: any, route?: any){
+        res.setHeader('Content-Type', 'application/json');
+        res.end('{"data": "put user"}');
+    }
+
+    /**
+    * @swagger
+    * path: User/patch
+    * operations:
+    *      summary: patch user
+    *      notes: modifie un user
+    *      parameters:
+    *        - name: key
+    *          description: primaryKey
+    *          paramType: path
+    *          required: true
+    *          dataType: string
+    *        - name: body
+    *          description: Corps de la requette
+    *          paramType: body
+    *          required: true
+    *          dataType: User
+    */
+    public patch(req: any, res: any, route?: any){
+        res.setHeader('Content-Type', 'application/json');
+        res.end('{"data": "patch user"}');
+    }
+
+    /**
+    * @swagger
+    * path: User/delete
+    * operations:
+    *      summary: delete user
+    *      notes: supprime un user
+    *      parameters:
+    *        - name: key
+    *          description: primaryKey
+    *          paramType: path
+    *          required: true
+    *          dataType: string
+    */
+    public delete(req: any, res: any, route?: any){
+        res.setHeader('Content-Type', 'application/json');
+        res.end('{"data": "delete user"}');
+    }
+
+    /**
+    * @swagger
+    * path: User/getProperty
+    * operations:
+    *      summary: get property of user
+    *      notes: returne property
+    *      parameters:
+    *        - name: key
+    *          description: primaryKey
+    *          paramType: path
+    *          required: true
+    *          dataType: string
+    *        - name: property
+    *          description: property
+    *          paramType: path
+    *          required: true
+    *          dataType: string
+    */
+    public getProperty(req: any, res: any, route?: any){
+        res.setHeader('Content-Type', 'application/json');
+        res.end('{"data": "get property of user"}');
+    }
+
+    /**
+    * @swagger
+    * path: User/postProperty
+    * operations:
+    *      summary: post property of user
+    *      notes: crée une propriété
+    *      parameters:
+    *        - name: key
+    *          description: primaryKey
+    *          paramType: path
+    *          required: true
+    *          dataType: string
+    *        - name: property
+    *          description: property
+    *          paramType: path
+    *          required: true
+    *          dataType: string
+    *        - name: body
+    *          description: Corps de la requette
+    *          paramType: body
+    *          required: true
+    *          dataType: string
+    */
+    public postProperty(req: any, res: any, route?: any){
+        res.setHeader('Content-Type', 'application/json');
+        res.end('{"data": "post property of user"}');
+    }
+
+    /**
+    * @swagger
+    * path: User/putProperty
+    * operations:
+    *      summary: put property of user
+    *      notes: modifie une propriété
+    *      parameters:
+    *        - name: key
+    *          description: primaryKey
+    *          paramType: path
+    *          required: true
+    *          dataType: string
+    *        - name: property
+    *          description: property
+    *          paramType: path
+    *          required: true
+    *          dataType: string
+    *        - name: body
+    *          description: Corps de la requette
+    *          paramType: body
+    *          required: true
+    *          dataType: string
+    */
+    public putProperty(req: any, res: any, route?: any){
+        res.setHeader('Content-Type', 'application/json');
+        res.end('{"data": "put property of user"}');
+    }
+}
+
+export {User}
+
+/**
+* @swagger
+* models:
+*   User:
+*     id: User
+*     properties:
+*       username:
+*         type: String
+*       password:
+*         type: String    
+*/
+
+```
+
 
 * [Logs](./ServiceRoute-logs)
 
