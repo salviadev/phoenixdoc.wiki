@@ -27,6 +27,28 @@ Dans le fichier (`package.json`) de dépendances de module, il faut ajouter le m
 
 Puis l'installer avec la commande `npm install`
 
+## Utilisation du module
+### Importer et l'utiliser le `server.js`
+
+```javascript
+
+import * as express from 'express'
+import * as fs from 'fs'
+import serviceRoute from 'ServiceRoute'
+
+let app = express();
+let config: any = JSON.parse(fs.readFileSync("./config.json", 'utf8'));
+let port = process.env.port || config.server.port || 1337;
+
+serviceRoute(app, config);
+
+app.listen(port, function () {
+    console.log("Server started at port %d", port);
+});
+
+
+```
+
 * [Logs](./ServiceRoute-logs)
 
 [Back to Home](./)
