@@ -4,6 +4,6 @@
 * [UX] (./UX)
 * [MDR] (./MDR)
 * [BUS] (./BUS)
-* [SERVICE ROUTE] (./ServiceRoute)
+* [Service Route] (./ServiceRoute)
 * [Change log] (./Change-log)
 
