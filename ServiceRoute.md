@@ -476,16 +476,6 @@ Un model a été fait qui servira d'exemple pour le développeur qui vont utilis
 * des exemples de contrôleur, un exemple de modèle et un fichier yml,
 * un fichier gulpfile.js pour la compilation.
 
-On peut récupérer l'exemple de cette manière :
-
-```javascript
-
-git clone https://salvia.visualstudio.com/DefaultCollection/PhenixAdmin/_git/ServiceRoute
-
-```
-
-Et ensuite, on récupère le répertoire `seeds` correspondant au modèle.
-
 ```javascript
 
 // config.json
@@ -597,6 +587,16 @@ export function test(config: any, opts?: any) {
 export {init}
 
 ```
+
+On peut récupérer l'exemple de cette manière :
+
+```javascript
+
+git clone https://salvia.visualstudio.com/DefaultCollection/PhenixAdmin/_git/ServiceRoute
+
+```
+
+Et ensuite, on récupère le répertoire `seeds` correspondant au modèle.
 
 ##################################################################################
 * [Logs](./ServiceRoute-logs)
