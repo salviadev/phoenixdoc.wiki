@@ -583,6 +583,7 @@ export {init}
 
 ```
 
+### Récupération du modèle
 On peut récupérer l'exemple de cette manière :
 
 ```javascript
@@ -593,14 +594,18 @@ git clone https://salvia.visualstudio.com/DefaultCollection/PhenixAdmin/_git/Ser
 
 Et ensuite, on récupère le répertoire `seeds` correspondant au modèle.
 
+### Commandes utiles
 Voici les commandes à partir du répertoire de base `seeds`:
 
-`gulp` : pour compiler (le résultat de la compilation est mis dans le répertoire dist). 
+`gulp` : pour compiler (le résultat de la compilation est mis dans le répertoire dist). Il fait aussi le test.
 
-`gulp test`: pour simplement tester. le test est fait aussi avec la commande `gulp`.
+`gulp test`: pour simplement tester après compilation.
 
 `node dist/server`: pour démarrer le serveur
 
+Le test constitue la vérification de l’existence de contrôleurs, des modèles (s'ils sont en double) et des fichiers référencés de contrôleur ou modèle.
+
+### Test avec interface intégré
 Sur un navigateur, on peut tester les services avec l'interface intégré.
 
 `http://localhost:3000/swagger`
