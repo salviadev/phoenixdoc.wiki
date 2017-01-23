@@ -583,7 +583,7 @@ export {init}
 
 ```
 
-### Récupération du modèle
+### Récupération de source du modèle
 On peut récupérer l'exemple de cette manière :
 
 ```javascript
