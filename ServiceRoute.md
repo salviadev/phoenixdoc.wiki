@@ -8,7 +8,7 @@ Ce Wiki est un document permettant de montrer comment l'utiliser.
 
 # Intégration du module dans un projet services web
 
-## Installation du module
+## Ajout du module aux dépendances
 Dans le fichier (`package.json`) de dépendances de module, il faut ajouter le module service route :
 
 ```javascript
@@ -45,7 +45,7 @@ let app = express();
 let config: any = JSON.parse(fs.readFileSync("./config.json", 'utf8'));
 let port = process.env.port || config.server.port || 1337;
 
-serviceRoute.init(app, config);
+serviceRoute.init(app, config.serviceRoute);
 
 app.listen(port, function () {
     console.log("Server started at port %d", port);
@@ -58,40 +58,44 @@ app.listen(port, function () {
 ```javascript
 
 {
-    "name": "Mon server",
-    "description": "Mon server xxxxxxx",
-    "version": "1.0.0",
-    "licence": "Salvia developpement",
-    "controllersBaseDir": "controllers",
-    "modelsBaseDir": "models",
-    "routes": [
-        {
-            "path": "/api/export", // Uri
-            "controller": { // contrôleur de Fonctions
-                "get": "exportGET", // Méthode (get) et fonction (exportGET)
-                "post": "exportPOST"
+    ...
+    "serviceRoute": {
+        "name": "Mon server",
+        "description": "Mon server xxxxxxx",
+        "version": "1.0.0",
+        "licence": "Salvia developpement",
+        "controllersBaseDir": "controllers",
+        "modelsBaseDir": "models",
+        "routes": [
+            {
+                "path": "/api/export", // Uri
+                "controller": { // contrôleur de Fonctions
+                    "get": "exportGET", // Méthode (get) et fonction (exportGET)
+                    "post": "exportPOST"
+                },
+                "file": "fichier_controllers_export" // Fichier où sont définies les fonctions exportGET ET exportPOST
             },
-            "file": "fichier_controllers_export" // Fichier où sont définies les fonctions exportGET ET exportPOST
-        },
-        {
-            "path": "/odata/User",
-            "controller": "User", // Contrôleur de Class
-            "file": "user_ctr" // Si file du contrôleur pas défini, file = User.js
-        },
-        {
-            "path": "/api/{entity}", // {} permet de déclarer une variable dans le path
-            "controller": "Entity"
-        },
-        {
-            "path": "/api/fichier/\\$rename",
-            "controller": {
-                "get": "renameGET",
-                "post": "renamePost"
+            {
+                "path": "/odata/User",
+                "controller": "User", // Contrôleur de Class
+                "file": "user_ctr" // Si file du contrôleur pas défini, file = User.js
             },
-            "file": ["renameGET", "renamePOST"] // Dans le cas où les contrôleurs sont séparés
-        }
-    ],
-    "models": ["User"] // Réutilisation de modèles existants
+            {
+                "path": "/api/{entity}", // {} permet de déclarer une variable dans le path
+                "controller": "Entity"
+            },
+            {
+                "path": "/api/fichier/\\$rename",
+                "controller": {
+                    "get": "renameGET",
+                    "post": "renamePost"
+                },
+                "file": ["renameGET", "renamePOST"] // Dans le cas où les contrôleurs sont séparés
+            }
+        ],
+        "models": ["User"] // Réutilisation de modèles existants
+    },
+    ...
 }
 
 ```
@@ -614,7 +618,7 @@ Sur un navigateur, on peut tester les services avec l'interface intégré.
 # Liens utils
 
 * [Spécification swagger](http://swagger.io/specification/)
-* [Swagger express](https://github.com/fliptoo/swagger-express)
+* [Swagger-express](https://github.com/fliptoo/swagger-express)
 
 ******
 
