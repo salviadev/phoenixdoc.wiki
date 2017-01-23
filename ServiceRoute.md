@@ -109,7 +109,7 @@ app.listen(port, function () {
 * Si `"controllersBaseDir": "controllers"` et/ou `"modelsBaseDir": "models"` ne sont pas définis les chemins de fichier seront relatives à la racine.
 
 ### 3. Contrôleur
-Pour un contrôleur, il faut à la fois son implémentation et sa documentation. La documentation est possible dans le même fichier `ts` (ou `js`) que le contrôleur ou dans un fichier `yaml`. Exemples :
+Pour un contrôleur, il faut à la fois son implémentation et sa documentation. La documentation est possible dans le même fichier `ts` (ou `js`) que le contrôleur ou dans un fichier `yaml` (fichier d'extension .yml). Exemples :
 
 * Contrôleur de type fonction :
 
@@ -453,7 +453,7 @@ app.post('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config)
 ```
 
 #####* Doc swagger
-La doc est repartie sur différents fichiers logiques
+La doc est repartie sur différents fichiers logiques. Il est accessible par :
 
 http://localhost:3000/swagger.json // Fichier principal : collection des autres fichiers
 http://localhost:3000/swagger.json/User // Fichier User : la doc des contrôleurs du fichier user
@@ -463,8 +463,24 @@ L'interface pour tester est accessible à partir de
 
 http://localhost:3000/swagger
 
+## Liens utils
+
+[Spécification swagger](http://swagger.io/specification/)
+[Documentation de contrôleurs](https://github.com/fliptoo/swagger-express)
+
+############################### Exemple ##########################################
+Un exemple a été fait et le développeur peut récupérer cet exemple et le complété. L'exemple contient :
+* Un fichier de configuration,
+* un fichier package json contenant la dépendance du module service route,
+* un fichier server.js et index.js (utilisation du module),
+* des exemples de contrôleur, un exemple de modèle et un fichier yml,
+* un fichier gulpfile.js pour la compilation.
+
+```javascript
 
 
+
+##################################################################################
 * [Logs](./ServiceRoute-logs)
 
 [Back to Home](./)
