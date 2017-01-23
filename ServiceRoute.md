@@ -465,20 +465,138 @@ http://localhost:3000/swagger
 
 ## Liens utils
 
-[Spécification swagger](http://swagger.io/specification/)
-[Documentation de contrôleurs](https://github.com/fliptoo/swagger-express)
+* [Spécification swagger](http://swagger.io/specification/)
+* [Documentation de contrôleurs](https://github.com/fliptoo/swagger-express)
 
 ############################### Exemple ##########################################
-Un exemple a été fait et le développeur peut récupérer cet exemple et le complété. L'exemple contient :
+Un model a été fait qui servira d'exemple pour le développeur qui vont utiliser service route. L'exemple contient :
 * Un fichier de configuration,
 * un fichier package json contenant la dépendance du module service route,
 * un fichier server.js et index.js (utilisation du module),
 * des exemples de contrôleur, un exemple de modèle et un fichier yml,
 * un fichier gulpfile.js pour la compilation.
 
+On peut récupérer l'exemple de cette manière :
+
 ```javascript
 
+git clone https://salvia.visualstudio.com/DefaultCollection/PhenixAdmin/_git/ServiceRoute
 
+```
+
+Et ensuite, on récupère le répertoire `seeds` correspondant au modèle.
+
+```javascript
+
+// config.json
+
+{
+    "server": {
+        "port": 3000
+    },
+    "serviceRoute": {
+        "name": "Mon server",
+        "description": "Mon server xxxxxxx",
+        "version": "1.0.0",
+        "licence": "Salvia developpement",
+        "controllersBaseDir": "resources",
+        "modelsBaseDir": "resources",
+        "routes": [
+            {
+                "path": "/odata/User",
+                "controller": "User"
+            },
+            {
+                "path": "/odata/Contact",
+                "controller": "Contact"
+            },
+            {
+                "path": "/odata/{entity}",
+                "controller": "Entity"
+            },
+            {
+                "path": "/api/{entity}",
+                "controller": {
+                    "class": "Entity"
+                }
+            },
+            {
+                "path": "/odata/entity/\\$count",
+                "controller": {
+                    "get": "count"
+                },
+                "file": "funcs1.js"
+            },
+            {
+                "path": "/odata/entity/rename",
+                "controller": {
+                    "get": "renameget",
+                    "post": "renamepost"
+                },
+                "file": "funcs2"
+            },
+            {
+                "path": "/api/hello",
+                "controller": {
+                    "get": "hello"
+                }
+            }
+        ],
+        "models": ["Entite"]
+    }
+}
+
+```
+
+```javascript
+
+// server.ts
+
+import * as express from 'express'
+import * as fs from 'fs'
+import myapp from './index'
+
+let app = express();
+let config: any = JSON.parse(fs.readFileSync(__dirname +"/config.json", 'utf8'));
+let port = process.env.port || config.server.port || 1337;
+
+myapp(app, config);
+
+app.listen(port, function () {
+    console.log("Server started at port %d", port);
+});
+
+```
+
+```javascript
+
+// index.ts
+
+import * as fs from 'fs'
+import * as serviceRoute from 'ServiceRoute'
+
+export default function init(app: any, config?: any): void {
+    if (!config) {
+        config = JSON.parse(fs.readFileSync(__dirname +"/config.json", 'utf8'));
+    }
+    if (!config.serviceRoute) {
+        console.log("error : cannot find service route config");
+        return;
+    }
+    serviceRoute.init(app, config.serviceRoute);
+}
+
+export function test(config: any, opts?: any) {
+    if (!config.serviceRoute) {
+        console.log("error : cannot find service route config");
+        return;
+    }
+    serviceRoute.test(config.serviceRoute, opts);
+}
+
+export {init}
+
+```
 
 ##################################################################################
 * [Logs](./ServiceRoute-logs)
