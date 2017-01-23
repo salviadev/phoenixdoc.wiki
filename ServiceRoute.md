@@ -455,13 +455,13 @@ app.post('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config)
 #####* Doc swagger
 La doc est repartie sur différents fichiers logiques. Il est accessible par :
 
-http://localhost:3000/swagger.json // Fichier principal : collection des autres fichiers
-http://localhost:3000/swagger.json/User // Fichier User : la doc des contrôleurs du fichier user
+`http://localhost:3000/swagger.json` : Fichier principal : collection des autres fichiers
+`http://localhost:3000/swagger.json/User` : Fichier User : la doc des contrôleurs du fichier user
 
 #####* Interface intégré de test
 L'interface pour tester est accessible à partir de 
 
-http://localhost:3000/swagger
+`http://localhost:3000/swagger`
 
 # Exemple
 Un model a été fait qui servira d'exemple pour le développeur qui vont utiliser service route. L'exemple contient :
@@ -592,6 +592,19 @@ git clone https://salvia.visualstudio.com/DefaultCollection/PhenixAdmin/_git/Ser
 ```
 
 Et ensuite, on récupère le répertoire `seeds` correspondant au modèle.
+
+Voici les commandes à partir du répertoire de base `seeds`:
+
+`gulp` : pour compiler (le résultat de la compilation est mis dans le répertoire dist). 
+
+`gulp test`: pour simplement tester. le test est fait aussi avec la commande `gulp`.
+
+`node dist/server`: pour démarrer le serveur
+
+Sur un navigateur, on peut tester les services avec l'interface intégré.
+
+`http://localhost:3000/swagger`
+
 
 # Liens utils
 
