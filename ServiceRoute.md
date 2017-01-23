@@ -463,12 +463,13 @@ L'interface pour tester est accessible à partir de
 
 http://localhost:3000/swagger
 
-## Liens utils
+# Liens utils
 
 * [Spécification swagger](http://swagger.io/specification/)
 * [Documentation de contrôleurs](https://github.com/fliptoo/swagger-express)
 
-############################### Exemple ##########################################
+********
+# Exemple
 Un model a été fait qui servira d'exemple pour le développeur qui vont utiliser service route. L'exemple contient :
 * Un fichier de configuration,
 * un fichier package json contenant la dépendance du module service route,
@@ -598,7 +599,8 @@ git clone https://salvia.visualstudio.com/DefaultCollection/PhenixAdmin/_git/Ser
 
 Et ensuite, on récupère le répertoire `seeds` correspondant au modèle.
 
-##################################################################################
+*****
+
 * [Logs](./ServiceRoute-logs)
 
 [Back to Home](./)
