@@ -133,6 +133,7 @@ export function exportGET(req: any, res: any, route?: any){
        res.end('{"x": 2, "y": 5}');
 }
 
+/**
 * @swagger
 * operationId: exportPOST
 * summary: post export json
