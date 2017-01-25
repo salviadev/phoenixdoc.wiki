@@ -619,7 +619,6 @@ Sur un navigateur, on peut tester les services avec l'interface intégré.
 # Liens utils
 
 * [Spécification swagger](http://swagger.io/specification/)
-* [Swagger-express](https://github.com/fliptoo/swagger-express)
 
 ******
 
