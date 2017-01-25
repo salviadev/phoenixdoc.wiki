@@ -203,16 +203,16 @@ class User {
 
     /**
     * @swagger
-    * path: User/post
-    * operations:
-    *      summary: post user
-    *      notes: crée un user
-    *      parameters:
-    *        - name: body
-    *          description: Corps de la requette
-    *          paramType: body
-    *          required: true
-    *          dataType: User
+    * operationId: User/post
+    * summary: post user
+    * description: crée un user
+    * parameters:
+    *    - name: body
+    *      description: Corps de la requette
+    *      in: body
+    *      required: true
+    *      schema:
+    *        $ref: '#/definitions/User'
     */
     public post(req: any, res: any, route?: any) {
         res.setHeader('Content-Type', 'application/json');
@@ -221,21 +221,21 @@ class User {
 
     /**
     * @swagger
-    * path: User/put
-    * operations:
-    *      summary: put user
-    *      notes: modifie un user
-    *      parameters:
-    *        - name: key
-    *          description: primaryKey
-    *          paramType: path
-    *          required: true
-    *          dataType: string
-    *        - name: body
-    *          description: Corps de la requette
-    *          paramType: body
-    *          required: true
-    *          dataType: User
+    * operationId: User/put
+    * summary: put user
+    * description: modifie un user
+    * parameters:
+    *    - name: key
+    *      description: primaryKey
+    *      in: path
+    *      required: true
+    *      type: string
+    *    - name: body
+    *      description: Corps de la requette
+    *      in: body
+    *      required: true
+    *      schema:
+    *        $ref: '#/definitions/User'
     */
     public put(req: any, res: any, route?: any){
         res.setHeader('Content-Type', 'application/json');
@@ -244,21 +244,21 @@ class User {
 
     /**
     * @swagger
-    * path: User/patch
-    * operations:
-    *      summary: patch user
-    *      notes: modifie un user
-    *      parameters:
-    *        - name: key
-    *          description: primaryKey
-    *          paramType: path
-    *          required: true
-    *          dataType: string
-    *        - name: body
-    *          description: Corps de la requette
-    *          paramType: body
-    *          required: true
-    *          dataType: User
+    * operationId: User/patch
+    * summary: patch user
+    * description: modifie un user
+    * parameters:
+    *    - name: key
+    *      description: primaryKey
+    *      in: path
+    *      required: true
+    *      type: string
+    *    - name: body
+    *      description: Corps de la requette
+    *      in: body
+    *      required: true
+    *      schema:
+    *        $ref: '#/definitions/User'
     */
     public patch(req: any, res: any, route?: any){
         res.setHeader('Content-Type', 'application/json');
@@ -267,16 +267,15 @@ class User {
 
     /**
     * @swagger
-    * path: User/delete
-    * operations:
-    *      summary: delete user
-    *      notes: supprime un user
-    *      parameters:
-    *        - name: key
-    *          description: primaryKey
-    *          paramType: path
-    *          required: true
-    *          dataType: string
+    * operationId: User/delete
+    * summary: delete user
+    * description: supprime un user
+    * parameters:
+    *    - name: key
+    *      description: primaryKey
+    *      in: path
+    *      required: true
+    *      type: string
     */
     public delete(req: any, res: any, route?: any){
         res.setHeader('Content-Type', 'application/json');
@@ -285,21 +284,24 @@ class User {
 
     /**
     * @swagger
-    * path: User/getProperty
-    * operations:
-    *      summary: get property of user
-    *      notes: returne property
-    *      parameters:
-    *        - name: key
-    *          description: primaryKey
-    *          paramType: path
-    *          required: true
-    *          dataType: string
-    *        - name: property
-    *          description: property
-    *          paramType: path
-    *          required: true
-    *          dataType: string
+    * operationId: User/getProperty
+    * summary: get property of user
+    * description: returne property
+    * responses :
+    *   200:
+    *      schema:
+    *          type: string
+    * parameters:
+    *    - name: key
+    *      description: primaryKey
+    *      in: path
+    *      required: true
+    *      type: string
+    *    - name: property
+    *      description: property
+    *      in: path
+    *      required: true
+    *      type: string
     */
     public getProperty(req: any, res: any, route?: any){
         res.setHeader('Content-Type', 'application/json');
@@ -308,26 +310,25 @@ class User {
 
     /**
     * @swagger
-    * path: User/postProperty
-    * operations:
-    *      summary: post property of user
-    *      notes: crée une propriété
-    *      parameters:
-    *        - name: key
-    *          description: primaryKey
-    *          paramType: path
-    *          required: true
-    *          dataType: string
-    *        - name: property
-    *          description: property
-    *          paramType: path
-    *          required: true
-    *          dataType: string
-    *        - name: body
-    *          description: Corps de la requette
-    *          paramType: body
-    *          required: true
-    *          dataType: string
+    * operationId: User/postProperty
+    * summary: post property of user
+    * description: crée une propriété
+    * parameters:
+    *    - name: key
+    *      description: primaryKey
+    *      in: path
+    *      required: true
+    *      type: string
+    *    - name: property
+    *      description: property
+    *      in: path
+    *      required: true
+    *      type: string
+    *    - name: body
+    *      description: Corps de la requette
+    *      in: body
+    *      required: true
+    *      type: string
     */
     public postProperty(req: any, res: any, route?: any){
         res.setHeader('Content-Type', 'application/json');
@@ -336,26 +337,25 @@ class User {
 
     /**
     * @swagger
-    * path: User/putProperty
-    * operations:
-    *      summary: put property of user
-    *      notes: modifie une propriété
-    *      parameters:
-    *        - name: key
-    *          description: primaryKey
-    *          paramType: path
-    *          required: true
-    *          dataType: string
-    *        - name: property
-    *          description: property
-    *          paramType: path
-    *          required: true
-    *          dataType: string
-    *        - name: body
-    *          description: Corps de la requette
-    *          paramType: body
-    *          required: true
-    *          dataType: string
+    * operationId: User/putProperty
+    * summary: put property of user
+    * description: modifie une propriété
+    * parameters:
+    *    - name: key
+    *      description: primaryKey
+    *      in: path
+    *      required: true
+    *      type: string
+    *    - name: property
+    *      description: property
+    *      in: path
+    *      required: true
+    *      type: string
+    *    - name: body
+    *      description: Corps de la requette
+    *      in: body
+    *      required: true
+    *      type: string
     */
     public putProperty(req: any, res: any, route?: any){
         res.setHeader('Content-Type', 'application/json');
@@ -367,9 +367,9 @@ export {User}
 
 /**
 * @swagger
-* models:
+* definitions:
 *   User:
-*     id: User
+*     type: object
 *     properties:
 *       username:
 *         type: String
@@ -388,9 +388,9 @@ export {User}
 ...
 /**
 * @swagger
-* models:
+* definitions:
 *   User:
-*     id: User
+*     type: object
 *     properties:
 *       username:
 *         type: String
@@ -413,7 +413,7 @@ export {User}
         "code" : { "type": "string", "title": "Identifiant", "format": "code"},
         "phone" : { "type": "string", "title": "Phone"},
         "email" : { "type": "string", "title": "E-mail" },
-        "address": {"#ref": "#/definitions/Address"}
+        "address": {"$ref": "#/definitions/Address"}
     },
     "primaryKey": "tel",
     "definitions": {
@@ -498,16 +498,6 @@ Un model a été fait qui servira d'exemple pour le développeur qui vont utilis
                 "controller": "Contact"
             },
             {
-                "path": "/odata/{entity}",
-                "controller": "Entity"
-            },
-            {
-                "path": "/api/{entity}",
-                "controller": {
-                    "class": "Entity"
-                }
-            },
-            {
                 "path": "/odata/entity/\\$count",
                 "controller": {
                     "get": "count"
@@ -521,6 +511,24 @@ Un model a été fait qui servira d'exemple pour le développeur qui vont utilis
                     "post": "renamepost"
                 },
                 "file": "funcs2"
+            },
+            {
+                "path": "/api/export",
+                "controller": {
+                    "get": "exportGET",
+                    "post": "exportPOST"
+                },
+                "file": "funcs1"
+            },
+            {
+                "path": "/odata/{entity}",
+                "controller": "Entity"
+            },
+            {
+                "path": "/api/{entity}",
+                "controller": {
+                    "class": "Entity"
+                }
             },
             {
                 "path": "/api/hello",
