@@ -133,6 +133,18 @@ export function exportGET(req: any, res: any, route?: any){
        res.end('{"x": 2, "y": 5}');
 }
 
+* @swagger
+* operationId: exportPOST
+* summary: post export json
+* description: Return file exported
+* tags:
+*   - Export
+*/
+export function exportPOST(req: any, res: any, route?: any){
+       res.setHeader('Content-Type', 'application/json');
+       res.end('{"x": 2, "y": 5}');
+}
+
 ```
 
 ou
@@ -145,6 +157,12 @@ paths:
     description: Return file exported
     tags:
       - Export
+  - operationId: exportPOST
+    summary: post export json
+    description: Return file exported
+    tags:
+      - Export
+
 ```
 
 * Contrôleur de type class (`operationId` = `NomClass/NomMethode`) :
