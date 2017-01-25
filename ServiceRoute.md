@@ -450,10 +450,10 @@ app.post('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config)
 ```
 
 #####* Doc swagger
-La doc est repartie sur différents fichiers logiques. Il est accessible par :
+La doc est accessible par :
 
-`http://localhost:3000/swagger.json` : Fichier principal : collection des autres fichiers
-`http://localhost:3000/swagger.json/User` : Fichier User : la doc des contrôleurs du fichier user
+`http://localhost:3000/swagger.json` : doc complet
+`http://localhost:3000/swagger.json/User` : Une partie du doc (Doc par tag)
 
 #####* Interface intégré de test
 L'interface pour tester est accessible à partir de 
