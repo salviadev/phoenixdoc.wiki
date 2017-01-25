@@ -453,6 +453,7 @@ app.post('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config)
 La doc est accessible par :
 
 `http://localhost:3000/swagger.json` : doc complet
+
 `http://localhost:3000/swagger.json/User` : Une partie du doc (Doc par tag)
 
 #####* Interface intégré de test
