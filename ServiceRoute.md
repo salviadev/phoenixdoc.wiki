@@ -121,16 +121,11 @@ Pour un contrôleur, il faut à la fois son implémentation et sa documentation.
 
 /**
 * @swagger
-* resourcePath: /export
-* description: All export apis
-*/
-
-/**
-* @swagger
-* path: exportGET
-* operations:
-*      summary: get export json
-*      notes: Returns result export
+* operationId: exportGET
+* summary: get export json
+* description: Return file exported
+* tags:
+*   - Export
 */
 export function exportGET(req: any, res: any, route?: any){
        res.setHeader('Content-Type', 'application/json');
@@ -143,15 +138,12 @@ ou
 
 ```yaml
 
-resourcePath: /export
-description: All export apis
-
-apis:
-- path: exportGET
-  operations:
-     summary: get export json
-     notes: Returns result export
-
+paths:
+  - operationId: exportGET
+    summary: get export json
+    description: Return file exported
+    tags:
+      - Export
 ```
 
 * Contrôleur de type class
@@ -173,11 +165,15 @@ class User {
 
     /**
     * @swagger
-    * path: User/get
-    * operations:
-    *      summary: get uers
-    *      notes: retourne users
-    *      responseClass: User
+    * operationId: User/get
+    * summary: get users
+    * description: retourne users
+    * responses :
+    *   200:
+    *      schema:
+    *          type: array
+    *          items:
+    *             $ref: "#/definitions/User"
     */
     public get(req: any, res: any, route?: any){
         res.setHeader('Content-Type', 'application/json');
@@ -186,17 +182,19 @@ class User {
 
     /**
     * @swagger
-    * path: User/getOne
-    * operations:
-    *      summary: get user
-    *      notes: returne user
-    *      responseClass: User
-    *      parameters:
-    *        - name: key
-    *          description: primaryKey
-    *          paramType: path
-    *          required: true
-    *          dataType: string
+    * operationId: User/getOne
+    * summary: get user
+    * description: returne user
+    * responses :
+    *   200:
+    *      schema:
+    *          $ref: '#/definitions/User'
+    * parameters:
+    *    - name: key
+    *      description: primaryKey
+    *      in: path
+    *      required: true
+    *      type: string
     */
     public getOne(req: any, res: any, route?: any){
         res.setHeader('Content-Type', 'application/json');
