@@ -84,6 +84,24 @@ GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes,adresses
 |matricule|nom|prenom|age|salaire|gender|comptes_numero|comptes_solde|comptes_libelle|adresses_rue|adresses_codePostal|adresses_ville|adresses_pays|
 */
 ```
+
+Exemple 3 : Filtrer le résultat d'un `leftJoin`
+
+```javascript 
+// Filtre en paramètre de la propriété ou de la relation d'un `leftJoin`
+GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes($filter=salaire ge 30000)
+```
+
+```javascript 
+// Par $filter
+GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes&$filter=comptes_salaire ge 30000
+```
+
+On a le même résultat dans les deux cas de filtre.
+
+
+
+
 Deux cas possible : 
 * leftJoin sur une entité avec propriété complexe ou relation sur une autre entité  (cas courant) : 
 
