@@ -99,29 +99,9 @@ GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes&$filter=comptes_
 
 On a le même résultat dans les deux cas de filtre.
 
-
-
-
-Deux cas possible : 
-* leftJoin sur une entité avec propriété complexe ou relation sur une autre entité  (cas courant) : 
-
-```javascript
-
-GET {hostname}/data/mdr/{namespace}/odata/Users?leftJoin=comptes
-
-/*
-* 
-* |matricule|nom|prenom|age|salaire|gender|comptes_numero|comptes_solde|comptes_libelle
-*/
-```
-
-
-l'option **having** permet de filtrer sur une requête avec agrégation.
-
-```
-GET {hostname}/data/mdr/{namespace}/odata/Users?groupby=age&aggregate=$sum(salaire) as totalSalaires&having=totalSaires ge 20000
-```
-Récupérer les groupes d'age qui ont les total de salaires de leurs membres supérieur ou égale 20000
+**Cas particulier d'un `leftJoin` `$levels`** : 
+Une table avec la relation sur lui même : parent avec la relation enfants
+Person ---------->[children]Person
 
 
 
