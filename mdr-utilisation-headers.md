@@ -8,7 +8,7 @@ Possibilités de rajouter différentes entêtes dans les requêtes
 
 * Problème :
 Dans chaque requête GET, le propriété `@odata.context` est retourné dans l'objet avec le nom du MDR, cela pose de problème de sécurité sur le MDR.
-```json
+```javascript
 {
     "@odata.context": "http://localhost:7000/data/mdr/banque/odata/$metadata#Compte",
     ...
@@ -23,14 +23,14 @@ Exemples :
    Avec `refer-metadata = "http://localhost:6000/mediateur/banque/odata/Compte"`
 
 `Au lieu de`
-```json
+```javascript
 {
     "@odata.context": "http://localhost:7000/data/mdr/banque/odata/$metadata#Compte",
     ...
 }
 ```
 `On a`
-```json
+```javascript
 {
     "@odata.context": "http://localhost:6000/mediateur/banque/odata/$metadata#Compte",
     ...
