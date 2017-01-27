@@ -74,14 +74,14 @@ GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes
 */
 ```
 
-Exemple 2 : `leftJoin` sur l'entité `User` avec sa relation `comptes` et `adresses`
+Exemple 2 : `leftJoin` sur l'entité `User` avec sa relation `comptes` et sa relation `adresses`
 
 ```javascript 
 
 GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes,adresses
 
 /*
-|matricule|nom|prenom|age|salaire|gender|comptes_numero|comptes_solde|comptes_libelle|
+|matricule|nom|prenom|age|salaire|gender|comptes_numero|comptes_solde|comptes_libelle|adresses_rue|adresses_codePostal|adresses_ville|adresses_pays|
 */
 ```
 Deux cas possible : 
