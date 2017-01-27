@@ -1,7 +1,7 @@
 # Erreurs
 Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les paramètres de requêtes qu'on envoie à ce dernier, dans la demande des ressources inexistantes, des erreurs serveurs, ... Pour chaque erreur, le MDR retourne (en réponse à la requête) un objet contenant des informations sur l'erreur en format json :
 
-```json
+```javascript
 {
     "error" : {
          "status": /* entier */,
@@ -27,7 +27,7 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
 
 #### Exemples :
 
-```json
+```javascript
 {
      "error": {
          "status": 400,
@@ -37,7 +37,7 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
 // Création d'un fichier
 ```
 
-```json
+```javascript
 {
      "error": {
          "status": 400,
@@ -54,7 +54,7 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
 // Upload de comptes
 ```
 
-```json
+```javascript
 {
 
     "error": {
@@ -68,7 +68,7 @@ Dans l'utilisation du MDR, des erreurs peuvent se produire. Notamment, dans les 
 // Visualisation du compte (11)
 ```
 
-```json
+```javascript
 {
     "error" : { 
           "message": "Exception Transformation Type entier To SQL Type", 
