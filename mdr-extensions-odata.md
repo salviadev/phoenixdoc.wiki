@@ -103,7 +103,7 @@ On a le même résultat dans les deux cas de filtre.
 
 Une table avec la relation sur lui même : parent avec la relation enfants.
 
-Person ----------(children)-->(0..*) Person
+Person ----------[children](0..*)-> Person
 
 
 
