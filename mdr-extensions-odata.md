@@ -59,13 +59,26 @@ Récupérer les groupes d'age qui ont les total de salaires de leurs membres sup
 ## 5. Paramètre `leftJoin` (Correspond au jointure Left Join)
 LEFT JOIN est un type de jointure entre 2 tables. Cela permet de lister tous les résultats de la table de gauche (left = gauche) même s’il n’y a pas de correspondance dans la deuxième table. La valeur NULL est mise dans les lignes aux niveaux des colonnes de la deuxième table s'il n'y a pas de correspondance.
 
-Dans notre cas, la jointure `leftJoin` est utilisé sur une entité avec soit une ou plusieurs propriété(s) complexe(s), soit une ou plusieurs relation(s) ou soit un mélange de deux. Que la jointure se fasse sur une propriété ou une relation, les colonnes produits de la propriété ou de la relation sont préfixé par le nom de ce dernier : `propriété_colonne` ou `relation_colonne`. 
+Dans notre cas, la jointure `leftJoin` est utilisé sur une entité avec soit une ou plusieurs propriété(s) complexe(s), soit une ou plusieurs relation(s) ou soit un mélange de deux. Que la jointure se fasse sur une propriété ou une relation, les colonnes produits de la propriété ou de la relation sont préfixé par le nom de ce dernier : `propriété_colonne` ou `relation_colonne`.
 
-Exemple : leftJoin entre l'entité `Users` et l'entité `Comptes` [Définitions d'entités](./mdr-utilisation-schema-create)
+Pour les exemples suivants voir la [définition des entités](./mdr-utilisation-schema-create)
+
+Exemple 1 : `leftJoin` sur l'entité `User` avec sa relation `comptes`
 
 ```javascript 
 
-GET {hostname}/data/mdr/{namespace}/odata/Users?leftJoin=comptes
+GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes
+
+/*
+|matricule|nom|prenom|age|salaire|gender|comptes_numero|comptes_solde|comptes_libelle|
+*/
+```
+
+Exemple 2 : `leftJoin` sur l'entité `User` avec sa relation `comptes` et `adresses`
+
+```javascript 
+
+GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes,adresses
 
 /*
 |matricule|nom|prenom|age|salaire|gender|comptes_numero|comptes_solde|comptes_libelle|
