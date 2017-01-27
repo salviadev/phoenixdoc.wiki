@@ -100,8 +100,10 @@ GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes&$filter=comptes_
 On a le même résultat dans les deux cas de filtre.
 
 **Cas particulier d'un `leftJoin` `$levels`** : 
-Une table avec la relation sur lui même : parent avec la relation enfants
-Person ---------->[children]Person
+
+Une table avec la relation sur lui même : parent avec la relation enfants.
+
+Person ----------(children)-->(0..*) Person
 
 
 
