@@ -61,12 +61,10 @@ LEFT JOIN est un type de jointure entre 2 tables. Cela permet de lister tous les
 
 Dans notre cas, la jointure `leftJoin` est utilisé sur une entité avec soit une ou plusieurs propriété(s) complexe(s), soit une ou plusieurs relation(s) ou soit un mélange de deux. Que la jointure se fasse sur une propriété ou une relation, les colonnes produits de la propriété ou de la relation sont préfixé par le nom de ce dernier : `propriété_colonne` ou `relation_colonne`. Exemple de colonnes : 
 
-```javascript
-/*
+```
 
 |matricule|nom|prenom|age|salaire|gender|comptes_numero|comptes_solde|comptes_libelle|
 
-*/
 ```
 Deux cas possible : 
 * leftJoin sur une entité avec propriété complexe ou relation sur une autre entité  (cas courant) : 
