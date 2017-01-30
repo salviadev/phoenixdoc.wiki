@@ -1,5 +1,5 @@
 # Authentification et autorisation
-Pour utiliser les différents services en passant par le BUS, il faut eng
+Pour utiliser les différents services qui nécessite une authentification en passant par le BUS, il faut eng
 
 ## Installation du Bus
 Pour installer le Bus, il faut récupérer d'abord ses sources
