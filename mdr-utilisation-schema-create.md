@@ -135,7 +135,8 @@ Définition de l'utilisateur : nom (User), propriétés (matricule, nom, prénom
            "exclusiveMinimum": true,
            "enum": ["M", "F"], // enumes (type: "string")
            "enumNames": ["Male", "Female"], // Libellés des enums
-           "items": { // propriété de type array à définir }
+           "items": { // propriété de type array à définir },
+           "$ref": "#/definitions/def1" // pour référencer une définition
         },
         "prop2": { },
         ...
