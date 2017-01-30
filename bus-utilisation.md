@@ -43,7 +43,7 @@ GET http://phenix.salviadeveloppement.com/bus/{namespace}/odata/{Entity}
 Authorization: Bearer 013a49b8-38af-4e59-885c-4cdfea10b052
 ```
 
-#### [Cookie](./)
+#### [Cookie]()
 `Cookie xxx` automatiquement ajouté par le navigateur dans les headers de la requête. (xxx => valeur de Set-Cookie de la requête d'authentification)
 
 ```
@@ -51,7 +51,7 @@ GET http://phenix.salviadeveloppement.com/bus/{namespace}/odata/{Entity}
 Cookie: connect.sid=s%3A013a49b8-38af-4e59-885c-4cdfea10b052.UqIF1AfXRKd0oNOwO77WFRxSboAxgu1MsnXfNHPt12s
 ```
 
-#### [Token en paramètre](./)
+#### [Token en paramètre]()
 Ajouter dans le querystring de la requête `token=xxx` (xxx => token)
 
 ```
