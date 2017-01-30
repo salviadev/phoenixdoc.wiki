@@ -31,19 +31,27 @@ Date:  Mon, 30 Jan 2017 11:04:24 GMT
 
 Une fois que l'authentification a réussi, on peut utiliser les services de différentes méthodes supportées par le BUS pour lui permettre de vérifier les autorisations : 
 * Bearer authentification (Recommandé)
-* COOKIE (Recommandé)
+* Cookie (Recommandé)
 * Token en paramètre
 * Basic authentification
 
 #### [Bearer authentification](http://www.bubblecode.net/fr/2016/01/22/comprendre-oauth2)
-Ajouter dans le header de la requête `Authorization: Bearer xxx` (xxx => token)
+Ajouter dans les headers de la requête `Authorization: Bearer xxx` (xxx => token)
 
 ```
 GET http://phenix.salviadeveloppement.com/bus/{namespace}/odata/{Entity}
 Authorization: Bearer 013a49b8-38af-4e59-885c-4cdfea10b052
 ```
 
-#### Token en paramètre
+#### [Cookie]
+`Cookie xxx` automatiquement ajouté par le navigateur dans les headers de la requête. (xxx => valeur de Set-Cookie de la requête d'authentification)
+
+```
+GET http://phenix.salviadeveloppement.com/bus/{namespace}/odata/{Entity}
+Cookie: connect.sid=s%3A013a49b8-38af-4e59-885c-4cdfea10b052.UqIF1AfXRKd0oNOwO77WFRxSboAxgu1MsnXfNHPt12s
+```
+
+#### [Token en paramètre]
 Ajouter dans le querystring de la requête `token=xxx` (xxx => token)
 
 ```
