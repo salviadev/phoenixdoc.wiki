@@ -6,7 +6,7 @@ BUS est une librairie développé en Nodejs qui sert de passerelle pour différe
 * de logger l'activités.
 
 Ce Wiki est un document permettant de montrer comment installer et paramétrer le BUS
-* [Description de l'authentification et de l'autorisation] (./bus-authentification-autorisation)
+* [Description de l'authentification et de l'autorisation] (./bus-utilisation)
 * [Installation et paramétrage] (./bus-installation-parametrage)
 * [Logs](./bus-logs)
 
