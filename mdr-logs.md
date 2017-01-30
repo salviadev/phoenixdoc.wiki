@@ -1,6 +1,6 @@
 30 Janvier 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
-     * leftJoin et innerJoin ([Extentions odata](),
+     * leftJoin et innerJoin ([Extentions odata](./mdr-extensions-odata)),
      * Possibilité de stocker les blobs sur disque ([blobStorage](./mdr-installation-parametrage)).
 
 28 Octobre 2016
