@@ -116,6 +116,12 @@ GET {hostname}/data/mdr/{namespace}/odata/Person?leftJoin=children($levels=2)
 
 $levels=2 => Une personne, ses enfants, les enfants de ses enfants
 
+## 6. Paramètre `innerJoin` (Correspond au jointure Inner Join)
+
+INNER JOIN, aussi appelée EQUIJOIN, est un type de jointure entre deux tables. Il permet de retourner les enregistrements lorsqu’il y a au moins une ligne dans chaque colonne qui correspond à la condition.
+
+Son fonctionnement est identique à celui de `leftJoin`.
+
 
 ***
 
