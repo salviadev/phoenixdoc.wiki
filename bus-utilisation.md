@@ -44,7 +44,7 @@ Authorization: Bearer 013a49b8-38af-4e59-885c-4cdfea10b052
 ```
 
 #### [Cookie]()
-`Cookie xxx` automatiquement ajouté par le navigateur dans les headers de la requête. (xxx => valeur de Set-Cookie de la requête d'authentification)
+`Cookie xxx` automatiquement ajouté par le navigateur dans les headers de la requête. (xxx => valeur de Set-Cookie de la requête d'authentification). Rien à faire sur ce cas.
 
 ```
 GET http://phenix.salviadeveloppement.com/bus/{namespace}/odata/{Entity}
@@ -59,7 +59,7 @@ GET http://phenix.salviadeveloppement.com/bus/{namespace}/odata/{Entity}?token=0
 ```
 
 #### [Basic authentification](https://en.wikipedia.org/wiki/Basic_access_authentication)
-Ajouter dans les headers de la requête `Authorization: Basic xxx` (xxx => `login:password` encodé en base64)
+Ajouter dans les headers de la requête `Authorization: Basic xxx` (xxx => `login:password` encodé en base64). Ne nécessite pas une authentification préalable. L'authentification est fait sur la requête.
 
 ```
 GET http://phenix.salviadeveloppement.com/bus/{namespace}/odata/{Entity}
