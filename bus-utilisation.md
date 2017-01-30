@@ -59,7 +59,7 @@ GET http://phenix.salviadeveloppement.com/bus/{namespace}/odata/{Entity}?token=0
 ```
 
 #### [Basic authentification](https://en.wikipedia.org/wiki/Basic_access_authentication)
-Ajouter dans les headers de la requête `Authorization: Basic xxx` (xxx => `login:password` encodé en base64). Ne nécessite pas une authentification préalable. L'authentification est fait sur la requête.
+Ajouter dans les headers de la requête `Authorization: Basic xxx` (xxx => `login:password` encodé en base64). Ne nécessite pas une authentification préalable, l'authentification est fait sur la requête.
 
 ```
 GET http://phenix.salviadeveloppement.com/bus/{namespace}/odata/{Entity}
