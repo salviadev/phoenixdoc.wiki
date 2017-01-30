@@ -15,7 +15,7 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
 ### Compte
 Définition du compte : nom (Compte), propriétés (numéro, solde, libellé, refUser), clé primaire (numero)
 
-```json
+```javascript
 
 {
     "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
@@ -39,7 +39,7 @@ Définition du compte : nom (Compte), propriétés (numéro, solde, libellé, re
 
 Définition de l'adresse : nom (Address), propriétés (numéro, rue, code postal, ville, pays, refUser), clé primaire (numero, rue, code postal)
 
-```json
+```javascript
 
 {
     "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
@@ -65,7 +65,7 @@ Définition de l'adresse : nom (Address), propriétés (numéro, rue, code posta
 
 Définition de l'utilisateur : nom (User), propriétés (matricule, nom, prénom, age, salaire, genre), clé primaire (matricule), relations (comptes, adresses)
 
-```json
+```javascript
 {
     "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
     "name": "User",
@@ -109,8 +109,54 @@ Définition de l'utilisateur : nom (User), propriétés (matricule, nom, prénom
 **User.json**
 
 *************
+# Tous les mots clés possibles
 
-
+```javascript
+{
+    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json", // pour l'intellisence
+    "name": "EntityName", // Nom de l'entité
+    "type": "object", / Type de l'entité
+    "title": "EntityTitle", // Libellé de l'entité
+    "primaryKey": "prop1", // Clé primaire de l'entité
+    "indexes": [{"fields": "prop1 desc, prop2 desc", "unique": false}, {}], // Indexes sur des propriétés
+    "properties": { // Propriétés de l'entités
+        "prop1": { 
+           "name": "Prop1", // "Nom interne"
+           "type": "string", // Type (integer, decimal, number, string, object, boolean, "array")
+           "format": "code", // Format (int64, int16, money, code, memo, date, date-time, stream, reate, uuid, email, hostname, uri, regex, ipv4, ipv6)
+           "title": "Matricule", // Titre
+           "precision": 10, // Nombre de chiffre total
+           "decimals": 2, // Nombre de chiffre après la décimale,
+           "maxLength": 10, // Nombre maximum de caractères
+           "minLength": 1, // Nombre minimum de caractères,
+           "maximum": 10000, // Nombre maximal
+           "minimum": 0, // Nombre minimal
+           "exclusiveMaximum": true,
+           "exclusiveMinimum": true,
+           "enum": ["M", "F"], // enumes (type: "string")
+           "enumNames": ["Male", "Female"], // Libellés des enums
+           "items": { // propriété de type array à définir }
+        },
+        "prop2": { },
+        ...
+    },
+    "relations": { // Définitions de relation
+        "relation1" : {
+            "foreignEntity": "XXX", // L'entité en relation 
+            "foreignKey": "idXXX", // Clé étranger dans l'entité en relation
+            "key" : "prop1", // Clé correspondant à cette entité
+            "multiplicity": "many", // Multiplicité ("many" | "one"). Par défaut "many"
+            "inverseRel": "yyy" // Nom de la propriété de navigation inverse
+        },
+        "relation2" : {},
+        ...
+    }, 
+    "definitions": { // Définitions 
+        "def1": { /* On peut définir ce qu'on veut ici */},
+        "def2": { /* On peut définir ce qu'on veut ici */},
+    }
+}
+```
 
 *************
 * **"$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json"** : cette ligne (présent dans les schéma d'entité) permet d'avoir l'intellisence sur l'ensemble de mot clés possibles à la création des schémas d'entité : c'est de l'aide !
