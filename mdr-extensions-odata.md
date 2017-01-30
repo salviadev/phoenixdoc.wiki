@@ -101,11 +101,20 @@ On a le même résultat dans les deux cas de filtre.
 
 **Cas particulier d'un `leftJoin` (`$levels`)** : 
 
-Une table avec la relation sur lui même : parent avec la relation enfants.
+Une table avec la relation sur lui même : parent avec la relation enfants. Le `$levels` nous permet de préciser à combien de niveau on souhaite s'arrêter de faire la jointure : on peut mettre une valeur numérique ou "max"
 
 Person ----------[children](0..*)-> Person
 
+```javascript 
 
+GET {hostname}/data/mdr/{namespace}/odata/Person?leftJoin=children($levels=2)
+
+/*
+|id|nom|prenom|children_id|children_nom|children_prenom|children_2_id|children_2_nom|children_2_prenom|
+*/
+```
+
+$levels=2 => Une personne, ses enfants, les enfants de ses enfants
 
 
 ***
