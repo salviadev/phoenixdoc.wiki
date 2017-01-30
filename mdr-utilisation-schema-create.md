@@ -109,7 +109,10 @@ Définition de l'utilisateur : nom (User), propriétés (matricule, nom, prénom
 **User.json**
 
 *************
-* [Mots clés pour définir un schéma]()
+
+
+
+*************
 * **"$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json"** : cette ligne (présent dans les schéma d'entité) permet d'avoir l'intellisence sur l'ensemble de mot clés possibles à la création des schémas d'entité : c'est de l'aide !
 
 
