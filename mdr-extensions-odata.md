@@ -61,7 +61,7 @@ LEFT JOIN est un type de jointure entre 2 tables. Cela permet de lister tous les
 
 Dans notre cas, la jointure `leftJoin` est utilisé sur une entité avec soit une ou plusieurs propriété(s) complexe(s), soit une ou plusieurs relation(s) ou soit un mélange de deux. Que la jointure se fasse sur une propriété ou une relation, les colonnes produits de la propriété ou de la relation sont préfixé par le nom de ce dernier : `propriété_colonne` ou `relation_colonne`.
 
-Pour les exemples suivants voir la [définition des entités](./mdr-utilisation-schema-create)
+Pour les exemples suivants on se base sur les entités définies [ici](./mdr-utilisation-schema-create) et on montrera l'entêtes de colonnes du résultat des requêtes.
 
 Exemple 1 : `leftJoin` sur l'entité `User` avec sa relation `comptes`
 
