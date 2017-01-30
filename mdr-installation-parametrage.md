@@ -108,7 +108,7 @@ Si tout se passe bien, on aura le message `MDR server started at port 7000`
     "multiTenant": "shared", // ou "none" (pas multi-tenants)
     "blobStorage": "disk", // Stocker les blobs sur disk. Par défaut, il sont enregistrés dans la base de données.
     "storage": {
-          "type": "mongodb", // ou "mssql" (SQL Server) ou "pg" (PostgreSQL)
+          "type": "mongodb", // ou "mssql" (SQL Server) ou "postgresql" (PostgreSQL)
           "connect": {
                "database": "banquedb",
                "user": "salvia",
