@@ -1,3 +1,7 @@
+Janvier 30, 2017
+* Documentation of Bus updated (authentication and authorization)
+* Documentation of MDR updated (leftJoin, innerJoin, ...)
+
 Janvier 23, 2017
 * Creation of [Service route](./ServiceRoute) documentation
 
