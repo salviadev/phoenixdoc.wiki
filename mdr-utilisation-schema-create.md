@@ -115,14 +115,14 @@ Définition de l'utilisateur : nom (User), propriétés (matricule, nom, prénom
 {
     "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json", // pour l'intellisence
     "name": "EntityName", // Nom de l'entité
-    "type": "object", / Type de l'entité
+    "type": "object", // Type de l'entité
     "title": "EntityTitle", // Libellé de l'entité
     "primaryKey": "prop1", // Clé primaire de l'entité
     "indexes": [{"fields": "prop1 desc, prop2 desc", "unique": false}, {}], // Indexes sur des propriétés
     "properties": { // Propriétés de l'entités
         "prop1": { 
            "name": "Prop1", // "Nom interne"
-           "type": "string", // Type (integer, decimal, number, string, object, boolean, "array")
+           "type": "string", // Type (integer, number, string, object, boolean, array, null)
            "format": "code", // Format (int64, int16, money, code, memo, date, date-time, stream, reate, uuid, email, hostname, uri, regex, ipv4, ipv6)
            "title": "Matricule", // Titre
            "precision": 10, // Nombre de chiffre total
