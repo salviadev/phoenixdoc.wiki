@@ -69,7 +69,9 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
         "prop1": { 
            "type": "array", // Type (array)
            "title": "Children", // Titre
-           "items": { // propriété de type array à définir 
+           "items": { // définition du type des items du array
+               "type": "string", // Type (integer, number, string, boolean, object, array),
+                ... / définit avec les mêmes options que les propriétés
            },
            "$ref": "#/definitions/def1" // pour référencer une définition
         },
@@ -79,6 +81,7 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
     ...
 }
 ```
+
 # Tous les mots clés possibles
 
 ```javascript
