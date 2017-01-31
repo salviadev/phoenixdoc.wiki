@@ -2,6 +2,7 @@
 * [Installation et paramétrage] (./mdr-installation-parametrage)
 * [Utilisation] (./mdr-utilisation)
 * [Support odata] (./mdr-support-odata)
+* [Support de json patch et historisation] (./mdr-support-json-patch-historisation)
 * [Extensions odata] (./mdr-extensions-odata)
 * [Erreurs] (./Mdr-erreurs)
 * [Documentations] (./mdr-documentations)
