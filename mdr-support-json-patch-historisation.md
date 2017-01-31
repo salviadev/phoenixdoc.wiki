@@ -34,6 +34,15 @@ Remarques :
 * pour le MDR : dans le cas SQL on utilisera le id de l'item au lieu de l'index du array
 * pour le MDR : move et copy ont peu d'utilité, add et remove a priori uniquement pour les collections
 
+Exemple de requête http : 
+```javascript
+PATCH /{namespace}/odata/User(1) HTTP/1.1
+Content-Type: application/json-patch+json
+
+[
+     { "op": "add", "path": "/email", "value": "jean.paul@gmail.com" }
+]
+```
 ## 3. Extensions pour l'historisation
 On pourrait utiliser le JSON patch comme format d'historisation.
 Il serait souhaitable de rajouter la propriété "oldValue" pour rendre réversible les modifications. Il faudrait également traduire le remove par un archivage plutôt qu'une suppression.
