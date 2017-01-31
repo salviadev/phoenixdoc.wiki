@@ -36,7 +36,7 @@ Remarques :
 
 Exemple de requête http : 
 ```javascript
-PATCH /{namespace}/odata/User(1) HTTP/1.1
+PATCH {hostname}/data/mdr/odata/User(1) HTTP/1.1
 Content-Type: application/json-patch+json
 
 [
@@ -47,4 +47,8 @@ Content-Type: application/json-patch+json
 On pourrait utiliser le JSON patch comme format d'historisation.
 Il serait souhaitable de rajouter la propriété "oldValue" pour rendre réversible les modifications. Il faudrait également traduire le remove par un archivage plutôt qu'une suppression.
 
+
+*******
+
+[Back to MDR](./MDR)
 
