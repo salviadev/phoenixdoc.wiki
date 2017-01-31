@@ -9,7 +9,7 @@ Support de json patch et historisation
 * type mime : "application/json-patch+json".
 
 Remarques : 
-* pour le MDR le PATCH json-patch peut et doit coexister avec le PATCH classique odata. On pourra les distinguer par le type mime dans le header "Content-Type" 
+* pour le MDR le PATCH json-patch coexiste avec le PATCH classique odata. On les distinguent par le type mime dans le header "Content-Type"
 * la réponse pourra être 204 No Content ou l'objet complet ou ... un JSON patch ! Pour négocier la préférence du client ou pourrait s'appuyer sur le header "Accept" et/ou "Prefer: return=minimal"
 
 ## 2. Structure JSON Patch
@@ -31,7 +31,7 @@ Remarques :
 ```
 
 Remarques :
-* pour le MDR : dans le cas SQL on utilisera le id de l'item au lieu de l'index du array
+* pour le MDR : dans le cas SQL on utilise le id de l'item au lieu de l'index du array
 * pour le MDR : move et copy ont peu d'utilité, add et remove a priori uniquement pour les collections
 
 Exemple de requête http : 
@@ -44,8 +44,7 @@ Content-Type: application/json-patch+json
 ]
 ```
 ## 3. Extensions pour l'historisation
-On pourrait utiliser le JSON patch comme format d'historisation.
-Il serait souhaitable de rajouter la propriété "oldValue" pour rendre réversible les modifications. Il faudrait également traduire le remove par un archivage plutôt qu'une suppression.
+Utilisation du JSON patch comme format d'historisation. La propriété `oldValue` est rajouté pour rendre réversible les modifications. En plus, l'opération remove est traduit par un archivage plutôt qu'une suppression.
 
 
 *******
