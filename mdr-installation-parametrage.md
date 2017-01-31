@@ -5,7 +5,7 @@ La mise en place d'un serveur MDR nécessite d'avoir installé au minimun MongoD
 
 ## Installation du MDR
 
-Pour installer le MDR, on récupère d'abord le source d'ici : [ici](file://serpsalmilfile1/RDPRODUITS/Phenix/Livraison/SERVICES/MDR). Puis, on décompresse le fichier de la version choisie. Puis, on se positionne dans le répertoire de source dans une invite de commandes. En suite, on lance les commandes qui suivent : 
+Pour installer le MDR, on récupère d'abord le source d'ici : [ici](file:///serpsalmilfile1/RDPRODUITS/Phenix/Livraison/SERVICES/MDR). Puis, on décompresse le fichier de la version choisie. Puis, on se positionne dans le répertoire de source dans une invite de commandes. En suite, on lance les commandes qui suivent : 
 * `npm install`
 
 ## Paramétrage
