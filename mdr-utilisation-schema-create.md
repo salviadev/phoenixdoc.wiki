@@ -2,6 +2,48 @@
 
 Dans la création d'une entité, on cherchera surtout à définir dans l'entité son nom, se(s) propriété(s), se(s) clé(s) primaire(s) ou se(s) relation(s) avec d'autre(s) entité(s). Éventuellement, ses indexes, ... Une entité est définit en format JSON.
 
+```javascript
+{
+    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json", // pour l'intellisence
+    "name": "EntityName", // Nom de l'entité
+    "type": "object", // Type de l'entité
+    "title": "xxxx", // Libellé de l'entité
+    "primaryKey": "prop1,prop2", // Clé primaire de l'entité
+    "indexes": [/* Indexes sur des propriétés de l'entité */ ],
+    "properties": { /* Propriétés de l'entités */ },
+    "relations": { /* Relations de l'entité */ }, 
+    "definitions": { /* Définitions */ }
+}
+```
+## Propriétés d'entité
+```javascript
+{
+    ...,
+    "properties": { // Propriétés de l'entités
+        "prop1": { 
+           "name": "Prop1", // "Nom interne"
+           "type": "string", // Type (integer, number, string, object, boolean, array, null)
+           "format": "code", // Format (int64, int16, money, code, memo, date, date-time, stream, reate, uuid, email, hostname, uri, regex, ipv4, ipv6)
+           "title": "Matricule", // Titre
+           "precision": 10, // Nombre de chiffre total
+           "decimals": 2, // Nombre de chiffre après la décimale,
+           "maxLength": 10, // Nombre maximum de caractères
+           "minLength": 1, // Nombre minimum de caractères,
+           "maximum": 10000, // Nombre maximal
+           "minimum": 0, // Nombre minimal
+           "exclusiveMaximum": true,
+           "exclusiveMinimum": true,
+           "enum": ["M", "F"], // enumes (type: "string")
+           "enumNames": ["Male", "Female"], // Libellés des enums
+           "items": { // propriété de type array à définir },
+           "$ref": "#/definitions/def1" // pour référencer une définition
+        },
+        "prop2": { },
+        ...
+    },
+    ...
+}
+```
 # Tous les mots clés possibles
 
 ```javascript
