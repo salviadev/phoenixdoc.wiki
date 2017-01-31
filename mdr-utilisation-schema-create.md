@@ -15,7 +15,7 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
     "definitions": { /* Définitions */ }
 }
 ```
-## Propriétés d'entité
+## 1. Propriétés d'entité
 * Propriété simple
 ```javascript
 {
@@ -71,7 +71,7 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
            "title": "Children", // Titre
            "items": { // définition du type des items du array
                "type": "string", // Type (integer, number, string, boolean, object, array),
-                ... / définit avec les mêmes options que les propriétés
+                ... // définit avec les mêmes options que les propriétés
            },
            "$ref": "#/definitions/def1" // pour référencer une définition
         },
@@ -82,7 +82,27 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
 }
 ```
 
-## Relations d'entité
+## 2. Clé primaire d'entité
+
+```javascript
+{
+    ...,
+    "primaryKey": "prop1,prop2,...,propN", // Clé primaire de l'entité (une ou plusieurs propriétés)
+    ...
+}
+```
+
+## 3. Indexes
+Un tableau d'index (un index unique ou pas)
+```javascript
+{
+    ...,
+    "indexes": [{"fields": "prop1 desc, prop2 desc", "unique": false},..,{}], // Indexes sur des propriétés
+    ...
+}
+```
+
+## 4. Relations d'entité
 
 ```javascript
 {
@@ -102,15 +122,10 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
 }
 ```
 
-## Définitions dans une entité
+## 5. Définitions dans une entité
 ```javascript
 {
-    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json", // pour l'intellisence
-    "name": "EntityName", // Nom de l'entité
-    "type": "object", // Type de l'entité
-    "title": "EntityTitle", // Libellé de l'entité
-    "primaryKey": "prop1", // Clé primaire de l'entité
-    "indexes": [{"fields": "prop1 desc, prop2 desc", "unique": false}, {}], // Indexes sur des propriétés
+    ...,
     "properties": { // Propriétés de l'entités
         "prop1": { 
            "$ref": "#/definitions/def1" // pour référencer une définition
@@ -146,56 +161,6 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
            "items": {"$ref": "#/definitions/def1"}
         },
         ...
-    }
-}
-```
-
-# Tous les mots clés possibles
-
-```javascript
-{
-    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json", // pour l'intellisence
-    "name": "EntityName", // Nom de l'entité
-    "type": "object", // Type de l'entité
-    "title": "EntityTitle", // Libellé de l'entité
-    "primaryKey": "prop1", // Clé primaire de l'entité
-    "indexes": [{"fields": "prop1 desc, prop2 desc", "unique": false}, {}], // Indexes sur des propriétés
-    "properties": { // Propriétés de l'entités
-        "prop1": { 
-           "name": "Prop1", // "Nom interne"
-           "type": "string", // Type (integer, number, string, object, boolean, array, null)
-           "format": "code", // Format (int64, int16, money, code, memo, date, date-time, stream, reate, uuid, email, hostname, uri, regex, ipv4, ipv6)
-           "title": "Matricule", // Titre
-           "precision": 10, // Nombre de chiffre total
-           "decimals": 2, // Nombre de chiffre après la décimale,
-           "maxLength": 10, // Nombre maximum de caractères
-           "minLength": 1, // Nombre minimum de caractères,
-           "maximum": 10000, // Nombre maximal
-           "minimum": 0, // Nombre minimal
-           "exclusiveMaximum": true,
-           "exclusiveMinimum": true,
-           "enum": ["M", "F"], // enumes (type: "string")
-           "enumNames": ["Male", "Female"], // Libellés des enums
-           "items": { // propriété de type array à définir },
-           "$ref": "#/definitions/def1" // pour référencer une définition
-        },
-        "prop2": { },
-        ...
-    },
-    "relations": { // Définitions de relation
-        "relation1" : {
-            "foreignEntity": "XXX", // L'entité en relation 
-            "foreignKey": "idXXX", // Clé étranger dans l'entité en relation
-            "key" : "prop1", // Clé correspondant à cette entité
-            "multiplicity": "many", // Multiplicité ("many" | "one"). Par défaut "many"
-            "inverseRel": "yyy" // Nom de la propriété de navigation inverse
-        },
-        "relation2" : {},
-        ...
-    }, 
-    "definitions": { // Définitions 
-        "def1": { /* On peut définir ce qu'on veut ici */},
-        "def2": { /* On peut définir ce qu'on veut ici */},
     }
 }
 ```
