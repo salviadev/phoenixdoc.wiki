@@ -13,7 +13,6 @@ git clone https://salvia.visualstudio.com/DefaultCollection/PhenixAdmin/_git/Phe
 Ensuite, il faut se positionner dans le répertoire de sources récupérés et installer les dépendances :
 
 ```javascript
-cd PhenixBusServer
 npm install
 // En ligne de commandes
 ```
