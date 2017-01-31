@@ -2,6 +2,58 @@
 
 Dans la création d'une entité, on cherchera surtout à définir dans l'entité son nom, se(s) propriété(s), se(s) clé(s) primaire(s) ou se(s) relation(s) avec d'autre(s) entité(s). Éventuellement, ses indexes, ... Une entité est définit en format JSON.
 
+# Tous les mots clés possibles
+
+```javascript
+{
+    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json", // pour l'intellisence
+    "name": "EntityName", // Nom de l'entité
+    "type": "object", // Type de l'entité
+    "title": "EntityTitle", // Libellé de l'entité
+    "primaryKey": "prop1", // Clé primaire de l'entité
+    "indexes": [{"fields": "prop1 desc, prop2 desc", "unique": false}, {}], // Indexes sur des propriétés
+    "properties": { // Propriétés de l'entités
+        "prop1": { 
+           "name": "Prop1", // "Nom interne"
+           "type": "string", // Type (integer, number, string, object, boolean, array, null)
+           "format": "code", // Format (int64, int16, money, code, memo, date, date-time, stream, reate, uuid, email, hostname, uri, regex, ipv4, ipv6)
+           "title": "Matricule", // Titre
+           "precision": 10, // Nombre de chiffre total
+           "decimals": 2, // Nombre de chiffre après la décimale,
+           "maxLength": 10, // Nombre maximum de caractères
+           "minLength": 1, // Nombre minimum de caractères,
+           "maximum": 10000, // Nombre maximal
+           "minimum": 0, // Nombre minimal
+           "exclusiveMaximum": true,
+           "exclusiveMinimum": true,
+           "enum": ["M", "F"], // enumes (type: "string")
+           "enumNames": ["Male", "Female"], // Libellés des enums
+           "items": { // propriété de type array à définir },
+           "$ref": "#/definitions/def1" // pour référencer une définition
+        },
+        "prop2": { },
+        ...
+    },
+    "relations": { // Définitions de relation
+        "relation1" : {
+            "foreignEntity": "XXX", // L'entité en relation 
+            "foreignKey": "idXXX", // Clé étranger dans l'entité en relation
+            "key" : "prop1", // Clé correspondant à cette entité
+            "multiplicity": "many", // Multiplicité ("many" | "one"). Par défaut "many"
+            "inverseRel": "yyy" // Nom de la propriété de navigation inverse
+        },
+        "relation2" : {},
+        ...
+    }, 
+    "definitions": { // Définitions 
+        "def1": { /* On peut définir ce qu'on veut ici */},
+        "def2": { /* On peut définir ce qu'on veut ici */},
+    }
+}
+```
+
+*************
+
 **Exemples :** 
 * Besoin : gestion des utilisateurs avec leurs différents comptes et leurs différentes adresses
 * Model : on a trois entités. L'entité User est en relation avec l'entité Address et l'entité Compte 
@@ -109,57 +161,7 @@ Définition de l'utilisateur : nom (User), propriétés (matricule, nom, prénom
 **User.json**
 
 *************
-# Tous les mots clés possibles
 
-```javascript
-{
-    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json", // pour l'intellisence
-    "name": "EntityName", // Nom de l'entité
-    "type": "object", // Type de l'entité
-    "title": "EntityTitle", // Libellé de l'entité
-    "primaryKey": "prop1", // Clé primaire de l'entité
-    "indexes": [{"fields": "prop1 desc, prop2 desc", "unique": false}, {}], // Indexes sur des propriétés
-    "properties": { // Propriétés de l'entités
-        "prop1": { 
-           "name": "Prop1", // "Nom interne"
-           "type": "string", // Type (integer, number, string, object, boolean, array, null)
-           "format": "code", // Format (int64, int16, money, code, memo, date, date-time, stream, reate, uuid, email, hostname, uri, regex, ipv4, ipv6)
-           "title": "Matricule", // Titre
-           "precision": 10, // Nombre de chiffre total
-           "decimals": 2, // Nombre de chiffre après la décimale,
-           "maxLength": 10, // Nombre maximum de caractères
-           "minLength": 1, // Nombre minimum de caractères,
-           "maximum": 10000, // Nombre maximal
-           "minimum": 0, // Nombre minimal
-           "exclusiveMaximum": true,
-           "exclusiveMinimum": true,
-           "enum": ["M", "F"], // enumes (type: "string")
-           "enumNames": ["Male", "Female"], // Libellés des enums
-           "items": { // propriété de type array à définir },
-           "$ref": "#/definitions/def1" // pour référencer une définition
-        },
-        "prop2": { },
-        ...
-    },
-    "relations": { // Définitions de relation
-        "relation1" : {
-            "foreignEntity": "XXX", // L'entité en relation 
-            "foreignKey": "idXXX", // Clé étranger dans l'entité en relation
-            "key" : "prop1", // Clé correspondant à cette entité
-            "multiplicity": "many", // Multiplicité ("many" | "one"). Par défaut "many"
-            "inverseRel": "yyy" // Nom de la propriété de navigation inverse
-        },
-        "relation2" : {},
-        ...
-    }, 
-    "definitions": { // Définitions 
-        "def1": { /* On peut définir ce qu'on veut ici */},
-        "def2": { /* On peut définir ce qu'on veut ici */},
-    }
-}
-```
-
-*************
 * **"$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json"** : cette ligne (présent dans les schéma d'entité) permet d'avoir l'intellisence sur l'ensemble de mot clés possibles à la création des schémas d'entité : c'est de l'aide !
 
 
