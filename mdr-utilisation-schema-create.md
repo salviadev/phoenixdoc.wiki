@@ -82,6 +82,74 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
 }
 ```
 
+## Relations d'entité
+
+```javascript
+{
+    ...,
+    "relations": { // Définitions de relation
+        "relation1" : {
+            "foreignEntity": "XXX", // L'entité en relation avec celui-ci 
+            "foreignKey": "idXXX", // Clé étranger dans l'entité en relation avec celui-ci
+            "key" : "prop1", // Clé correspondant à cette entité
+            "multiplicity": "many", // Multiplicité ("many" | "one"). Par défaut "many"
+            "inverseRel": "yyy" // Nom de la propriété de navigation inverse
+        },
+        "relation2" : {},
+        ...
+    }, 
+    ...
+}
+```
+
+## Définitions dans une entité
+```javascript
+{
+    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json", // pour l'intellisence
+    "name": "EntityName", // Nom de l'entité
+    "type": "object", // Type de l'entité
+    "title": "EntityTitle", // Libellé de l'entité
+    "primaryKey": "prop1", // Clé primaire de l'entité
+    "indexes": [{"fields": "prop1 desc, prop2 desc", "unique": false}, {}], // Indexes sur des propriétés
+    "properties": { // Propriétés de l'entités
+        "prop1": { 
+           "$ref": "#/definitions/def1" // pour référencer une définition
+        },
+        "prop2": { 
+           "$ref": "#/definitions/def2"
+        },
+        "prop2": { 
+            "type": "array",  
+            "items": {"$ref": "#/definitions/def1"}
+        },
+        "prop3": {  
+            "$ref": "#/definitions/def3"
+        },
+        ...
+    },
+    "definitions": { // Définitions : on peut définir ce qu'on veut
+        "def1": { 
+           "type": "object",
+           "title": "Adress",
+           "properties": {
+                "rue": { "type": "string", "title": "Rue" },
+                "ville": { "type": "string", "title": "Ville" }
+           }
+        },
+        "def2": { 
+           "type" : "string",
+           "enum": ["M", "F"],
+           "enumNames": ["Male", "Femelle"]
+        },
+        "def3": { 
+           "type" : "array",
+           "items": {"$ref": "#/definitions/def1"}
+        },
+        ...
+    }
+}
+```
+
 # Tous les mots clés possibles
 
 ```javascript
