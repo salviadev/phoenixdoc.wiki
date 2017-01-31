@@ -2,18 +2,19 @@
 Dans la mise en place du bus, on fait une installation et un paramétrage (routes et service log)
 
 ## Installation du Bus
-Pour installer le Bus, il faut récupérer d'abord ses sources
-
+Pour installer le Bus, il faut récupérer d'abord ses sources : 
+* Par git : 
 ```json
 git clone https://salvia.visualstudio.com/DefaultCollection/PhenixAdmin/_git/PhenixBusServer
 // En ligne de commandes
 ```
+* Par répertoire partagé : [\\serpsalmilfile1\RDPRODUITS\Phenix\Livraison\SERVICES\Bus](). On décompresse la version choisie représentant le source.
 
 Ensuite, il faut se positionner dans le répertoire de sources récupérés et installer les dépendances
 
 ```json
 cd PhenixBusServer
-npm install --production
+npm install
 // En ligne de commandes
 ```
 
