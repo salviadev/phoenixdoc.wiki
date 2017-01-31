@@ -63,18 +63,7 @@ Dans notre cas, la jointure `leftJoin` est utilisé sur une entité avec soit un
 
 Pour les exemples suivants on se base sur les entités définies [ici](./mdr-utilisation-schema-create) et on montrera l'entêtes de colonnes du résultat des requêtes.
 
-Exemple 1 : `leftJoin` sur l'entité `User` avec sa relation `comptes`
-
-```javascript 
-
-GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes
-
-/*
-|matricule|nom|prenom|age|salaire|gender|comptes_numero|comptes_solde|comptes_libelle|
-*/
-```
-
-Exemple 2 : `leftJoin` sur l'entité `User` avec sa relation `comptes` et sa relation `adresses`
+Exemple 1 : `leftJoin` sur l'entité `User` avec ses deux relations `comptes` et `adresses`
 
 ```javascript 
 
@@ -85,7 +74,7 @@ GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes,adresses
 */
 ```
 
-Exemple 3 : Filtrer le résultat d'un `leftJoin`
+Exemple 2 : Filtrer le résultat d'un `leftJoin`
 
 ```javascript 
 // Filtre en paramètre de la propriété ou de la relation d'un `leftJoin`
