@@ -36,7 +36,7 @@ Remarques :
 
 Exemple de requête http : 
 ```javascript
-PATCH {hostname}/data/mdr/odata/User(1) HTTP/1.1
+PATCH {hostname}/data/mdr/{namespace}/odata/User(1) HTTP/1.1
 Content-Type: application/json-patch+json
 
 [
