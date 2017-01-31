@@ -176,7 +176,6 @@ Un tableau d'index (un index unique ou pas)
          |User| -(1..1)-------------------(1..*)-> |Compte|
 
 
-***
 ### Compte
 Définition du compte : nom (Compte), propriétés (numéro, solde, libellé, refUser), clé primaire (numero)
 
@@ -199,7 +198,7 @@ Définition du compte : nom (Compte), propriétés (numéro, solde, libellé, re
 ```
 **Compte.json**
 
-***
+
 ### Address
 
 Définition de l'adresse : nom (Address), propriétés (numéro, rue, code postal, ville, pays, refUser), clé primaire (numero, rue, code postal)
@@ -225,7 +224,7 @@ Définition de l'adresse : nom (Address), propriétés (numéro, rue, code posta
 ```
 **Address.json**
 
-***
+
 ### User
 
 Définition de l'utilisateur : nom (User), propriétés (matricule, nom, prénom, age, salaire, genre), clé primaire (matricule), relations (comptes, adresses)
