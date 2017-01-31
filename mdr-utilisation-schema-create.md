@@ -16,13 +16,13 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
 }
 ```
 ## Propriétés d'entité
+* Propriété simple
 ```javascript
 {
     ...,
     "properties": { // Propriétés de l'entités
         "prop1": { 
-           "name": "Prop1", // "Nom interne"
-           "type": "string", // Type (integer, number, string, object, boolean, array, null)
+           "type": "string", // Type (integer, number, string, boolean)
            "format": "code", // Format (int64, int16, money, code, memo, date, date-time, stream, reate, uuid, email, hostname, uri, regex, ipv4, ipv6)
            "title": "Matricule", // Titre
            "precision": 10, // Nombre de chiffre total
@@ -31,11 +31,46 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
            "minLength": 1, // Nombre minimum de caractères,
            "maximum": 10000, // Nombre maximal
            "minimum": 0, // Nombre minimal
-           "exclusiveMaximum": true,
-           "exclusiveMinimum": true,
-           "enum": ["M", "F"], // enumes (type: "string")
+           "exclusiveMaximum": true, // Strictement inférieur à maximum
+           "exclusiveMinimum": true, // Strictement supérieur à minimum
+           "enum": ["M", "F"], // enums (type: "string")
            "enumNames": ["Male", "Female"], // Libellés des enums
-           "items": { // propriété de type array à définir },
+           "$ref": "#/definitions/def1" // pour référencer une définition
+        },
+        "prop2": { },
+        ...
+    },
+    ...
+}
+```
+
+* Propriété complexe de type object
+```javascript
+{
+    ...,
+    "properties": { // Propriétés de l'entités
+        "prop1": { 
+           "type": "object", // Type (object)
+           "properties": {/* Propriétés de l'objet définies comme les propriétés de l'entité */}
+           "title": "Address", // Titre
+           "$ref": "#/definitions/def1" // pour référencer une définition
+        },
+        ...
+    },
+    ...
+}
+```
+
+* Propriété complexe de type array
+```javascript
+{
+    ...,
+    "properties": { // Propriétés de l'entités
+        "prop1": { 
+           "type": "array", // Type (array)
+           "title": "Children", // Titre
+           "items": { // propriété de type array à définir 
+           },
            "$ref": "#/definitions/def1" // pour référencer une définition
         },
         "prop2": { },
