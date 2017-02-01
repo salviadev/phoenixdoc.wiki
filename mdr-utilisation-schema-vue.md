@@ -63,7 +63,6 @@ Remarques :
         },
         "sources": ["User", "Banque"]
     },
-    "primaryKey": "prop1,prop2", 
     "properties": {
         "matricule": { "type": "string", "format": "code", "title": "Matricule"},
         "nom" : { "type": "string", "title": "Nom"},
