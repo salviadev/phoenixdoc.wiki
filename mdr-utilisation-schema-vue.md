@@ -59,14 +59,16 @@ Remarques :
     "version": "1.0.0"
     "view": {
         "body": { 
-           "generic": "SELECT matricule, firstname, lastname FROM User, Banque WHERE Banque.solde > 1000000"
+           "generic": "SELECT matricule, nom, prenom FROM User, Banque WHERE User.matricule = Banque.idUser AND Banque.solde > 1000000"
         },
         "sources": ["User", "Banque"]
     },
     "primaryKey": "prop1,prop2", 
-    "properties": { 
-       "matricul"
-     }
+    "properties": {
+        "matricule": { "type": "string", "format": "code", "title": "Matricule"},
+        "nom" : { "type": "string", "title": "Nom"},
+        "prenom" : { "type": "string", "title": "Prénom" }
+    }
 }
 ```
 *************
