@@ -13,7 +13,7 @@ npm install
 
 ## Paramétrage
 ### 1. Base de données
-Le MDR supporte les bases de données MongoDB, SQL Server et PostgreSQL. Quand on utilise une base de données sur n'importe quel SGBD, il faut créer son utilisateur aussi.
+Le MDR supporte les bases de données des SGBD tels que MongoDB, SQL Server et PostgreSQL. On utilise toujours une base de données avec un utilisateur.
 
 Aide pour créer une base et un utilisateur dans MongoDB : 
 
