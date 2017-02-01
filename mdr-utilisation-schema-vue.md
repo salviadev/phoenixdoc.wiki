@@ -25,8 +25,16 @@ Dans la création d'une vue, on cherchera surtout à définir dans la vue son no
 Dans cette partie, il est question de définir la requête de la view ou une référence vers un fichier script (Ne pas oublier tenantId). Et à titre d'information les entités que composent la vue.
 
 ```javascript
-
-
+{
+    ...,
+    "view": { // sources de données de la vue
+        "body": { 
+           "generic": "Select * FROM User, Banque WHERE Banque.numero
+        },
+        "sources": ["entity1", "entity2"] // tables sources
+    },
+    ...
+}
 ``` 
 
 *************
