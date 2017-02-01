@@ -1,7 +1,11 @@
-30 Janvier 2017
+01 Fevrier 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
      * leftJoin et innerJoin ([Extentions odata](./mdr-extensions-odata)),
-     * Possibilité de stocker les blobs sur disque ([blobStorage](./mdr-installation-parametrage)).
+     * Stockage les blobs sur disque ([blobStorage](./mdr-installation-parametrage)),
+     * Description de possibilités d'authentification,
+     * json patch
+     * multiTenant en mode isolated
+     * Possibilités de stocker les référentiels des entités sur msql, mongodb ou postgresql
 
 28 Octobre 2016
 * [Création de la documentation du MDR](./MDR) avec des parties comme :
