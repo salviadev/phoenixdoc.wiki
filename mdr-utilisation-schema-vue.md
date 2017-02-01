@@ -6,10 +6,11 @@ Dans la création d'une vue, on cherchera surtout à définir dans la vue son no
 {
     "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json", // pour l'intellisence
     "name": "EntityName", // Nom de l'entité
+    "title": "xxxx", // Libellé de l'entité
     "type": "object", // Type de l'entité
     "subType": "view", // Spécifié que c'est une vue (Obligatoire)
     "version": "1.0.0" // Version (obligatoire)
-    "title": "xxxx", // Libellé de l'entité
+    "view": { /* sources de données de la vue  */ }
     "primaryKey": "prop1,prop2", // Clé primaire de l'entité
     "properties": { /* Propriétés de l'entités */ },
     "relations": { /* Relations de l'entité */ }, 
@@ -21,6 +22,8 @@ Dans la création d'une vue, on cherchera surtout à définir dans la vue son no
 ## 3. Indexes ([voir ici]())
 ## 4. Relations d'entité ([voir ici]())
 ## 5. Définitions dans une entité ([voir ici]())
+## 6. Définition de sources de données de la vue
+
 
 *************
 
