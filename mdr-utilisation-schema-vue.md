@@ -29,7 +29,7 @@ Dans cette partie, il est question de définir la requête de la view ou une ré
     ...,
     "view": { // sources de données de la vue
         "body": { // Définit le source de la vue
-           "generic": "SELECT * FROM User, Banque WHERE User.matricule = Banque.idUser AND Banque.solde > 1000000" // Source : Une requête ou référence vers un fichier script. 
+           "generic": "SELECT * FROM User, Banque WHERE User.matricule = Banque.refUser AND Banque.solde > 1000000" // Source : Une requête ou référence vers un fichier script. 
            "mssql": "...", // Source définit comme generic.
            "postgreSql": "..." // Source définit comme generic
         },
@@ -40,7 +40,7 @@ Dans cette partie, il est question de définir la requête de la view ou une ré
 ``` 
 
 Remarques : 
-* `generic` peut aussi être un tableau dont les items seront concaténés. Notamment, si la requête est longue (`"generic": ["SELECT *", " FROM User, Banque", " WHERE Banque.solde > 1000000"]`. 
+* `generic` peut aussi être un tableau dont les items seront concaténés. Notamment, si la requête est longue (`"generic": ["SELECT *", " FROM User, Banque", " WHERE User.matricule = Banque.refUser AND Banque.solde > 1000000"]`. 
 * `mssql` ou `postgreSql` utilisés pour une source spécifique SGBD. Mais `generic` est prioritaire par rapport `mssql` ou `postgreSql` s'il est définit.
 * la `référence vers un fichier script` est définit comme `{namespace}/{tenantId}/nom_script`. Le script peut contenir juste la requête sous la forme d'une chaîne. Le script est exécuté !
 
@@ -59,7 +59,7 @@ Remarques :
     "version": "1.0.0"
     "view": {
         "body": { 
-           "generic": "SELECT matricule, nom, prenom FROM User, Banque WHERE User.matricule = Banque.idUser AND Banque.solde > 1000000"
+           "generic": "SELECT matricule, nom, prenom FROM User, Banque WHERE User.matricule = Banque.refUser AND Banque.solde > 1000000"
         },
         "sources": ["User", "Banque"]
     },
@@ -72,12 +72,5 @@ Remarques :
 }
 ```
 *************
-
-* **"$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json"** : cette ligne (présent dans les schéma d'entité) permet d'avoir l'intellisence sur l'ensemble de mot clés possibles à la création des schémas d'entité : c'est de l'aide !
-
-
-
-
-
 
 [Back to Utilisation](./mdr-utilisation)
