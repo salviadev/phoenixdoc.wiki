@@ -2,7 +2,6 @@
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
      * leftJoin et innerJoin ([Extentions odata](./mdr-extensions-odata)),
      * Stockage les blobs sur disque ([blobStorage](./mdr-installation-parametrage)),
-     * Description de possibilités d'authentification,
      * json patch
      * multiTenant en mode isolated
      * Possibilités de stocker les référentiels des entités sur msql, mongodb ou postgresql
