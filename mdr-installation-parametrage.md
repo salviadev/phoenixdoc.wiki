@@ -12,8 +12,13 @@ npm install
 ```
 
 ## Paramétrage
-### 1. Base de données
-Le MDR supporte les bases de données des SGBD tels que MongoDB, SQL Server et PostgreSQL. On utilise toujours une base de données avec un utilisateur.
+### 1. Description
+* **Base de données supportés** : Le MDR supporte les bases de données des SGBD tels que MongoDB, SQL Server et PostgreSQL. On utilise toujours une base de données avec un utilisateur.
+
+* **Création d'une base pour les modèles (schémas)** : On a besoin d'une base de données et un utilisateur pour stocker les modèles (schémas). La base va servir de stocker tous `les modèles (schémas) de tous les namespaces du MDR`. On peut utiliser n'importe quelle base supportée par le MDR.
+
+
+* **Création d'une base pour les données** : Pour stocker les données, on peut utiliser n'importe quelle base supportée par le MDR. L'importance pour ce cas aussi, c'est de créer une base de données et un utilisateur pour l'utiliser. `Une base de données pour chaque namespace`.
 
 Aide pour créer une base et un utilisateur dans MongoDB : 
 
@@ -43,15 +48,7 @@ Les rôles :
 - Superuser Roles: root
 ```
 
-### 2. Création d'une base pour les modèles (schémas)
-On a besoin d'une base de données et un utilisateur pour stocker les modèles (schémas). La base va servir de stocker tous `les modèles (schémas) de tous les namespaces du MDR`. On peut utiliser une base de données de n'importe quel SGBD supporté par le MDR (voir ci-dessus).
-
-
-### 3. Création d'une base pour les données
-Pour stocker les données, on peut utiliser n'importe quels SGBD supportés par le MDR. L'importance pour ce cas aussi, c'est de créer une base de données et un utilisateur pour l'utiliser. `Une base de données pour chaque namespace`.
-
-
-### 4. Configuration du MDR
+### 2. Configuration du MDR
 Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au format json nommé `config` à modifier. Dans ce fichier, on y configure le port de connexion du MDR et les bases de données des namespaces. 
 
 ```
