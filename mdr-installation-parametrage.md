@@ -1,17 +1,6 @@
 # Installation et paramétrage
-La mise en place d'un serveur MDR nécessite d'avoir installé au minimun MongoDB pour stocker des bases de modèles (schémas) et éventuellement des bases de données. A la place de mongoDB, on peut éventuellement avoir un autre SGBD pour stocker des bases de données.
+La mise en place d'un serveur MDR nécessite d'avoir installé au minimun un SGBD pour stocker des bases de modèles (schémas) et éventuellement des bases de données. 
 
-**Attension ! pour les modèles (schémas), on utilise uniquement une base mongoDB**
-
-## 1. Installation du MDR
-
-Pour installer le MDR, on récupère d'abord le source par un répertoire partagé : [\\serpsalmilfile1\RDPRODUITS\Phenix\Livraison\SERVICES\MDR](). Puis, on décompresse la version choisie représentant le source. Puis, on se positionne dans le répertoire de source et on lance la commande suivante pour installer les dépendances : 
-```
-npm install
-// En ligne de commandes
-```
-
-## 2. Description
 * **Base de données supportés** : Le MDR supporte les bases de données des SGBD tels que MongoDB, SQL Server et PostgreSQL. On utilise toujours une base de données avec un utilisateur.
 
 * **Création d'une base pour les modèles (schémas)** : On a besoin d'une base de données et un utilisateur pour stocker les modèles (schémas). La base va servir de stocker tous `les modèles (schémas) de tous les namespaces du MDR`. On peut utiliser n'importe quelle base supportée par le MDR.
@@ -47,7 +36,15 @@ Les rôles :
 - Superuser Roles: root
 ```
 
-## 3. Paramétrage
+## 1. Installation du MDR
+
+Pour installer le MDR, on récupère d'abord le source par un répertoire partagé : [\\serpsalmilfile1\RDPRODUITS\Phenix\Livraison\SERVICES\MDR](). Puis, on décompresse la version choisie représentant le source. Puis, on se positionne dans le répertoire de source et on lance la commande suivante pour installer les dépendances : 
+```
+npm install
+// En ligne de commandes
+```
+
+## 2. Paramétrage
 Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au format json nommé `config` à modifier. Dans ce fichier, on y configure le port de connexion du MDR et les bases de données des namespaces. 
 
 ```
@@ -143,7 +140,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 * `multiTenant` à `isolated` avec une base de type `postgresql`, `database` est obligatoire. Les différentes base sont nommées par  `{prefix}_{tenantId}`. Si prefix n'est pas défini alors prefix est égal à `TENANT`.
 
 
-## 4. Démarrage du serveur MDR
+## 3. Démarrage du serveur MDR
 
 Pour démarrer un serveur MDR, on reste positionner dans la racine du MDR dans une invite de commandes et on lance la commande `node server`.
 
