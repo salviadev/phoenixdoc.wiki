@@ -48,110 +48,27 @@ Remarques :
 *************
 
 **Exemples :** 
-* Besoin : gestion des utilisateurs avec leurs différents comptes et leurs différentes adresses
-* Model : on a trois entités. L'entité User est en relation avec l'entité Address et l'entité Compte 
-
-         |User| -(1..1)-------------------(1..*)-> |Address|
-
-         |User| -(1..1)-------------------(1..*)-> |Compte|
-
-
-### Compte
-Définition du compte : nom (Compte), propriétés (numéro, solde, libellé, refUser), clé primaire (numero)
-
-```javascript
-
-{
-    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
-    "name": "Compte",
-    "type": "object",
-    "title": "Compte",
-    "properties": {
-        "numero" : { "type": "integer", "title" : "Numéro" },
-        "solde": { "type": "number", "format": "money",  "title": "Solde"},
-        "libelle" : { "type": "string", "title": "Libellé" },
-        "refUser": { "type": "string", "format": "code"}
-    },
-    "primaryKey": "numero"
-}
-
-```
-**Compte.json**
-
-
-### Address
-
-Définition de l'adresse : nom (Address), propriétés (numéro, rue, code postal, ville, pays, refUser), clé primaire (numero, rue, code postal)
-
-```javascript
-
-{
-    "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
-    "name": "Address",
-    "type": "object",
-    "title": "Adresse",
-    "properties": {
-        "numero" : { "type": "integer", "title" : "Numéro" },
-        "rue": { "type": "string",  "title": "Rue"},
-        "codePostal" : { "type": "integer", "title": "Code postal"},
-        "ville" : { "type": "string", "title": "Ville" },
-        "pays" : { "type": "string", "title" : "Pays" },
-        "refUser": { "type": "string", "format": "code"}
-    },
-    "primaryKey": "numero,rue,codePostal"
-}
-
-```
-**Address.json**
-
-
-### User
-
-Définition de l'utilisateur : nom (User), propriétés (matricule, nom, prénom, age, salaire, genre), clé primaire (matricule), relations (comptes, adresses)
 
 ```javascript
 {
     "$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
-    "name": "User",
+    "name": "Vue_de_riches",
+    "title": "Les utilisateurs riches",
     "type": "object",
-    "title": "Utilisateur",
-    "properties": {
-        "matricule": { "type": "string", "format": "code", "title": "Matricule"},
-        "nom" : { "type": "string", "title": "Nom"},
-        "prenom" : { "type": "string", "title": "Prénom" },
-        "age" : { "type": "integer", "title" : "Age" },
-        "salaire" : { "type": "number", "format": "money", "title": "Salaire" },
-        "gender": { "$ref": "#/definitions/GenderDef"}
-    },
-    "primaryKey": "matricule",
-    "relations": {
-        "adresses" : {
-            "foreignEntity": "Address",
-            "foreignKey": "refUser",
-            "key" : "matricule",
-            "multiplicity": "many",
-            "inverseRel": "user" 
+    "subType": "view",
+    "version": "1.0.0"
+    "view": {
+        "body": { 
+           "generic": "SELECT matricule, firstname, lastname FROM User, Banque WHERE Banque.solde > 1000000"
         },
-        "comptes" : {
-            "foreignEntity": "Compte",
-            "foreignKey": "refUser",
-            "key" : "matricule",
-            "multiplicity": "many",
-            "inverseRel": "user" 
-        }
-    }, 
-    "definitions": {
-        "GenderDef": {
-            "title": "Genre",
-            "type": "string", 
-            "enum": ["m", "f"], 
-            "enumNames": ["Masculin", "Féminin"]
-        }
-    }
+        "sources": ["User", "Banque"]
+    },
+    "primaryKey": "prop1,prop2", 
+    "properties": { 
+       "matricul"
+     }
 }
 ```
-**User.json**
-
 *************
 
 * **"$schema" : "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json"** : cette ligne (présent dans les schéma d'entité) permet d'avoir l'intellisence sur l'ensemble de mot clés possibles à la création des schémas d'entité : c'est de l'aide !
