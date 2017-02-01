@@ -42,7 +42,7 @@ Dans cette partie, il est question de définir la requête de la view ou une ré
 Remarques : 
 * `generic` peut aussi être un tableau dont les items seront concaténés. Notamment, si la requête est longue (`"generic": ["SELECT *", " FROM User, Banque", " WHERE Banque.solde > 1000000"]`. 
 * `mssql` ou `postgreSql` utilisés pour une source spécifique SGBD. Mais `generic` est prioritaire par rapport `mssql` ou `postgreSql` s'il est définit.
-* la `référence vers un fichier script` est définit comme `` 
+* la `référence vers un fichier script` est définit comme `{namespace}/{tenantId}/nom_script`. Le script peut contenir juste la requête sous la forme d'une chaîne. Le script est exécuté !
 
 
 *************
