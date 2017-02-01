@@ -28,14 +28,22 @@ Dans cette partie, il est question de définir la requête de la view ou une ré
 {
     ...,
     "view": { // sources de données de la vue
-        "body": { 
-           "generic": "Select * FROM User, Banque WHERE Banque.numero
+        "body": { // Définit le source de la vue
+           "generic": "SELECT * FROM User, Banque WHERE Banque.solde > 1000000" // Source : Une requête ou référence vers un fichier script. 
+           "mssql": "...", // Source définit comme generic.
+           "postgreSql": "..." // Source définit comme generic
         },
-        "sources": ["entity1", "entity2"] // tables sources
+        "sources": ["User", "Banque"] // tables sources à titre d'information
     },
     ...
 }
 ``` 
+
+Remarques : 
+* `mssql` ou `postgreSql` utilisés pour une source spécifique SGBD. 
+* `generic` peut aussi être un tableau dont les items seront concaténés. Notamment, si la requête est longue (`"generic": ["SELECT *", " FROM User, Banque", " WHERE Banque.solde > 1000000"]`. 
+* `generic` est prioritaire par rapport `mssql` ou `postgreSql` s'il est définit.
+
 
 *************
 
