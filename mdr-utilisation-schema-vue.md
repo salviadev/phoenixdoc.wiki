@@ -22,7 +22,7 @@ Dans la création d'une vue, on cherchera surtout à définir dans la vue son no
 ## 3. Relations d'entité ([voir ici](./mdr-utilisation-schema-create))
 ## 4. Définitions dans une entité ([voir ici](./mdr-utilisation-schema-create))
 ## 5. Définition de sources de données de la vue
-
+Dans cette partie, il est question de définir la requête (requêtes de la view ou référence vers fichier script. ne pas oublier tenantId)
 
 *************
 
