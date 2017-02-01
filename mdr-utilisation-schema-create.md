@@ -35,6 +35,7 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
            "exclusiveMinimum": true, // Strictement supérieur à minimum
            "enum": ["M", "F"], // enums (type: "string")
            "enumNames": ["Male", "Female"], // Libellés des enums
+           "autogen": true, // Pour le format uuid indique si le serveur doit le générer automatiquement ou non (fourni par le client)
            "$ref": "#/definitions/def1" // pour référencer une définition
         },
         "prop2": { },
