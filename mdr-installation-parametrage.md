@@ -145,7 +145,8 @@ Si tout se passe bien, on aura le message `MDR server started at port 7000`
 }
 ```
 
-* Dans le cas d'un namespace avec `blobStorage: "disk"`, les fichiers seront stockés dans le répertoire uploads qui est à la racine du serveur MDR. Un fichier sera stocké sous le nom : `{namespace}/{tenantId}/{entity}_{property}_{id}.{extension}` (ex: banque/1/Image_img_3.png)
+* Dans le cas d'un namespace avec `blobStorage: "disk"`, les fichiers seront stockés dans le répertoire uploads qui est à la racine du serveur MDR. Un fichier sera stocké sous le nom : `{namespace}/{tenantId}/{entity}_{property}_{id}.{extension}` (ex: banque/1/Image_img_3.png).
+* `multiTenant` à `isolated` avec une base de type `postgresql`, `database` est obligatoire.
 
 
 
