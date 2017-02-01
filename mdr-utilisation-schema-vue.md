@@ -29,11 +29,11 @@ Dans cette partie, il est question de définir la requête de la view ou une ré
     ...,
     "view": { // sources de données de la vue
         "body": { // Définit le source de la vue
-           "generic": "SELECT * FROM User, Banque WHERE User.matricule = Banque.refUser AND Banque.solde > 1000000" // Source : Une requête ou référence vers un fichier script. 
-           "mssql": "...", // Source définit comme generic.
-           "postgreSql": "..." // Source définit comme generic
+           "generic": "xx" | ["xx", "yy"], // Source : requête ou référence vers un fichier script. 
+           "mssql": "xx" | ["xx", "yy"], // Source définit comme generic.
+           "postgreSql": "xx" | ["xx", "yy"] // Source définit comme generic
         },
-        "sources": ["User", "Banque"] // tables sources à titre d'information
+        "sources": ["XX", "YY"] // tables sources à titre d'information
     },
     ...
 }
@@ -47,7 +47,7 @@ Remarques :
 
 *************
 
-**Exemples :** 
+**Exemple :** 
 
 ```javascript
 {
