@@ -108,7 +108,7 @@ Si tout se passe bien, on aura le message `MDR server started at port 7000`
 
 ```javascript
 {
-    "multiTenant": "shared", // ou "none" (pas multi-tenants)
+    "multiTenant": "shared", // ou isolated ou "none" (isolated => chaque tenant a sa propre base)
     "blobStorage": "disk", // Stocker les blobs sur disk. Par défaut, il sont enregistrés dans la base de données.
     "storage": {
           "type": "mongodb", // ou "mssql" (SQL Server) ou "postgresql" (PostgreSQL)
