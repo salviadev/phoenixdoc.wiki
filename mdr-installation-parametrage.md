@@ -120,6 +120,7 @@ Si tout se passe bien, on aura le message `MDR server started at port 7000`
                "host": "http://monserveur.com", // nom du serveur dans le cas d'une base de type MongoDB, default (localhost)
                "port": 9000, // port du serveur, default (port par défaut du type de base)
                "verbose": true, // Activer le log du serveur
+               "prefix": "xxx" // Dans le cas multiTenant isolated
           }
     }
 }
@@ -146,7 +147,7 @@ Si tout se passe bien, on aura le message `MDR server started at port 7000`
 ```
 
 * Dans le cas d'un namespace avec `blobStorage: "disk"`, les fichiers seront stockés dans le répertoire uploads qui est à la racine du serveur MDR. Un fichier sera stocké sous le nom : `{namespace}/{tenantId}/{entity}_{property}_{id}.{extension}` (ex: banque/1/Image_img_3.png).
-* `multiTenant` à `isolated` avec une base de type `postgresql`, `database` est obligatoire. Les différentes base sont nommées par `TENANT_{numero}`.
+* `multiTenant` à `isolated` avec une base de type `postgresql`, `database` est obligatoire. Les différentes base sont nommées par  `{prefix}_{tenantId}`. Si prefix n'est pas défini alors prefix est égal à `TENANT`.
 
 
 
