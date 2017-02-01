@@ -17,12 +17,11 @@ Dans la création d'une vue, on cherchera surtout à définir dans la vue son no
     "definitions": { /* Définitions */ }
 }
 ```
-## 1. Propriétés d'entité ([voir ici]())
-## 2. Clé primaire d'entité ([voir ici]())
-## 3. Indexes ([voir ici]())
-## 4. Relations d'entité ([voir ici]())
-## 5. Définitions dans une entité ([voir ici]())
-## 6. Définition de sources de données de la vue
+## 1. Propriétés d'entité ([voir ici](./mdr-utilisation-schema-create))
+## 2. Clé primaire d'entité ([voir ici](./mdr-utilisation-schema-create))
+## 3. Relations d'entité ([voir ici](./mdr-utilisation-schema-create))
+## 4. Définitions dans une entité ([voir ici](./mdr-utilisation-schema-create))
+## 5. Définition de sources de données de la vue
 
 
 *************
