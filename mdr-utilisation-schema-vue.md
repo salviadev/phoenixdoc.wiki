@@ -1,6 +1,6 @@
 # Créer un schéma d'entité
 
-Dans la création d'une vue, on cherchera surtout à définir dans la vue son nom, se(s) propriété(s), ses tables sources et la requête  avec d'autre(s) entité(s). Éventuellement, ses indexes, ... Une entité est définit en format JSON.
+Dans la création d'une vue, on cherchera surtout à définir dans la vue son nom, se(s) propriété(s) et sa source de données. Une vue est définit en format JSON.
 
 ```javascript
 {
