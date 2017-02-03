@@ -13,6 +13,6 @@ The Widget grid is used to show an array relationship as a grid.
 * [Custom Renderers](Custom Renderers)
 * [Movable and resizable columns](Movable and resizable columns)
 * [Tree Grid](Tree Grid)
-* [Multi selection with synchronized drag & drop zone](Multi selection with synchronized drag & drop zone)
+* [Multi selection with drag & drop](Multi selection with drag & drop)
 
 [Back to UX Home](./UX)
