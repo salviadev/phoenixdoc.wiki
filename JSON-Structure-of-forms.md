@@ -2,7 +2,7 @@
 
 ## Form
 
-```json
+```javascript
 
 {
     "name": "formname",
@@ -17,7 +17,7 @@
 ```
 * name : nom du form => name: "formname"
 * $type : type de conteneur : block (simple), row (en colonne), html ou accordion => $type: "block"
-* $style : style de zone. 
+* $style : style de zone. Pour préciser qu'une zone n'a pas de margine (`"$style": "$no-margin-x"`)
 * $items : contenu du type de conteneur choisi (block ou row) => $items: [{}, {}]
 * data: définir n'importe quelle donnée ici pour s'en servir après => data: {datasets: {}, user: {firstname: "Jean"}}
 * datasets: objet contenant de sources de données => datasets: {}
@@ -65,7 +65,7 @@
 * $inline: correspond au css display positionné en inline, appliqué sur le contenu => $inline : true
 * $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
 * $sticky: Figer un block pour l'empecher d'être caché suite à un scroll. Deux valeurs possibles "top" ou "bottom" => $sticky: "top"
-* $style: Style du block (classes css) => "$style": "block-order"
+* $style: Style du block (classes css) => "$style": "block-order". Pour préciser qu'une zone n'a pas de margine (`"$style": "$no-margin-x"`)
 
 ## Row (block de type colonne) dans une form
 
@@ -105,7 +105,7 @@
 * $fieldsOptions: les options appliqués sur les noeuds (controles ou widget) contenu dans une row
 * $inline: correspond au css display positionné en inline dans une colonne, appliqué sur le contenu => $inline : true
 * $bindState: nom de l'objet (défini dans le meta) définissant l'état du conteneur (par exemple pour rendre le conteneur invisible)
-* $style: Style du block (classes css) => "$style": "block-order"
+* $style: Style du block (classes css) => "$style": "block-order". Pour préciser qu'une zone n'a pas de margine (`"$style": "$no-margin-x"`)
 
 ## Accordion ou onglets dans une form
 
