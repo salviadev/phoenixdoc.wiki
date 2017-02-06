@@ -2,13 +2,14 @@
 
 ## Page
 
-```json
+```javascript
    
 {
     "name": "pagename",
     "$title": "Ma page",
     "$theme": "mapage",
     "$type": "block",
+    "$style": "css-class1 css-class2", 
     "$menus": {
         "left": "menuname"
     },
