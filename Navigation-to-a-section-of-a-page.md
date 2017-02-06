@@ -5,6 +5,7 @@ Il est possible de naviguer entre sections dans une page à l’aide d’un menu
 {hostname}/{module}/index.html#/{page}?$scroll=three
 ```
 
+[Demo](http://salviadev.github.io/demos/menu-scroll.html)
 
 
 
