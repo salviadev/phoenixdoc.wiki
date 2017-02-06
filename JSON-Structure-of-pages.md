@@ -56,7 +56,7 @@
 * $type : type de conteneur : block (simple) => $type: "block"
 * $items : contenu du conteneur => $items: [{}, {}]
 * $sticky: Figer un block pour l'empecher d'être caché suite à un scroll. Deux valeurs possibles "top" ou "bottom" => $sticky: "top"
-* $style: Style du block (classes css) => "$style": "block-order"
+* $style: Style du block (classes css) => "$style": "block-order". Pour préciser que la zone n'a pas de margine (`"$style": "$no-margin-x"`).
 
 ## Row (block de type colonne) dans une page
 
@@ -98,7 +98,7 @@
 * $items : contenu du conteneur => $items: [{}, {}]
 * $colSize : largeur d'une colonne en 12 (voir grid de bootstrap) sans tenir compte de taille d'écran => "$colSize": 6
 * $customColSize: largeur d'une colonne en fonction de différentes tailles d'écran col-lg-x col-md-x col-sm-x col-xs-x (voir grid de bootstrap). Pour aller plus loin que $colSize
-* $style: Style du block (classes css) => "$style": "block-order"
+* $style: Style du block (classes css) => "$style": "block-order". Pour préciser que la zone n'a pas de margine (`"$style": "$no-margin-x"`).
 
 ## Accordion ou onglet dans une page
 
@@ -142,7 +142,7 @@
        - $title: même que le titre d'un block
        - $items: même que le contenu d'un block
        - opened: l'objet ouvert par défaut parmi la liste
-* $style: Style du block (classes css) => "$style": "block-order"
+* $style: Style du block (classes css) => "$style": "block-order". Pour préciser que la zone n'a pas de margine (`"$style": "$no-margin-x"`).
 
 
 ## Html dans une page
@@ -158,7 +158,7 @@
 
 * $type : type de conteneur html => $type: "html"
 * $html:  contenu html => $html: "<balise>Bienvenue</balise>"
-* $style: Style du block (classes css) => "$style": "block-order"
+* $style: Style du block (classes css) => "$style": "block-order". Pour préciser que la zone n'a pas de margine (`"$style": "$no-margin-x"`).
 
 ## [Widget dans une page](https://github.com/salviadev/phoenixdoc/wiki/Widget-definition)
 
@@ -277,6 +277,7 @@
     "$title": "Ma page",
     "$theme": "mapage",
     "$type": "block",
+    "$style": "mon_style",
     "$menus": {
         "left": "mapage"
     },
@@ -312,6 +313,7 @@
 * name : nom de la page => name: "pagename"
 * $title : Titre de la page => $title: "Ma page"
 * $theme : Theme de la page pour définir de class css avec ce thème (.mapage .maclass {color: "red"}) => $theme: "mapage"
+* $style : style de zone
 * $menus: déclarer les menus à intégrer dans la page (left : menu gauche) => $menus: { "left": "menuname"}
 * $type : type de conteneur : block (simple) ou row (en colonne) => $type: "block"
 * $items : contenu du type de conteneur choisi (block ou row) => $items: [{}, {}]
