@@ -5,32 +5,31 @@ Il est possible de naviguer entre sections dans une page à l’aide d’un menu
 {hostname}/{module}/index.html#/{page}?$scroll=three
 ```
 
-Exemple de form avec section
+Exemple de form avec section (name d'un conteneur de type block ou row définit une section (link-ancre)
 ```javascript
 {
         "name": "form",
         "$type": "block",
-        "$items": [{
-                    "$items": [
-                        {
-                            "$type": "block",
-                            "$name": "one", 
-                            "$title": {
-                                "value": "One"
-                            },
-                            "$items": []
-                        },
-                        {
-                            "$type": "block",
-                            "$name": "two",
-                            "$title": {
-                                "value": "Two"
-                            },
-                            "$items": []
-                        },
-                        ...
-            ]
-    }
+        "$items": [
+          {
+                 "$type": "block",
+                 "$name": "one", // Section => ancre
+                 "$title": {
+                      "value": "One"
+                 },
+                 "$items": []
+           },
+           {
+                 "$type": "block",
+                 "$name": "two", // Section => ancre
+                 "$title": {
+                      "value": "Two"
+                 },
+                 "$items": []
+            },
+            ...
+         ]
+}
 
 ```
 
