@@ -398,6 +398,7 @@ Il est d'usage, et plus pratique, d'expérience, de définir placer les différe
 * name : nom du form => name: "formname"
 * $type : type de conteneur : block (simple) ou row (en colonne) => $type: "block"
 * $items : contenu du type de conteneur choisi (block ou row) => $items: [{}, {}]
+* $style: style de zone. Pour préciser qu'une zone n'a pas de margine (`"$style": "$no-margin-x"`)
 * $colSize : largeur d'une colonne en 12 (voir grid de bootstrap) sans tenir compte de taille d'écran => "$colSize": 6
 * $customColSize: largeur d'une colonne en fonction de différentes tailles d'écran col-lg-x col-md-x
 * form : la structure est la même qu'une page, à true précise que c'est une form pas une page => "form": true
