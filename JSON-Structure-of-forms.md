@@ -307,6 +307,7 @@ Il est d'usage, et plus pratique, d'expérience, de définir placer les différe
 * $main : datasource chargé au chargement de la page => $main : true
 * $method
 * $params
+* link: "path_ds" : link vers une source de données définie dans le répertoire datasets. Possibilité de mettre de sous répertoire (`link: "sous_rep/sous_rep/ds"`).
 
 [(voir dataset définition)](https://github.com/salviadev/phoenixdoc/wiki/Dataset-definition)
 
