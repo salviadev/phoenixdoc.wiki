@@ -4,8 +4,9 @@ Il est possible de naviguer entre sections dans une page à l’aide d’un menu
 ```javascript
 {hostname}/{module}/index.html#/{page}?$scroll=three
 ```
+[Demo](http://salviadev.github.io/demos/menu-scroll.html)
 
-Exemple de form avec section (name d'un conteneur de type block ou row définit une section (link-ancre)
+Exemple de form avec section (name d'un conteneur de type block ou row définit une section : link-ancre)
 ```javascript
 {
         "name": "form",
