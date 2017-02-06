@@ -30,8 +30,6 @@ Exemple de form avec section
                         },
                         ...
             ]
-        }
-        ]
     }
 
 ```
