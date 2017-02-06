@@ -24,6 +24,7 @@
 * $menus: déclarer les menus à intégrer dans la page (left : menu gauche) => $menus: { "left": "menuname"}
 * $type : type de conteneur : block (simple) ou row (en colonne) => $type: "block"
 * $items : contenu du type de conteneur choisi (block ou row) => $items: [{}, {}]
+* $style : style de la page. Pour préciser que la page n'a pas de margine (`"$style": "$no-margin-x"`)
 
 ## Block dans une page
 
