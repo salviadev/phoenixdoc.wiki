@@ -26,7 +26,7 @@ Example of dataset:
     "$default": true, /* default dataset */,
     "$autoselect": {"idop": "$mem.idop"}, /* find the item with idop="$mem.idop" and select it */, 
     "$emit": {...}, /* emit this event when an item is selected or the dataset is loaded*/ 
-    "link": "path_ds", // link vers un dataset externe défini dans le répertoire datasets (`link: "sous_rep/sous_rep/ds").
+    "link": "path_ds", // link vers un dataset externe défini dans le répertoire datasets (link: "sous_rep/sous_rep/ds").
 }
 
 ```
