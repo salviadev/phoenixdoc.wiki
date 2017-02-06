@@ -5,3 +5,5 @@ Il est possible de faire du drag and drop pour faire une sélection de lignes. P
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/grid/drag-and-drop.png)
 
 [Demo](http://salviadev.github.io/demos/grid-drag-and-drop.html)
+
+[Back to Grid](./Grid)
