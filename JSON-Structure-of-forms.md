@@ -9,6 +9,7 @@
     "$type": "block",
     "datasets": {},
     "data": {},
+    "$style": "",
     "$items": [],
     "form": true
 }
@@ -16,6 +17,7 @@
 ```
 * name : nom du form => name: "formname"
 * $type : type de conteneur : block (simple), row (en colonne), html ou accordion => $type: "block"
+* $style : style de zone. 
 * $items : contenu du type de conteneur choisi (block ou row) => $items: [{}, {}]
 * data: définir n'importe quelle donnée ici pour s'en servir après => data: {datasets: {}, user: {firstname: "Jean"}}
 * datasets: objet contenant de sources de données => datasets: {}
