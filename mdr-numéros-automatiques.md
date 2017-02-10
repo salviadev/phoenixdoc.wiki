@@ -1,5 +1,7 @@
-## 1. Function `NextId()`
-Offre la possibilité de générer une clé (integer) auto incrémenté. Par exemple, sur un POST si l'entité n'a pas de clé (id non renseigné) le MDR lui attribuera automatiquement un numéro unique croissant. Mais si sur le POST l'entité a une clé renseigné elle doit être unique sinon la requête sera rejeté. Donc, le client pourra obtenir le ou les prochains id : 
+## 1. Fonction `NextId()`
+Offre la possibilité de générer une ou plusieurs clé(s) (integer) auto incrémenté(s). Par exemple, sur un POST si l'entité n'a pas de clé (id non renseigné) le MDR lui attribuera automatiquement un numéro unique croissant. Mais si sur le POST l'entité a une clé renseigné, elle doit être unique sinon la requête sera rejeté. 
+
+Donc avec cette fonction, le client pourra obtenir le ou les prochains id : 
 
 ```javascript
 GET .../odata/entity/NextId() // Obtenir le prochain id
