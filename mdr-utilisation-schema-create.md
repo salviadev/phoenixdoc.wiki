@@ -54,7 +54,8 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
            "type": "object", // Type (object)
            "properties": {/* Propriétés de l'objet définies comme les propriétés de l'entité */}
            "title": "Address", // Titre
-           "$ref": "#/definitions/def1" // pour référencer une définition
+           "$ref": "#/definitions/def1", // pour référencer une définition
+           "expand": true // auto-expand dans GET odata
         },
         ...
     },
@@ -74,7 +75,8 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
                "type": "string", // Type (integer, number, string, boolean, object, array),
                 ... // définit avec les mêmes options que les propriétés
            },
-           "$ref": "#/definitions/def1" // pour référencer une définition
+           "$ref": "#/definitions/def1", // pour référencer une définition
+           "expand": true // auto-expand dans GET odata
         },
         "prop2": { },
         ...
