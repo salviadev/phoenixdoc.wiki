@@ -73,7 +73,7 @@ app.listen(port, function () {
                     "get": "exportGET", // Méthode (get) et fonction (exportGET)
                     "post": "exportPOST"
                 },
-                "file": "fichier_controllers_export" // Fichier où sont définies les fonctions exportGET ET exportPOST
+                "file": ["exportGET", "exportPOST"] // Contrôleurs séparés dans deux fichiers différents 
             },
             {
                 "path": "/odata/User",
@@ -89,10 +89,11 @@ app.listen(port, function () {
             {
                 "path": "/api/fichier/\\$rename",
                 "controller": {
-                    "get": "renameGET",
-                    "post": "renamePost"
+                    "get": "Fichier/rename",
+                    "post": "Fichier/create",
+                    "delete": "Fichier/remove"
                 },
-                "file": ["renameGET", "renamePOST"] // Dans le cas où les contrôleurs sont séparés
+                "file": "fichier_controllers" // Fichier où est défini la classe Fichier
             }
         ]
     },
