@@ -88,7 +88,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 
 ```javascript
 {
-    "multiTenant": "shared", // ou isolated ou "none" (isolated => chaque tenant a sa propre base)
+    "multiTenant": "shared", // ou "isolated" ou "none" (isolated => chaque tenant a sa propre base)
     "blobStorage": "disk", // Stocker les blobs sur disk. Par défaut, il sont enregistrés dans la base de données.
     "storage": {
           "type": "mongodb", // ou "mssql" (SQL Server) ou "postgresql" (PostgreSQL)
@@ -96,9 +96,9 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
                "database": "banquedb",
                "user": "salvia",
                "password": "salvia",
-               "server": "monserveur.com", // nom du serveur dans le cas d'une base de type SQL Server ou PostgreSQL, default (localhost)
-               "host": "monserveur.com", // nom du serveur dans le cas d'une base de type MongoDB, default (localhost)
-               "port": 9000, // port du serveur, default (port par défaut du type de base)
+               "server": "monserveur.com", // nom du serveur dans le cas d'une base de type SQL Server ou PostgreSQL, par défaut "localhost"
+               "host": "monserveur.com", // nom du serveur dans le cas d'une base de type MongoDB, par défault "localhost"
+               "port": 9000, // port du serveur, par défaut le port du type de base est prise
                "verbose": true, // Activer le log du serveur
                "prefix": "xxx" // Dans le cas multiTenant isolated (préfixé les différentes bases)
           }
