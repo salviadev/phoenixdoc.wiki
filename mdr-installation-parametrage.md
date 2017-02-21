@@ -55,7 +55,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
     "namespaces": {
         "$admin": {
             "storage": {
-                "type": "mongodb", // Type de base MongoDB
+                "type": "mongodb", // Type de base MongoDB, On peut stocké sur disque aussi ("disk")
                 "connect": {
                     "database": "modelsdb", // Nom de base
                     "user": "modeluser", // Login de l'utilisateur
@@ -96,11 +96,11 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
                "database": "banquedb",
                "user": "salvia",
                "password": "salvia",
-               "server": "http://monserveur.com", // nom du serveur dans le cas d'une base de type SQL Server ou PostgreSQL, default (localhost)
-               "host": "http://monserveur.com", // nom du serveur dans le cas d'une base de type MongoDB, default (localhost)
+               "server": "monserveur.com", // nom du serveur dans le cas d'une base de type SQL Server ou PostgreSQL, default (localhost)
+               "host": "monserveur.com", // nom du serveur dans le cas d'une base de type MongoDB, default (localhost)
                "port": 9000, // port du serveur, default (port par défaut du type de base)
                "verbose": true, // Activer le log du serveur
-               "prefix": "xxx" // Dans le cas multiTenant isolated
+               "prefix": "xxx" // Dans le cas multiTenant isolated (préfixé les différentes bases)
           }
     }
 }
