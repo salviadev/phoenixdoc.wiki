@@ -38,7 +38,7 @@ Les rôles :
 
 ## 1. Installation du MDR
 
-Pour installer le MDR, on récupère d'abord le source par un répertoire partagé : [\\serpsalmilfile1\RDPRODUITS\Phenix\Livraison\SERVICES\MDR](). Puis, on décompresse la version choisie représentant le source. Puis, on se positionne dans le répertoire de source et on lance la commande suivante pour installer les dépendances : 
+Pour installer le MDR, on récupère d'abord le source par un répertoire partagé : [\\serpsalmilfile1\RDPRODUITS\Phenix\Livraison\SERVICES\MDR](file://serpsalmilfile1/RDPRODUITS/Phenix/Livraison/SERVICES/MDR). Puis, on décompresse la version choisie représentant le source. Puis, on se positionne dans le répertoire de source et on lance la commande suivante pour installer les dépendances : 
 ```
 npm install
 // En ligne de commandes
@@ -47,7 +47,7 @@ npm install
 ## 2. Paramétrage
 Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au format json nommé `config` à modifier. Dans ce fichier, on y configure le port de connexion du MDR et les bases de données des namespaces. 
 
-```
+```javascript
 {
     "http": {
         "port": 7000
@@ -55,18 +55,18 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
     "namespaces": {
         "$admin": {
             "storage": {
-                "type": "mongodb",
+                "type": "mongodb", // Type de base MongoDB
                 "connect": {
-                    "database": "modelsdb",
-                    "user": "modeluser",
-                    "password": "modeluser"
+                    "database": "modelsdb", // Nom de base
+                    "user": "modeluser", // Login de l'utilisateur
+                    "password": "modeluser" // Mot de passe de l'utilisateur
                 }
             }
         },
         "banque": {
-            "multiTenant": "shared",
+            "multiTenant": "shared", // Base de données de type multi-tenants
             "storage": {
-                "type": "mssql",
+                "type": "mssql", // Base Microsoft SQL Server
                 "connect": {
                     "database": "banquedb",
                     "user": "salvia",
@@ -81,18 +81,8 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 // Exemple de fichier de config.json
 ```
 
-* Le namespace `$admin` est un namespace particulié où on paramètre le stockage de modèles (schémas) de tous les namespaces. On y paramètre la base de stockage de modèles :
-     * type (mongodb) : type de base MongoDB,
-     * database (modelsdb): nom de base,
-     * user (modeluser) : login de l'utilisateur,
-     * password (modeluser) : mot de passe de l'utilisateur
-
+* Le namespace `$admin` est un namespace particulié où on paramètre le stockage de modèles (schémas) de tous les namespaces. On y paramètre la base de stockage de modèles.
 * Ensuite, vient le paramétrage des namespaces ordinaires.
-     * multiTenant (shared) : base de données de type multi-tenants,
-     * type (mssql) : type de base Microsoft SQL Server,
-     * database (banquedb): nom de base,
-     * user (salvia) : login de l'utilisateur,
-     * password (salvia) : mot de passe de l'utilisateur.
 
 ##### Autres possibilités sur la configuration de données d'une namespace 
 
