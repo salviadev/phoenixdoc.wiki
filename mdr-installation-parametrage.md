@@ -38,11 +38,8 @@ Les rôles :
 
 ## 1. Installation du MDR
 
-Pour installer le MDR, on récupère d'abord le source par un répertoire partagé : [\\serpsalmilfile1\RDPRODUITS\Phenix\Livraison\SERVICES\MDR](\\serpsalmilfile1\RDPRODUITS\Phenix\Livraison\SERVICES\MDR). Puis, on décompresse la version choisie représentant le source. Puis, on se positionne dans le répertoire de source et on lance la commande suivante pour installer les dépendances : 
-```
-npm install
-// En ligne de commandes
-```
+Pour installer le MDR, on récupère d'abord le source par un répertoire partagé : [\\serpsalmilfile1\RDPRODUITS\Phenix\Livraison\SERVICES\MDR](\\serpsalmilfile1\RDPRODUITS\Phenix\Livraison\SERVICES\MDR). Puis, on décompresse la version choisie représentant le source.
+
 
 ## 2. Paramétrage
 Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au format json nommé `config` à modifier. Dans ce fichier, on y configure le port de connexion du MDR et les bases de données des namespaces. 
