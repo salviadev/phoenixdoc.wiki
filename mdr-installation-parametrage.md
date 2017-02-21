@@ -132,9 +132,9 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 
 ## 3. Démarrage du serveur MDR
 
-Pour démarrer un serveur MDR, on reste positionner dans la racine du MDR dans une invite de commandes et on lance la commande `node server`.
+Pour démarrer un serveur MDR, dans le cas de IIS, il n'y a rien à faire sinon on reste positionner dans la racine du MDR dans une invite de commandes et on lance la commande `node server`.
 
-Si tout se passe bien, on aura le message `MDR server started at port 7000`
+Avec `node server` si tout se passe bien, on aura le message `MDR server started at port 7000`
 
 *******
 [Back to MDR](./MDR)
