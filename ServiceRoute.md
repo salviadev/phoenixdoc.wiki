@@ -104,7 +104,7 @@ app.listen(port, function () {
 
 * Dans une path, on peut avoir des variables (`{entity}`). Attention ! à l'utilisation de mot clé de pattern d'expression régulière (ex : $). La solution est de faire précédé le mot clé par deux backslash (une pour le mot clé et une autre pour le deuxième backslash car le format json considère un backslash comme mot clé).
 
-* Un contrôleur : c'est soit une chaîne correspondant à un contrôleur de type classe (`controller: "User"`), soit un objet correspondant à une ou plusieurs contrôleurs de type méthode ou fonction (`controller: { "put": "Classe/methode", "delete": "fonction" }`) accompagnés de leur méthode (GET, POST, PUT, PATCH, DELETE).
+* Un contrôleur : il peut être une classe, une ou plusieurs méthodes ou une ou plusieurs fonctions. Un contrôleur défini comme une chaîne correspondant à un contrôleur de type classe (`controller: "User"`), soit un objet correspondant à une ou plusieurs contrôleurs de type méthode ou fonction (`controller: { "put": "Classe/methode", "delete": "fonction" }`) accompagnés de leur méthode (GET, POST, PUT, PATCH, DELETE). Donc,
 
 * Un file : un fichier (`file: "filename"`) ou plusieurs fichiers (`file: ["filename1", "filename2"]`) dans le cas de fonctions séparées dans différents fichiers. Dans le cas d'un contrôleur de type class où file n'est pas défini, le nom du contrôleur sera considéré (`controller: "User"` => `file: "User"`). 
 
