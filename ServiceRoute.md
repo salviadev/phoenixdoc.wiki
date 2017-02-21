@@ -31,7 +31,7 @@ Puis l'installer avec la commande `npm install`
 ### 1. Importer et l'utiliser dans son services web (`server.js`)
 L'interface de service route propose deux methodes :
 * init(app, config) : c'est la méthode par défaut à utiliser pour faire fonctionner le service route dans son projet. Il vérifie (fichiers, controllers, models, doc swagger), crée les routes, génère la doc swagger et fournit l'interface intégrée. Il attend un objet supportant les verbes http (get, post, put, patch, delete) et la configuration (routes, ...).
-* test(config, opts?) : Cette méthode sert juste à la vérification (fichiers, contrôleurs, modèles, doc swagger). Il pourrait être utilisé notamment à la compilation. Mais cette partie est déjà fait par la méthode init. Il attend la configuration (routes, ...) et des options (baseDir => default cwd()).
+* test(config, opts?) : Cette méthode sert juste à la vérification (fichiers, contrôleurs, modèles, doc swagger). Il pourrait être utilisé notamment à la compilation. Mais cette partie est intégrée par la méthode init. Il attend la configuration (routes, ...) et des options (baseDir => default cwd()).
 
 
 `server.js`
@@ -78,11 +78,13 @@ app.listen(port, function () {
             {
                 "path": "/odata/User",
                 "controller": "User", // Contrôleur de Class
+                "model": "User", // Model
                 "file": "user_ctr" // Si file du contrôleur pas défini, file = User.js
             },
             {
                 "path": "/api/{entity}", // {} permet de déclarer une variable dans le path
-                "controller": "Entity"
+                "controller": "Entity",
+                "model": "Entity" // Model
             },
             {
                 "path": "/api/fichier/\\$rename",
@@ -92,23 +94,22 @@ app.listen(port, function () {
                 },
                 "file": ["renameGET", "renamePOST"] // Dans le cas où les contrôleurs sont séparés
             }
-        ],
-        "models": ["User"] // Réutilisation de modèles existants
+        ]
     },
     ...
 }
 
 ```
 
-* Une route est composé d'une uri (`path`), d'un contrôleur (`controller`) et d'un ou plusieurs fichiers de contrôleurs (`file`). 
+* Une route est composé d'une uri (`path`), d'un contrôleur (`controller`) et d'un ou plusieurs fichiers de contrôleurs (`file`). Éventuellement, d'un model (``model`) 
 
 * Dans une path, on peut avoir des variables (`{entity}`). Attention ! à l'utilisation de mot clé de pattern d'expression régulière (ex : $). La solution est de faire précédé le mot clé par deux backslash (une pour le mot clé et une autre pour le deuxième backslash car le format json considère un backslash comme mot clé).
 
 * Un contrôleur : c'est soit une class (`controller: "User"`) ou soit une ou plusieurs fonctions accompagnées de leur méthode (GET, POST, PUT, PATCH, DELETE).
 
-* Un file : un fichier (`file: "filename"`) ou plusieurs fichiers (`file: ["filename1", "filename2"]`) dans le cas de fonctions séparées dans différents fichiers. Dans le cas d'un contrôleur de type class où file n'est pas défini, son nom sera considéré (`controller: "User"` => `file: "User"`). 
+* Un file : un fichier (`file: "filename"`) ou plusieurs fichiers (`file: ["filename1", "filename2"]`) dans le cas de fonctions séparées dans différents fichiers. Dans le cas d'un contrôleur de type class où file n'est pas défini, le nom du contrôleur sera considéré (`controller: "User"` => `file: "User"`). 
 
-* Un tableau de modèles (`models: ["User"]`) correspondant aux noms de fichiers modèle.
+* Un model: nom d'un model (`model: "ModelName"`). Ce dernier correspond aussi au nom du fichier de modèle dans le cas de la réutilisation d'un model existant se trouvant dans le répertoire indiqué dans `modelsBaseDir`. Ce Model sert à la documentation et correspond au type de retour ou de body d'une requête : dans le cas d'une requête GET (model de la réponse) et dans le cas d'une requête POST, PUT ou PATCH (model du body).
 
 * Si `"controllersBaseDir": "controllers"` et/ou `"modelsBaseDir": "models"` ne sont pas définis les chemins de fichier seront relatives à la racine.
 
