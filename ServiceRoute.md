@@ -70,7 +70,7 @@ app.listen(port, function () {
             {
                 "path": "/api/export", // Uri
                 "controller": { // contrôleur de Fonctions
-                    "get": "exportGET", // Méthode (get) et fonction (exportGET)
+                    "get": "exportGET", // "get" (Méthode http) et "exportGET" (fonction)
                     "post": "exportPOST"
                 },
                 "file": ["exportGET", "exportPOST"] // Contrôleurs séparés dans deux fichiers différents 
@@ -89,7 +89,7 @@ app.listen(port, function () {
             {
                 "path": "/api/fichier/\\$rename",
                 "controller": {
-                    "put": "Fichier/rename"
+                    "put": "Fichier/rename" // "put" (méthode http), "Fichier" (classe) et "rename" (méthode de la classe "Fichier")
                 },
                 "file": "fichier_controller" // Fichier où est défini la classe Fichier
             }
