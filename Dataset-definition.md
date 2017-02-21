@@ -61,6 +61,24 @@ Example  for "odata" datasets:
     }
 }
 ```
+* ``$filter`` - Odata filter 
+
+Operator ``in``: 
+
+```json
+{
+    "$op": "in",
+    "$left": "id",
+    "$children": [
+         { "type": "string", "value": "1" },
+         { "type": "string", "value": "2" }
+    ]
+}
+```
+
+
+
+
 * ``$search`` Search settings for some (mgdis) odata providers. Otherwise we use params.$search
 
 ```javascript
