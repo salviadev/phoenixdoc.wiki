@@ -113,7 +113,7 @@ app.listen(port, function () {
 * Si `"controllersBaseDir": "controllers"` et/ou `"modelsBaseDir": "models"` ne sont pas définis, c'est la racine qui est considérée.
 
 ### 3. Contrôleur
-Pour un contrôleur, il faut à la fois son implémentation et sa documentation. La documentation est possible dans le même fichier `ts` (ou `js`) que le contrôleur ou dans un fichier `yaml` (fichier d'extension .yml).
+Pour un contrôleur, il faut à la fois son implémentation et sa documentation. La documentation est possible dans le même fichier `ts` (ou `js`) que le contrôleur ou dans un fichier `yaml` (fichier d'extension .yml). La documentation se base sur la spécification swagger version 2.0.
 
 
 * **Contrôleur de type fonction :**
@@ -170,10 +170,14 @@ paths:
 
 ```
 ** Remarques : **
-* `operationId` : est une chaine representant le nom de la fonction
+* `operationId` : est une chaîne représentant le nom de la fonction
 
 
-* Contrôleur de type class (`operationId` = `NomClass/NomMethode`) :
+* **Contrôleur de type classe ou de type méthode :**
+
+On peut documenter une fonction avec le format de représentation `yaml`. Soit directement dans le code (ts ou js) ou soit dans un fichier yaml. 
+
+Exemple : code et documentation d'un contrôleur de type fonction
 
 ```javascript
 
@@ -399,6 +403,9 @@ export {User}
 */
 
 ```
+
+** Remarques : **
+* `operationId` : est une chaîne représentant `"{ClassName}/{MethodName}"`
 
 **Attention ! `operationId` est obligatoire dans la documentation sauf dans le cas de la documentation par annotation**
 
