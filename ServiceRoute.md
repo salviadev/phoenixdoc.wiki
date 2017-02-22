@@ -401,8 +401,9 @@ export {User}
 
 ```
 
-** Remarques : **
+**Remarques :**
 * `operationId` : est obligatoire dans la documentation sauf dans le cas de la documentation par annotation. C'est une chaîne représentant : 
+
 ** cas fonction : le nom de la fonction
 ** cas méthode  : {ClassName}/{MethodName}
 
