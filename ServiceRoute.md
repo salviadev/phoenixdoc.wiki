@@ -117,8 +117,7 @@ Pour un contrôleur, il faut à la fois son implémentation et sa documentation.
 
 
 * **Contrôleur de type fonction :**
-
-On peut documenter une fonction avec le format de représentation `yaml`. Soit directement dans le code (ts ou js) ou soit dans un fichier yaml. 
+Les paramètres de la signature d'une fonction correspondent successivement l'objet de la requête, l'objet de la réponse et la configuration de la route (functionName(req: any, res: any, route: any)). Une fonction est documentée avec le format de représentation `yaml`. Soit directement dans le code (ts ou js) en commentaire ou soit dans un fichier yaml. 
 
 Exemple : code et documentation d'un contrôleur de type fonction
 
@@ -171,10 +170,15 @@ paths:
 ```
 
 * **Contrôleur de type classe ou de type méthode :**
+Un contrôleur de type classe ou de type méthode respecte la même forme. Une classe avec une ou plusieurs méthodes documentées. En effet, bien qu'un contrôleur de type classe est une classe avec des méthodes, un contrôleur de type méthode doit aussi se trouver dans une classe.
 
-On peut documenter une fonction avec le format de représentation `yaml`. Soit directement dans le code (ts ou js) ou soit dans un fichier yaml. 
+Il y a une différence de fond qui réside seulement aux noms donnés aux méthodes d'une classe. 
+   * contrôleur de type classe : Les noms des méthodes dans la classe doivent correspondre aux noms suivants "get", "getOne", "post", "put", "patch", "delete", "getProperty",  "postProperty" ou "putProperty". Une méthode qui ne respecte pas ces noms n'est pas prise en compte.
+   * contrôleur de type méthode : aucune limite de nom sauf celles du langage.
 
-Exemple : code et documentation d'un contrôleur de type fonction
+La documentation est fait au niveau méthode. Chaque méthode doit être documentée car, en pratique, elle constitue un contrôleur d'une route (`get => Entity/getOne` ou `post => Fichier/rename`). La documentation peut être fait par le format de représentation `yaml` ou par annotation. Comme les fonctions, la documentation par `yaml` peut être faite directement dans le code ou dans un fichier yaml. La documentation par annotation est faite directement dans le code.
+
+Exemple : code et documentation par yaml d'un contrôleur de type class
 
 ```javascript
 
