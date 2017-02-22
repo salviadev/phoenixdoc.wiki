@@ -123,7 +123,6 @@ On peut documenter une fonction avec le format de représentation `yaml`. Soit d
 Exemple : code et documentation d'un contrôleur de type fonction
 
 ```javascript
-
 /**
 * @swagger
 * operationId: exportGET
@@ -136,7 +135,9 @@ export function exportGET(req: any, res: any, route?: any){
        res.setHeader('Content-Type', 'application/json');
        res.end('{"x": 2, "y": 5}');
 }
+```
 
+```javascript
 /**
 * @swagger
 * operationId: exportPOST
@@ -149,7 +150,6 @@ export function exportPOST(req: any, res: any, route?: any){
        res.setHeader('Content-Type', 'application/json');
        res.end('{"x": 2, "y": 5}');
 }
-
 ```
 
 ou
