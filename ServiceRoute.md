@@ -113,11 +113,12 @@ app.listen(port, function () {
 * Si `"controllersBaseDir": "controllers"` et/ou `"modelsBaseDir": "models"` ne sont pas définis, c'est la racine qui est considérée.
 
 ### 3. Contrôleur
-Pour un contrôleur, il faut à la fois son implémentation et sa documentation. La documentation est possible dans le même fichier `ts` (ou `js`) que le contrôleur ou dans un fichier `yaml` (fichier d'extension .yml). La documentation se base sur la spécification swagger version 2.0.
+Pour un contrôleur, il faut à la fois son implémentation et sa documentation. La documentation est possible dans le même fichier `ts` (ou `js`) que le contrôleur ou dans un fichier `yaml` (fichier d'extension .yml). La documentation se base sur la spécification swagger version 2.0 avec deux formats de représentation ("yaml" ou "json").
 
 
 #### a. Contrôleur de type fonction : 
-Les paramètres de la signature d'une fonction correspondent successivement l'objet de la requête, l'objet de la réponse et la configuration de la route (functionName(req: any, res: any, route: any)). Une fonction est documentée avec le format de représentation `yaml`. Soit directement dans le code (ts ou js) en commentaire ou soit dans un fichier yaml. 
+Les paramètres de la signature d'une fonction correspondent successivement l'objet de la requête, l'objet de la réponse et la configuration de la route (functionName(req: any, res: any, route: any)). Une fonction est documentée avec le format de représentation `yaml`. Soit directement dans le code (ts ou js) en commentaire ou soit dans un fichier yaml. `operationId` est une chaîne représentant le nom de la fonction et il est `obligatoire` de le préciser.
+
 
 Exemple : code et documentation d'un contrôleur de type fonction
 
@@ -176,10 +177,11 @@ Il y a une différence de fond qui réside seulement aux noms donnés aux métho
    * contrôleur de type classe : Les noms des méthodes dans la classe doivent correspondre aux noms suivants "get", "getOne", "post", "put", "patch", "delete", "getProperty",  "postProperty" ou "putProperty". Une méthode qui ne respecte pas ces noms n'est pas prise en compte.
    * contrôleur de type méthode : aucune limite de nom sauf celles du langage.
 
-La documentation est fait au niveau méthode. Chaque méthode doit être documentée car, en pratique, elle constitue un contrôleur d'une route (`get => Entity/getOne` ou `post => Fichier/rename`). La documentation peut être fait par le format de représentation `yaml` ou par annotation. Comme les fonctions, la documentation par `yaml` peut être faite directement dans le code ou dans un fichier yaml. La documentation par annotation est faite directement dans le code.
+La documentation est fait au niveau méthode. Chaque méthode doit être documentée car, en pratique, elle constitue un contrôleur d'une route (`get => Entity/getOne` ou `post => Fichier/rename`). La documentation peut être fait par le format de représentation `yaml` ou par annotation (représentation json). Comme les fonctions, la documentation par `yaml` peut être faite directement dans le code ou dans un fichier yaml. La documentation par annotation est faite directement dans le code.
+
 
 **Exemple 1 :**
-Code et documentation par yaml d'un contrôleur de type class. Une méthode doit avoir les mêmes paramètres que sa documentation et du même ordre.
+Code et documentation par yaml d'un contrôleur de type class. Une méthode doit avoir les mêmes paramètres que sa documentation et du même ordre. `operationId` est une chaîne représentant {ClassName}/{MethodName} et il est obligatoire de le préciser.
 
 ```javascript
 export class User {
@@ -384,17 +386,74 @@ export class User {
 ```
 
 **Exemple 2 :**
-Code et documentation par annotation des contrôleurs de type méthode.
+Code et documentation par annotation des contrôleurs de type méthode. Il y a trois éléments d'annotation à importer du module `ServiceRoute` : c (annotation d'une classe), p (annotation d'une propriété) et m (annotation d'une méthode).
 
 ```javascript
+import {c, p, m} from 'ServiceRoute'
 
+@c
+export class Adres {
+    @p rue: string;
+    @p codePostal: number;
+}
+
+@c
+export class Utilisateur {
+    @p 
+    username: string;
+    @p({format: "password"}) 
+    password: string;
+    @p 
+    address: Adres;
+}
+
+export class Fichier {
+    private context: any;
+
+    @m({
+        summary: "post file"
+        description: "Crée un fichier"
+    })
+    public create(filname: string){
+        /* crée juste un fichier */
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end(`{}`);
+    }
+
+    @m
+    public append(filename: string, data: Utilisateur){
+        /* ajout de données dans un fichier */
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end("{}");
+    }
+
+    @m({
+        summary: "rename file"
+        description: "Renomme un fichier",
+        parameters: [
+            {name: "oldName", description: "Ancien nom", required: true},
+            {name: "newName", description: "Nouveau nom", required: true}
+        ]
+    })
+    public rename(oldName: string,  newName: string) {
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end(`{get rename ${oldName} => ${newName}}`);
+    }
+
+    @m
+    public delete(filename: string){
+        /* supprime un fichier */
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end("redirect");
+    }
+}
 ```
 
 **Remarques :**
+* documentation par annotation génère : 
+    * l'`operationId`
+    * paramètres ([{name: "paramName", in: "query", type: "xxx"}, {}]). On peut les modifier voir l'exemple
 
-* `operationId` : est obligatoire dans la documentation sauf dans le cas de la documentation par annotation. C'est une chaîne représentant : 
-   * cas fonction : le nom de la fonction
-   * cas méthode  : {ClassName}/{MethodName}
 
 ### 4 Modèle
 
