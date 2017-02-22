@@ -73,13 +73,13 @@ app.listen(port, function () {
                     "get": "exportGET", // "get" (Méthode http) et "exportGET" (fonction)
                     "post": "exportPOST"
                 },
-                "file": ["exportGET", "exportPOST"] // Contrôleurs séparés dans deux fichiers différents 
+                "file": ["exportGetFile", "exportPostFile"] // Contrôleurs séparés dans deux fichiers différents 
             },
             {
                 "path": "/odata/User",
                 "controller": "User", // Contrôleur de Class
                 "model": "User", // Model
-                "file": "user_ctr" // Si file du contrôleur pas défini, file = User.js
+                "file": "userFile" // Si file du contrôleur pas défini, file = User.js
             },
             {
                 "path": "/api/{entity}", // {} permet de déclarer une variable dans le path
@@ -91,7 +91,7 @@ app.listen(port, function () {
                 "controller": {
                     "put": "Fichier/rename" // "put" (méthode http), "Fichier" (classe) et "rename" (méthode de la classe "Fichier")
                 },
-                "file": "fichier_controller" // Fichier où est défini la classe Fichier
+                "file": "fichierFile" // Fichier où est défini la classe Fichier
             }
         ]
     },
@@ -117,7 +117,7 @@ Pour un contrôleur, il faut à la fois son implémentation et sa documentation.
 
 Exemples :
 
-* Contrôleur de type fonction (`operationId` = `NomContrôle`) :
+######* Contrôleur de type fonction (`operationId` = `NomContrôle`) :
 ```javascript
 
 /**
