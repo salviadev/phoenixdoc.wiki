@@ -173,7 +173,7 @@ paths:
 ```
 
 #### b. Contrôleur de type classe ou de type méthode :
-Un contrôleur de type classe ou de type méthode respecte la même forme. Une classe avec une ou plusieurs méthodes documentées. En effet, bien qu'un contrôleur de type classe est une classe avec des méthodes, un contrôleur de type méthode doit aussi se trouver dans une classe.
+Un contrôleur de type classe ou de type méthode respecte la même forme. Une classe avec une ou plusieurs méthodes documentées. En effet, comme une méthode d'un contrôleur de type classe, un contrôleur de type méthode doit aussi se trouver dans une classe.
 
 Il y a une différence de fond qui réside seulement aux noms donnés aux méthodes d'une classe. 
    * contrôleur de type classe : Les noms des méthodes dans la classe doivent correspondre aux noms suivants "get", "getOne", "post", "put", "patch", "delete", "getProperty",  "postProperty" ou "putProperty". Une méthode qui ne respecte pas ces noms n'est pas prise en compte.
