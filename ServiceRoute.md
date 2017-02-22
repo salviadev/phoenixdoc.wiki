@@ -116,7 +116,7 @@ app.listen(port, function () {
 Pour un contrôleur, il faut à la fois son implémentation et sa documentation. La documentation est possible dans le même fichier `ts` (ou `js`) que le contrôleur ou dans un fichier `yaml` (fichier d'extension .yml). La documentation se base sur la spécification swagger version 2.0.
 
 
-##### A. Contrôleur de type fonction : 
+#### A. Contrôleur de type fonction : 
 Les paramètres de la signature d'une fonction correspondent successivement l'objet de la requête, l'objet de la réponse et la configuration de la route (functionName(req: any, res: any, route: any)). Une fonction est documentée avec le format de représentation `yaml`. Soit directement dans le code (ts ou js) en commentaire ou soit dans un fichier yaml. 
 
 Exemple : code et documentation d'un contrôleur de type fonction
@@ -169,7 +169,7 @@ paths:
 
 ```
 
-##### A. Contrôleur de type classe ou de type méthode :
+#### B. Contrôleur de type classe ou de type méthode :
 Un contrôleur de type classe ou de type méthode respecte la même forme. Une classe avec une ou plusieurs méthodes documentées. En effet, bien qu'un contrôleur de type classe est une classe avec des méthodes, un contrôleur de type méthode doit aussi se trouver dans une classe.
 
 Il y a une différence de fond qui réside seulement aux noms donnés aux méthodes d'une classe. 
