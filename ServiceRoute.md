@@ -458,6 +458,7 @@ export class Fichier {
     * l'`operationId`
     * paramètres ([{name: "paramName", in: "query", type: "xxx"}, {}]). On peut les modifier voir l'exemple
 * propriété `context` dans une classe est la propriété par la quelle le module "ServiceRoute" communique avec un objet de la classe. Le module injecte le contexte de la requête qui est un objet : 
+
     ```javascript
     context = {
         req: any, // l'objet requête générée par express
@@ -469,10 +470,10 @@ export class Fichier {
 
 ### 4 Modèle
 
-#### a. Un modèle peut être défini dans le même fichier que le contrôleur comme dans l'exemple précédant :
+#### a. Un model peut être défini avec le format de représentation `yaml` :
+* Dans le code javascript : 
 
 ```javascript 
-
 ...
 /**
 * @swagger
@@ -486,10 +487,23 @@ export class Fichier {
 *         type: String    
 */
 ...
+```
+* Dans un fichier yaml
 
+```yaml
+...
+definitions:
+   User:
+     type: object
+     properties:
+       username:
+         type: String
+       password:
+         type: String    
+...
 ```
 
-#### b. Il peut être réutilisé à partir de schéma de modèle
+#### b. Un model peut être réutilisé à partir d'un schéma
 
 ```javascript
 
@@ -514,6 +528,26 @@ export class Fichier {
     }
 }
 
+```
+
+#### c. Un model peut être défini par annotation
+
+```javascript
+@c
+export class Adres {
+    @p rue: string;
+    @p codePostal: number;
+}
+
+@c
+export class Utilisateur {
+    @p 
+    username: string;
+    @p({format: "password"}) 
+    password: string;
+    @p 
+    address: Adres;
+}
 ```
 
 ### 5. Résultat produit
