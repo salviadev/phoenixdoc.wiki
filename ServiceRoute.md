@@ -415,7 +415,7 @@ export class Fichier {
     private context: any;
 
     @m({
-        summary: "post file"
+        summary: "post file",
         description: "Crée un fichier"
     })
     public create(filname: string){
@@ -432,7 +432,7 @@ export class Fichier {
     }
 
     @m({
-        summary: "rename file"
+        summary: "rename file",
         description: "Renomme un fichier",
         parameters: [
             {name: "oldName", description: "Ancien nom", required: true},
