@@ -554,15 +554,17 @@ export class Utilisateur {
 
 #### a. Contrôleur
 
+* Route créé pour un contrôleur de type fonction
+
 ```javascript
-// Route créé pour un contrôleur de type fonction
 app.get('/api/export', (req, res) => {  
     exportGET(req, res, route) 
 });
 ```
 
+* Route créé pour un contrôleur de type méthode
+
 ```javascript
-// Route créé pour un contrôleur de type méthode
 app.post('/api/fichier/\$rename', (req, res) => { 
    let ctr = new Fichier(); 
    ctr.context = {req: req, res: res, config: route};
@@ -570,8 +572,9 @@ app.post('/api/fichier/\$rename', (req, res) => {
 });
 ```
 
+* Routes créés pour un contrôleur de type classe
+
 ```javascript
-// Routes créés pour un contrôleur de type classe
 app.post('/odata/User', (req, res) => { 
    let ctr = new User(); 
    ctr.context = {req: req, res: res, config: route};
