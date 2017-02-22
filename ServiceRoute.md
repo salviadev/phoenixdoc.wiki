@@ -457,6 +457,14 @@ export class Fichier {
 * documentation par annotation génère : 
     * l'`operationId`
     * paramètres ([{name: "paramName", in: "query", type: "xxx"}, {}]). On peut les modifier voir l'exemple
+* propriété `context` dans une classe est la propriété par la quelle le module "ServiceRoute" communique avec un objet de la classe. Le module injecte le contexte de la requête qui est un objet : 
+    ```javascript
+    context = {
+        req: any, // l'objet requête générée par express
+        res: any, // l'objet réponse générée par express
+        config: any // configuration de la route 
+    }
+    ```
 
 
 ### 4 Modèle
