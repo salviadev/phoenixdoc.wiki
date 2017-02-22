@@ -178,32 +178,22 @@ Il y a une différence de fond qui réside seulement aux noms donnés aux métho
 
 La documentation est fait au niveau méthode. Chaque méthode doit être documentée car, en pratique, elle constitue un contrôleur d'une route (`get => Entity/getOne` ou `post => Fichier/rename`). La documentation peut être fait par le format de représentation `yaml` ou par annotation. Comme les fonctions, la documentation par `yaml` peut être faite directement dans le code ou dans un fichier yaml. La documentation par annotation est faite directement dans le code.
 
-Exemple : code et documentation par yaml d'un contrôleur de type class
+**Exemple 1 :**
+Code et documentation par yaml d'un contrôleur de type class. Une méthode doit avoir les mêmes paramètres que sa documentation et du même ordre.
 
 ```javascript
-
-class User {
-    private _config: any;
-    constructor(config?){
-        let that = this;
-        that._config = config || {};
-    }
+export class User {
+    private context: any;
 
     /**
     * @swagger
     * operationId: User/get
     * summary: get users
     * description: retourne users
-    * responses :
-    *   200:
-    *      schema:
-    *          type: array
-    *          items:
-    *             $ref: "#/definitions/User"
     */
-    public get(req: any, res: any, route?: any){
-        res.setHeader('Content-Type', 'application/json');
-        res.end('{"data": "get all users"}');
+    public get(){
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end('{"data": "get all users"}');
     }
 
     /**
@@ -211,10 +201,6 @@ class User {
     * operationId: User/getOne
     * summary: get user
     * description: returne user
-    * responses :
-    *   200:
-    *      schema:
-    *          $ref: '#/definitions/User'
     * parameters:
     *    - name: key
     *      description: primaryKey
@@ -222,9 +208,9 @@ class User {
     *      required: true
     *      type: string
     */
-    public getOne(req: any, res: any, route?: any){
-        res.setHeader('Content-Type', 'application/json');
-        res.end('{"data": "get one user"}');
+    public getOne(key: string){
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end('{"data": "get user"}');
     }
 
     /**
@@ -237,12 +223,10 @@ class User {
     *      description: Corps de la requette
     *      in: body
     *      required: true
-    *      schema:
-    *        $ref: '#/definitions/User'
     */
-    public post(req: any, res: any, route?: any) {
-        res.setHeader('Content-Type', 'application/json');
-        res.end('{"data": "post user"}');
+    public post(body: Object) {
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end('{"data": "post user"}');
     }
 
     /**
@@ -260,12 +244,10 @@ class User {
     *      description: Corps de la requette
     *      in: body
     *      required: true
-    *      schema:
-    *        $ref: '#/definitions/User'
     */
-    public put(req: any, res: any, route?: any){
-        res.setHeader('Content-Type', 'application/json');
-        res.end('{"data": "put user"}');
+    public put(key: string, body: Object){
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end('{"data": "put user"}');
     }
 
     /**
@@ -283,12 +265,10 @@ class User {
     *      description: Corps de la requette
     *      in: body
     *      required: true
-    *      schema:
-    *        $ref: '#/definitions/User'
     */
-    public patch(req: any, res: any, route?: any){
-        res.setHeader('Content-Type', 'application/json');
-        res.end('{"data": "patch user"}');
+    public patch(key: string, body: Object){
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end('{"data": "patch user"}');
     }
 
     /**
@@ -303,9 +283,9 @@ class User {
     *      required: true
     *      type: string
     */
-    public delete(req: any, res: any, route?: any){
-        res.setHeader('Content-Type', 'application/json');
-        res.end('{"data": "delete user"}');
+    public delete(key: string){
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end('{"data": "delete user"}');
     }
 
     /**
@@ -329,9 +309,9 @@ class User {
     *      required: true
     *      type: string
     */
-    public getProperty(req: any, res: any, route?: any){
-        res.setHeader('Content-Type', 'application/json');
-        res.end('{"data": "get property of user"}');
+    public getProperty(key: string, property: string){
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end('{"data": "get property of user"}');
     }
 
     /**
@@ -356,9 +336,9 @@ class User {
     *      required: true
     *      type: string
     */
-    public postProperty(req: any, res: any, route?: any){
-        res.setHeader('Content-Type', 'application/json');
-        res.end('{"data": "post property of user"}');
+    public postProperty(key: string, property: string, body: string){
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end('{"data": "post property of user"}');
     }
 
     /**
@@ -383,13 +363,12 @@ class User {
     *      required: true
     *      type: string
     */
-    public putProperty(req: any, res: any, route?: any){
-        res.setHeader('Content-Type', 'application/json');
-        res.end('{"data": "put property of user"}');
+    public putProperty(key: string, property: string, body: string){
+        this.context.res.setHeader('Content-Type', 'application/json');
+        this.context.res.end('{"data": "put property of user"}');
     }
 }
 
-export {User}
 
 /**
 * @swagger
@@ -402,6 +381,12 @@ export {User}
 *       password:
 *         type: String    
 */
+```
+
+**Exemple 2 :**
+Code et documentation par annotation des contrôleurs de type méthode.
+
+```javascript
 
 ```
 
