@@ -169,9 +169,6 @@ paths:
       - Export
 
 ```
-** Remarques : **
-* `operationId` : est une chaîne représentant le nom de la fonction
-
 
 * **Contrôleur de type classe ou de type méthode :**
 
@@ -405,9 +402,9 @@ export {User}
 ```
 
 ** Remarques : **
-* `operationId` : est une chaîne représentant `"{ClassName}/{MethodName}"`
-
-**Attention ! `operationId` est obligatoire dans la documentation sauf dans le cas de la documentation par annotation**
+* `operationId` : est obligatoire dans la documentation sauf dans le cas de la documentation par annotation. C'est une chaîne représentant : 
+** cas fonction : le nom de la fonction
+** cas méthode  : {ClassName}/{MethodName}
 
 ### 4 Modèle
 
