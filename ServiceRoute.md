@@ -552,52 +552,70 @@ export class Utilisateur {
 
 ### 5. Résultat produit
 
-#####* Controleur
+#### a. Contrôleur
 
 ```javascript
-
-// Route créé pour une fonction
-app.get('/api/export ', (req, res) => {  exportGET(req, res, route) });
-
+// Route créé pour un contrôleur de type fonction
+app.get('/api/export', (req, res) => {  
+    exportGET(req, res, route) 
+});
 ```
 
 ```javascript
-
-// Routes créés pour une class
-app.post('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.post(req, res, route); });
-app.get('/odata/User', (req, res) => { let ctr = new Ctr(config); ctr.get(req, res, route); });
-app.get('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.getOne(req, res, route); });
-app.put('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.put(req, res, route); });
-app.patch('/odata/User(:key)', (req, res) => {  let ctr = new Ctr(config); ctr.patch(req, res, route); });
-app.delete('/odata/User(:key)', (req, res) => { let ctr = new Ctr(config); ctr.delete(req, res, route); });
-app.get('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.getProperty(req, res, route); });
-app.put('/odata/User(:key)/:property', (req, res) => { let ctr = new Ctr(config); ctr.putProperty(req, res, route); });
-app.post('/odata/User(:key)/property', (req, res) => { let ctr = new Ctr(config); ctr.postProperty(req, res, route); });
-
+// Route créé pour un contrôleur de type méthode
+app.post('/api/fichier/\$rename', (req, res) => { 
+   let ctr = new Fichier(); 
+   ctr.context = {req: req, res: res, config: route};
+   ctr.post(arg1, arg2, arg3); // ordre défini par la doc
+});
 ```
 
-#####* Doc swagger
+```javascript
+// Routes créés pour un contrôleur de type classe
+app.post('/odata/User', (req, res) => { 
+   let ctr = new User(); 
+   ctr.context = {req: req, res: res, config: route};
+   ctr.post(arg1, arg2, arg3); // ordre défini par la doc
+});
+app.get('/odata/User', (req, res) => { 
+   let ctr = new User(); 
+   ctr.context = {req: req, res: res, config: route};
+   ctr.get(arg1, arg2, arg3); // ordre défini par la doc
+});
+app.get('/odata/User(:key)', (req, res) => { 
+   let ctr = new User(); 
+   ctr.context = {req: req, res: res, config: route};
+   ctr.getOne(arg1, arg2, arg3); // ordre défini par la doc
+});
+app.put('/odata/User(:key)', (req, res) => { });
+app.patch('/odata/User(:key)', (req, res) => { });
+app.delete('/odata/User(:key)', (req, res) => { });
+app.get('/odata/User(:key)/property', (req, res) => { });
+app.put('/odata/User(:key)/:property', (req, res) => { });
+app.post('/odata/User(:key)/property', (req, res) => { });
+```
+
+#### b. Interface intégré de test
+L'interface pour tester est accessible à partir de 
+
+`http://localhost:3000/swagger`
+
+#### c. Doc swagger
 La doc est accessible par :
 
 `http://localhost:3000/swagger.json` : doc complet
 
 `http://localhost:3000/swagger.json/User` : Une partie du doc (Doc par tag)
 
-#####* Interface intégré de test
-L'interface pour tester est accessible à partir de 
-
-`http://localhost:3000/swagger`
-
 # Exemple
-Un model a été fait qui servira d'exemple pour le développeur qui vont utiliser service route. L'exemple contient :
+Un model a été fait qui servira d'exemple pour le développeur. L'exemple contient :
 * Un fichier de configuration,
-* un fichier package json contenant la dépendance du module service route,
+* un fichier package json contenant la dépendance du module "ServiceRoute",
 * un fichier server.js et index.js (utilisation du module),
 * des exemples de contrôleur, un exemple de modèle et un fichier yml,
 * un fichier gulpfile.js pour la compilation.
 
 ```javascript
-
 // config.json
 
 {
@@ -615,10 +633,12 @@ Un model a été fait qui servira d'exemple pour le développeur qui vont utilis
             {
                 "path": "/odata/User",
                 "controller": "User"
+                "model": "User"
             },
             {
                 "path": "/odata/Contact",
-                "controller": "Contact"
+                "controller": "Contact",
+                "model": "Contact"
             },
             {
                 "path": "/odata/entity/\\$count",
@@ -630,8 +650,8 @@ Un model a été fait qui servira d'exemple pour le développeur qui vont utilis
             {
                 "path": "/odata/entity/rename",
                 "controller": {
-                    "get": "renameget",
-                    "post": "renamepost"
+                    "get": "Other/renameget",
+                    "post": "Other/renamepost"
                 },
                 "file": "funcs2"
             },
@@ -659,15 +679,12 @@ Un model a été fait qui servira d'exemple pour le développeur qui vont utilis
                     "get": "hello"
                 }
             }
-        ],
-        "models": ["Entite"]
+        ]
     }
 }
-
 ```
 
 ```javascript
-
 // server.ts
 
 import * as express from 'express'
@@ -736,7 +753,7 @@ Voici les commandes à partir du répertoire de base `seeds`:
 
 `node dist/server`: pour démarrer le serveur
 
-Le test constitue la vérification de l’existence de contrôleurs, des modèles (s'ils sont en double) et des fichiers référencés de contrôleur ou modèle.
+Le test constitue la vérification de l’existence de contrôleurs, de la documentation de chaque contrôleur et des modèles (s'ils sont en double).
 
 ### Test avec interface intégré
 Sur un navigateur, on peut tester les services avec l'interface intégré.
