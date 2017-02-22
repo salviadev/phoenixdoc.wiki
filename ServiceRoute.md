@@ -120,7 +120,9 @@ Pour un contrôleur, il faut à la fois son implémentation et sa documentation.
 Les paramètres de la signature d'une fonction correspondent successivement l'objet de la requête, l'objet de la réponse et la configuration de la route (functionName(req: any, res: any, route: any)). Une fonction est documentée avec le format de représentation `yaml`. Soit directement dans le code (ts ou js) en commentaire ou soit dans un fichier yaml. `operationId` est une chaîne représentant le nom de la fonction et il est `obligatoire` de le préciser.
 
 
-Exemple : code et documentation d'un contrôleur de type fonction
+**Exemple :** 
+
+code et documentation d'un contrôleur de type fonction
 
 ```javascript
 /**
@@ -181,6 +183,7 @@ La documentation est fait au niveau méthode. Chaque méthode doit être documen
 
 
 **Exemple 1 :**
+
 Code et documentation par yaml d'un contrôleur de type class. Une méthode doit avoir les mêmes paramètres que sa documentation et du même ordre. `operationId` est une chaîne représentant {ClassName}/{MethodName} et il est obligatoire de le préciser.
 
 ```javascript
@@ -386,6 +389,7 @@ export class User {
 ```
 
 **Exemple 2 :**
+
 Code et documentation par annotation des contrôleurs de type méthode. Il y a trois éléments d'annotation à importer du module `ServiceRoute` : c (annotation d'une classe), p (annotation d'une propriété) et m (annotation d'une méthode).
 
 ```javascript
@@ -457,7 +461,7 @@ export class Fichier {
 
 ### 4 Modèle
 
-** Un modèle peut être défini dans le même fichier que le contrôleur comme dans l'exemple précédant :
+#### a. Un modèle peut être défini dans le même fichier que le contrôleur comme dans l'exemple précédant :
 
 ```javascript 
 
@@ -477,7 +481,7 @@ export class Fichier {
 
 ```
 
-** Il peut être réutilisé à partir de schéma de modèle
+#### b. Il peut être réutilisé à partir de schéma de modèle
 
 ```javascript
 
