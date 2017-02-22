@@ -113,7 +113,7 @@ app.listen(port, function () {
 * Si `"controllersBaseDir": "controllers"` et/ou `"modelsBaseDir": "models"` ne sont pas définis, c'est la racine qui est considérée.
 
 ### 3. Contrôleur
-Pour un contrôleur, il faut à la fois son implémentation et sa documentation. La documentation est possible dans le même fichier `ts` (ou `js`) que le contrôleur ou dans un fichier `yaml` (fichier d'extension .yml). **Attention ! `operationId` est obligatoire**
+Pour un contrôleur, il faut à la fois son implémentation et sa documentation. La documentation est possible dans le même fichier `ts` (ou `js`) que le contrôleur ou dans un fichier `yaml` (fichier d'extension .yml).
 
 Exemples :
 
@@ -392,6 +392,8 @@ export {User}
 */
 
 ```
+
+**Attention ! `operationId` est obligatoire dans la documentation sauf dans le cas de la documentation par annotation**
 
 ### 4 Modèle
 
