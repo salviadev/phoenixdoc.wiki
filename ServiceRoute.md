@@ -116,7 +116,8 @@ app.listen(port, function () {
 Pour un contrôleur, il faut à la fois son implémentation et sa documentation. La documentation est possible dans le même fichier `ts` (ou `js`) que le contrôleur ou dans un fichier `yaml` (fichier d'extension .yml).
 
 
-* **Contrôleur de type fonction (`operationId` = `NomContrôle`) :**
+* **Contrôleur de type fonction :**
+
 On peut documenter une fonction avec le format de représentation `yaml`. Soit directement dans le code (ts ou js) ou soit dans un fichier yaml. 
 
 Exemple : code et documentation d'un contrôleur de type fonction
@@ -168,6 +169,9 @@ paths:
       - Export
 
 ```
+** Remarques : **
+* `operationId` : est une chaine representant le nom de la fonction
+
 
 * Contrôleur de type class (`operationId` = `NomClass/NomMethode`) :
 
