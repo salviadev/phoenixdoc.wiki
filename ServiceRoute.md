@@ -117,7 +117,7 @@ Pour un contrôleur, il faut à la fois son implémentation et sa documentation.
 
 Exemples :
 
-###* Contrôleur de type fonction (`operationId` = `NomContrôle`) :
+=== Contrôleur de type fonction (`operationId` = `NomContrôle`) : ===
 ```javascript
 
 /**
