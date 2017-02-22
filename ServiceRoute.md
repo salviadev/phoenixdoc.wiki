@@ -108,7 +108,7 @@ app.listen(port, function () {
 
 * Un file : un fichier (`file: "filename"`) ou plusieurs fichiers (`file: ["filename1", "filename2"]`) dans le cas de fonctions séparées dans différents fichiers. Dans le cas d'un contrôleur de type class où file n'est pas défini, le nom du contrôleur sera considéré (`controller: "User"` => `file: "User"`). 
 
-* Un model: nom d'un model (`model: "ModelName"`). Ce dernier correspond aussi au nom du fichier de modèle dans le cas de la réutilisation d'un model existant se trouvant dans le répertoire indiqué dans `modelsBaseDir`. Ce Model sert à la documentation et correspond au type de retour ou de body d'une requête : dans le cas d'une requête GET (model de la réponse) et dans le cas d'une requête POST, PUT ou PATCH (model du body).
+* Un model: nom d'un model (`model: "ModelName"`). Ce dernier correspond aussi au nom du fichier d'un model dans le cas de la réutilisation d'un model existant se trouvant dans le répertoire indiqué dans `modelsBaseDir`. Ce Model sert à la documentation et correspond au type de retour ou de body d'une requête : dans le cas d'une requête GET (model de la réponse) et dans le cas d'une requête POST, PUT ou PATCH (model du body).
 
 * Si `"controllersBaseDir": "controllers"` et/ou `"modelsBaseDir": "models"` ne sont pas définis, c'est la racine qui est considérée.
 
