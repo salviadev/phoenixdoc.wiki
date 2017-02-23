@@ -133,5 +133,10 @@ Pour démarrer un serveur MDR, dans le cas de IIS, il n'y a rien à faire sinon 
 
 Avec `node server` si tout se passe bien, on aura le message `MDR server started at port 7000`
 
+## 4. Liens utils
+
+* [Options de MSSQL](https://www.npmjs.com/package/mssql)
+* [Options de PostgreSQL](https://www.npmjs.com/package/pg)
+* [Options de MongoDB](https://www.npmjs.com/package/mongodb)
 *******
 [Back to MDR](./MDR)
