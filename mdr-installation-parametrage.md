@@ -52,7 +52,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
     "namespaces": {
         "$admin": {
             "storage": {
-                "type": "mongodb", // Type de base MongoDB, On peut stocké sur disque aussi ("disk")
+                "type": "mongodb", // Type de base MongoDB, par défaut sur disque ("disk")
                 "connect": {
                     "database": "modelsdb", // Nom de base
                     "user": "modeluser", // Login de l'utilisateur
@@ -88,7 +88,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
     "multiTenant": "shared", // ou "isolated" ou "none" (isolated => chaque tenant a sa propre base)
     "blobStorage": "disk", // Stocker les blobs sur disk. Par défaut, il sont enregistrés dans la base de données.
     "storage": {
-          "type": "mongodb", // ou "mssql" (SQL Server) ou "postgresql" (PostgreSQL)
+          "type": "mongodb", // ou "mssql" (SQL Server) ou "postgresql" (PostgreSQL). Par défaut "none"
           "connect": {
                "database": "banquedb",
                "user": "salvia",
