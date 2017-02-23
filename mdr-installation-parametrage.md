@@ -104,7 +104,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 ```
 
 **Remarques** : 
-* Dans une base multi-tenants (multiTenant à shared), pour dire qu'une table en particulier n'est pas multi-tenants, il faut rajouter, à la création du schéma, le propriété _multiTenant à "none".
+* Dans une base multi-tenants (multiTenant à shared), pour dire qu'une table en particulier n'est pas multi-tenants, il faut rajouter, à la création du schéma, le propriété multiTenant à "none".
 
 ```javascript
 {
@@ -119,7 +119,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
         "refUser": { "type": "string", "format": "code"}
     },
     "primaryKey": "numero",
-    "_multiTenant": "none"
+    "multiTenant": "none"
 }
 ```
 
