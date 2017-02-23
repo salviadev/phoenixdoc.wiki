@@ -38,7 +38,7 @@ Les rôles :
 
 ## 1. Installation du MDR
 
-Pour installer le MDR, on récupère d'abord le source par un répertoire partagé : [\\serpsalmilfile1\RDPRODUITS\Phenix\Livraison\SERVICES\MDR](). Puis, on décompresse la version choisie représentant le source.
+Pour installer le MDR, on récupère d'abord le source par un répertoire partagé : [\\\serpsalmilfile1\RDPRODUITS\Phenix\Livraison\SERVICES\MDR](). Puis, on décompresse la version choisie représentant le source.
 
 
 ## 2. Paramétrage
