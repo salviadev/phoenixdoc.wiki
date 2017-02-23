@@ -184,7 +184,7 @@ La documentation est fait au niveau méthode. Chaque méthode doit être documen
 
 **Exemple 1 :**
 
-Code et documentation par yaml d'un contrôleur de type class. Une méthode doit avoir les mêmes paramètres que sa documentation et du même ordre. `operationId` est une chaîne représentant {ClassName}/{MethodName} et il est obligatoire de le préciser.
+Code et documentation par yaml d'un contrôleur de type class. Une méthode doit avoir les mêmes paramètres et du même ordre que sa documentation. `operationId` est une chaîne représentant {ClassName}/{MethodName} et il est obligatoire de le préciser.
 
 ```javascript
 export class User {
