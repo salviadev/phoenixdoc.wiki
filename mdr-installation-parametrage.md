@@ -88,7 +88,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
     "multiTenant": "shared", // ou "isolated" ou "none" (isolated => chaque tenant a sa propre base)
     "blobStorage": "disk", // Stocker les blobs sur disk. Par défaut, il sont enregistrés dans la base de données.
     "storage": {
-          "type": "mongodb", // ou "mssql" (SQL Server) ou "postgresql" (PostgreSQL).
+          "type": "mongodb", // ou "mssql" (SQL Server) ou "postgresql" (PostgreSQL). A définir obligatoirement.
           "connect": {
                "database": "banquedb",
                "user": "salvia",
@@ -96,7 +96,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
                "host": "monserveur.com", // nom du serveur, par défaut "localhost"
                "port": 9000, // port du serveur, par défaut le port du type de base est prise
                "verbose": true, // Activer le log du serveur
-               "prefix": "xxx" // Dans le cas multiTenant isolated (préfixé les différentes bases)
+               "prefix": "xxx" // Dans le cas multiTenant isolated (préfixe des différentes bases)
           }
     }
 }
