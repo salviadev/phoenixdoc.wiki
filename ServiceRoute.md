@@ -764,7 +764,7 @@ Sur un navigateur, on peut tester les services avec l'interface intégré.
 `http://localhost:3000/swagger`
 
 
-# Liens utils
+# Liens utiles
 
 * [Spécification swagger](http://swagger.io/specification/)
 
