@@ -95,7 +95,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
                "password": "salvia",
                "host": "monserveur.com", // nom du serveur, par défaut "localhost"
                "port": 9000, // port du serveur, par défaut le port du type de base est prise
-               "verbose": true, // Activer le log du serveur
+               "verbose": true, // Activer l'affichage de log sur le console pour le développeur
                "prefix": "xxx" // Dans le cas multiTenant isolated (préfixe des différentes bases)
           }
     }
