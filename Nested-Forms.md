@@ -13,7 +13,8 @@ Use **`$ref`** and **`$refProperty`**  to link to a nested form.
 {
   // using "address-form" subform to show property "billAddress"
   "$ref": "address-form",  
-  "$refProperty": "billAddress" 
+  "$refProperty": "billAddress",
+  "$refController": "my.registered.controller"   // default undefined
 }
 ```
 
