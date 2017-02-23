@@ -68,7 +68,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
                     "database": "banquedb",
                     "user": "salvia",
                     "password": "salvia",
-                    "server": "localhost"
+                    "host": "localhost"
                 }
             }
         }
@@ -93,8 +93,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
                "database": "banquedb",
                "user": "salvia",
                "password": "salvia",
-               "server": "monserveur.com", // nom du serveur dans le cas d'une base de type SQL Server ou PostgreSQL, par défaut "localhost"
-               "host": "monserveur.com", // nom du serveur dans le cas d'une base de type MongoDB, par défault "localhost"
+               "host": "monserveur.com", // nom du serveur, par défaut "localhost"
                "port": 9000, // port du serveur, par défaut le port du type de base est prise
                "verbose": true, // Activer le log du serveur
                "prefix": "xxx" // Dans le cas multiTenant isolated (préfixé les différentes bases)
@@ -104,6 +103,10 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 ```
 
 **Remarques** : 
+
+* Dans le cas d'un namespace avec `blobStorage: "disk"`, les fichiers seront stockés dans le répertoire uploads qui est à la racine du serveur MDR. Un fichier sera stocké sous le nom : `{namespace}/{tenantId}/{entity}_{property}_{id}.{extension}` (ex: banque/1/Image_img_3.png).
+* `multiTenant` à `isolated` avec une base de type `postgresql`, `database` est obligatoire donc il faut donner un nom de base qui existe. Les différentes base sont nommées par  `{prefix}_{tenantId}`. Si prefix n'est pas défini alors prefix est égal à `TENANT`.
+* Dans `host` (nom du serveur), on peut mettre 'localhost\\SqlExpress' pour se connecter au serveur qui porte le nom "SqlExpress" (dans le cas de plusieurs serveurs sur la machine).
 * Dans une base multi-tenants (multiTenant à shared), pour dire qu'une table en particulier n'est pas multi-tenants, il faut rajouter, à la création du schéma, le propriété multiTenant à "none".
 
 ```javascript
@@ -122,9 +125,6 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
     "multiTenant": "none"
 }
 ```
-
-* Dans le cas d'un namespace avec `blobStorage: "disk"`, les fichiers seront stockés dans le répertoire uploads qui est à la racine du serveur MDR. Un fichier sera stocké sous le nom : `{namespace}/{tenantId}/{entity}_{property}_{id}.{extension}` (ex: banque/1/Image_img_3.png).
-* `multiTenant` à `isolated` avec une base de type `postgresql`, `database` est obligatoire. Les différentes base sont nommées par  `{prefix}_{tenantId}`. Si prefix n'est pas défini alors prefix est égal à `TENANT`.
 
 
 ## 3. Démarrage du serveur MDR
