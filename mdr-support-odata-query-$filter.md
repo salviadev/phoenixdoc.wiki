@@ -155,6 +155,11 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=toupper(nom) eq 'DURANT'
 GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=trim(nom) eq nom
 // Récupérer les utilisateurs dont le nom ne commence et ne se termine pas par du blanc
 ```
+### Filter sur une propriété de sous-entité
+*****
+```javascript
+GET {hostname}/data/mdr/{namespace}/odata/SpoResa?$expand=lots&$filter=(lots/idLot in (23,24))
+```
 
 ### Exemples complexes
 ********************************** * *******************************************************
