@@ -2,7 +2,7 @@
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
      * [Auto-expand par propriété complexe de schema](./mdr-utilisation-schema-create)
      * [Auto-expand par header de requête](./mdr-numéros-automatiques)
-     * [filtre sur une propriété de sous-entité]()
+     * [filtrer sur une propriété de sous-entité](./mdr-support-odata-query-$filter)
 
 01 Fevrier 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
