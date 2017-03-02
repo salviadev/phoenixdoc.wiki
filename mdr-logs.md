@@ -1,3 +1,7 @@
+02 Mars 2017
+* [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
+     * Auto-expand (GetOne, Post, Put ou Patch)
+
 01 Fevrier 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
      * leftJoin et innerJoin ([Extentions odata](./mdr-extensions-odata)),
