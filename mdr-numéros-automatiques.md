@@ -16,8 +16,8 @@ Exemple de réponse :
 }
 ```
 
-## Auto-expand
-Auto-expand par le header de la requête : obtenir un objet avec toutes les propriétés complexes auto-expanded en précisant dans le header de la requête la préférence `Prefer : return-content; auto-expand`
+## 2. Auto-expand
+Auto-expand par le header de la requête. Obtenir un objet avec toutes les propriétés complexes auto-expanded en précisant dans le header de la requête la préférence `Prefer : return-content; auto-expand` :
 
 ```javascript
 GET .../odata/entity(1)
