@@ -1,6 +1,6 @@
 02 Mars 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
-     * [Auto-expand par propriété de schema](./mdr-utilisation-schema-create)
+     * [Auto-expand par propriété complexe de schema](./mdr-utilisation-schema-create)
      * [Auto-expand par header de requête](./mdr-numéros-automatiques)
 
 01 Fevrier 2017
