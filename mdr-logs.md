@@ -1,6 +1,7 @@
 02 Mars 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
-     * Auto-expand (GetOne, Post, Put ou Patch)
+     * Auto-expand par propriété de schema
+     * Auto-expand par header de requête (./mdr-numéros-automatiques)
 
 01 Fevrier 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
