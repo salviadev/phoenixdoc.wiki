@@ -168,6 +168,8 @@ Un tableau d'index (un index unique ou pas)
 }
 ```
 
+*************
+
 **Remarques :** 
 * `expand : true` déclaré au niveau de la propriété de l'entité pour faire $expand automatique ou pas lors d'un GET / POST / PUT / PATCH.
 
