@@ -55,7 +55,7 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
            "properties": {/* Propriétés de l'objet définies comme les propriétés de l'entité */}
            "title": "Address", // Titre
            "$ref": "#/definitions/def1", // pour référencer une définition
-           "expand": true // auto-expand
+           "expand": true // auto-expand 
         },
         ...
     },
@@ -167,6 +167,9 @@ Un tableau d'index (un index unique ou pas)
     }
 }
 ```
+
+**Remarques :** 
+* `expand : true` déclaré au niveau de la propriété de l'entité pour faire $expand automatique ou pas lors d'un GET / POST / PUT / PATCH.
 
 *************
 
