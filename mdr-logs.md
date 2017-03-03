@@ -1,8 +1,14 @@
-02 Mars 2017
+03 Mars 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
      * [Auto-expand par propriété complexe de schema](./mdr-utilisation-schema-create)
      * [Auto-expand par header de requête](./mdr-numéros-automatiques)
      * [filtrer sur une propriété de sous-entité](./mdr-support-odata-query-$filter)
+     * Correction de bugs : 
+       * $expand avec $select qui supprime le id (554)
+       * enlever URL swagger en dur (560)
+       * POST d'une entité avec sous-entité (561)
+       * Id format int64 (563)
+       * clé naturelle sur sous-entité (564)
 
 01 Fevrier 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
