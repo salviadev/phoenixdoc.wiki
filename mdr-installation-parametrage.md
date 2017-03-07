@@ -96,7 +96,14 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
                "host": "monserveur.com", // nom du serveur, par défaut "localhost"
                "port": 9000, // port du serveur, par défaut le port du type de base est prise
                "verbose": true, // Activer l'affichage de log sur le console pour le développeur
-               "prefix": "xxx" // Dans le cas multiTenant isolated (préfixe des différentes bases)
+               "prefix": "xxx", // Dans le cas multiTenant isolated (préfixe des différentes bases)
+               "max": 2000, // type => "postgresql"
+               "idleTimeoutMillis": 10000 // type => "postgresql",
+               "pool": { // type => "mssql"
+                    "min": 0, 
+                    "max": 1000,
+                    "idleTimeoutMillis": 30000
+               }
           }
     }
 }
@@ -128,10 +135,16 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 * Valeurs par défaut des paramètres : 
     * MSSQL
        * host : "localhost",
-       * port : 1433
+       * port : 1433,
+       * requestTimeout: 15000,
+       * pool.min : 0,
+       * pool.max : 10,
+       * pool.idleTimeoutMillis : 30000
     * Postgresql
        * host : "localhost",
-       * port : 5432
+       * port : 5432,
+       * max : 10,
+       * idleTimeoutMillis : 30000
     * MongoDB
        * host : "localhost",
        * port : 27017
