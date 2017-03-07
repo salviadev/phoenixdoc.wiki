@@ -98,7 +98,8 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
                "verbose": true, // Activer l'affichage de log sur le console pour le développeur
                "prefix": "xxx", // Dans le cas multiTenant isolated (préfixe des différentes bases)
                "max": 2000, // type => "postgresql"
-               "idleTimeoutMillis": 10000 // type => "postgresql",
+               "idleTimeoutMillis": 10000, // type => "postgresql"
+               "requestTimeout": 15000, // Délai de demande en ms, type => "mssql"
                "pool": { // type => "mssql"
                     "min": 0, // Nombre minimum de connexions peut y avoir dans la pool
                     "max": 1000, // Nombre maximum de connexions peut y avoir dans la pool
