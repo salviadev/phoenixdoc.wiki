@@ -125,6 +125,17 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
     "multiTenant": "none"
 }
 ```
+* Valeurs par défaut des paramètres : 
+    * MSSQL
+       * host : "localhost",
+       * port : 1433
+    * Postgresql
+       * host : "localhost",
+       * port : 5432
+    * MongoDB
+       * host : "localhost",
+       * port : 27017
+
 
 
 ## 3. Démarrage du serveur MDR
