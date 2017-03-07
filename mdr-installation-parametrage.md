@@ -100,8 +100,8 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
                "max": 2000, // type => "postgresql"
                "idleTimeoutMillis": 10000 // type => "postgresql",
                "pool": { // type => "mssql"
-                    "min": 0, 
-                    "max": 1000, // Nombre minimum de connexions peut y avoir dans la pool
+                    "min": 0, // Nombre minimum de connexions peut y avoir dans la pool
+                    "max": 1000, // Nombre maximum de connexions peut y avoir dans la pool
                     "idleTimeoutMillis": 30000 // Temps d'attente avant la fermeture d'une connexion inutilisée
                }
           }
