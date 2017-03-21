@@ -1,6 +1,6 @@
-##UX by example
+## UX by example
 
-###Form Widgets
+### Form Widgets
 * [Show an Odata list](Odata-List)
 * [Show a Password field](Password-Field)
 * [Show a Memo field](Text-Field)
@@ -10,7 +10,7 @@
 * [Multiple selected enums](Multiple-selected-enums)
 * [Grid control](Grid)
 
-###Layouts
+### Layouts
 * [Structure](JSON-Structure-of-layouts)
 * [Controlling layouts visibility](Controlling-layouts-visibility)
 * [Nested layouts](Nested-layouts)
@@ -25,7 +25,7 @@
 * [Modal Forms](Modal-Forms)
 * [Navigation to a section of a page](Navigation-to-a-section-of-a-page)
 
-###Modules
+### Modules
 * [Widget definition](Widget-definition)
 * [Dataset definition](Dataset-definition)
 * [Links](Links) 
