@@ -29,7 +29,7 @@ Avanced
 Controlling UI:
 * [States](./JSON-Schema---States)
 * [Errors](./JSON-Schema-Errors)
-* [Actions or Links] (./JSON-Schema-Links)
+* [Actions or Links](./JSON-Schema-Links)
 
 
 [Back to Home](./)
