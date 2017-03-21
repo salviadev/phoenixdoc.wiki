@@ -8,7 +8,7 @@ BUS est une librairie développé en Nodejs qui sert de passerelle pour différe
 Ce Wiki est un document permettant de montrer comment installer et paramétrer le BUS
 
 * [Installation et paramétrage](./bus-installation-parametrage)
-* [Utilisation](./bus-utilisation)
+* [Utilisation] (./bus-utilisation)
 * [Logs](./bus-logs)
 
 [Back to Home](./)
