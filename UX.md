@@ -1,10 +1,10 @@
 ##UX by example
 
 ###Form Widgets
-* [Show an Odata list](Odata List)
-* [Show a Password field](Password Field)
-* [Show a Memo field](Text Field)
-* [Change Password Box](Change Password Box)
+* [Show an Odata list](Odata-List)
+* [Show a Password field](Password-Field)
+* [Show a Memo field](Text-Field)
+* [Change Password Box](Change-Password-Box)
 * [Enums](Enums)
 * [Filtered enum](Filtered enum)
 * [Multiple selected enums](Multiple-selected-enums)
