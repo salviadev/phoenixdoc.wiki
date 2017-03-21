@@ -6,7 +6,7 @@
 * [Show a Memo field](Text-Field)
 * [Change Password Box](Change-Password-Box)
 * [Enums](Enums)
-* [Filtered enum](Filtered enum)
+* [Filtered enum](Filtered-enum)
 * [Multiple selected enums](Multiple-selected-enums)
 * [Grid control](Grid)
 
@@ -17,7 +17,7 @@
  
 ###Forms
 * [Widget Form](Widget-Form)
-* [Inter-form communication](Inter-form communication)
+* [Inter-form communication](Inter-form-communication)
 * [Store data in form](Store any data in form)
 * [Popup Boxes](Popup-Boxes)
 * [Authoring](Form-Authoring)
