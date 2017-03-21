@@ -18,12 +18,12 @@
 ###Forms
 * [Widget Form](Widget-Form)
 * [Inter-form communication](Inter-form-communication)
-* [Store data in form](Store any data in form)
+* [Store data in form](Store-any-data-in-form)
 * [Popup Boxes](Popup-Boxes)
 * [Authoring](Form-Authoring)
 * [Nested Forms](Nested-Forms)
 * [Modal Forms](Modal-Forms)
-* [Navigation to a section of a page](Navigation to a section of a page)
+* [Navigation to a section of a page](Navigation-to-a-section-of-a-page)
 
 ###Modules
 * [Widget definition](Widget-definition)
