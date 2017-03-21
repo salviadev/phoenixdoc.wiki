@@ -15,7 +15,7 @@
 * [Controlling layouts visibility](Controlling-layouts-visibility)
 * [Nested layouts](Nested-layouts)
  
-###Forms
+### Forms
 * [Widget Form](Widget-Form)
 * [Inter-form communication](Inter-form-communication)
 * [Store data in form](Store-any-data-in-form)
