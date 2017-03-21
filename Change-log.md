@@ -9,25 +9,25 @@ October 26, 2016
 
 September 15, 2016
 * [Inter-form communication by events](Inter-form-communication)
-* [Store data in form](Store any data in form)
+* [Store data in form](Store-any-data-in-form)
 * [Open Modal Forms ](Modal-Forms)
 * [Grid edit bottoms](Grid-Edit-Bottom)
-* [Merge datasets in form](Merge datasets in form)
+* [Merge datasets in form](Merge-datasets-in-form)
 
 August 15, 2016
 * [Show images in forms](Show images in forms)
 * [Tabs for pages && forms](http://salviadev.github.io/demos/authoring/authoring01.html)
-* [Grid totals](Grid totals)
-* [Grid inline editing](Grid inline editing)
+* [Grid totals](Grid-totals)
+* [Grid inline editing](Grid-inline-editing)
 * Save preferences
-* [Grid Tree](Tree Grid)
+* [Grid Tree](Tree-Grid)
 
 June 22, 2016
-* [Grid scrolling](Vertical scrolling)
-* [Grid Custom Renderers](Custom Renderers)
+* [Grid scrolling](Vertical-scrolling)
+* [Grid Custom Renderers](Custom-Renderers)
 * [Grid Selecting](Selecting)
-* [Grid Frozen columns](Frozen Columns)
-* [Grid Movable and resizable columns](Movable and resizable columns)
+* [Grid Frozen columns](Frozen-Columns)
+* [Grid Movable and resizable columns](Movable-and-resizable-columns)
 * [Authoring Live demo](http://salviadev.github.io/demos/authoring/authoring01.html)
 
 
