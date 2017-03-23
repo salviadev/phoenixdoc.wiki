@@ -1,3 +1,9 @@
+March 23, 2017
+* Business rules
+* Bind tabs
+* Partial validate
+* Support JSON Patch
+
 Janvier 23, 2017
 * Creation of [Service route](./ServiceRoute) documentation
 
