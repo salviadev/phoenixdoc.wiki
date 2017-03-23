@@ -21,7 +21,7 @@ September 15, 2016
 * [Merge datasets in form](Merge-datasets-in-form)
 
 August 15, 2016
-* [Show images in forms](Show images in forms)
+* [Show images in forms](Show-images-in-forms)
 * [Tabs for pages && forms](http://salviadev.github.io/demos/authoring/authoring01.html)
 * [Grid totals](Grid-totals)
 * [Grid inline editing](Grid-inline-editing)
