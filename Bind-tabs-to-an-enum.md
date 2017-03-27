@@ -14,7 +14,8 @@ Schema:
     }
 }
 ```
-
+To control the visibility of an accordion pages, we use `$bindPages` to bind and `$name` to identify the pages.
+ 
 Form layout:
 
 ```json
