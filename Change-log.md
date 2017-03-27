@@ -1,5 +1,5 @@
 March 23, 2017
-* [Business rules](./Business-rules)
+* [Business Rules](./Business-Rules)
 * [Bind tabs](./Bind-tabs-to-an-enum)
 * [Bind a model property to a block title](Bind-a-model-property-to-a-block-title)
 * [Partial validate](./Partial-validate)
