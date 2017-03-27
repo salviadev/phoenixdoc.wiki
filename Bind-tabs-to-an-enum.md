@@ -33,7 +33,7 @@ Form layout:
             "$items": [
                 {
                     "opened": true,
-                    "$name": "One",
+                    "$name": "one",
                     "$title": {
                         "value": "Fire"
                     },
@@ -67,7 +67,7 @@ Form layout:
                     "$items": [
                         {
                             "$type": "html",
-                            "$html": "<h2>Two</h2><p>This is tab Three</p>"
+                            "$html": "<h2>Three</h2><p>This is tab Three</p>"
                         }
                     ]
                 }
