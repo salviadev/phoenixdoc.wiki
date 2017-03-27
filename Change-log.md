@@ -1,6 +1,7 @@
 March 23, 2017
 * Business rules
 * [Bind tabs](./Bind-tabs-to-an-enum)
+* [Bind a model property to a block title](Bind-a-model-property-to-a-block-title)
 * Partial validate
 * Support JSON Patch
 
