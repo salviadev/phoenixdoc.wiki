@@ -7,7 +7,7 @@ Example:
         "value": "You choosed {{color}}"
     },
     "$type": "block",
-        "$items": []
+    "$items": []
 }
 ```
 [Demo](http://salviadev.github.io/demos/binded-titles.html)
