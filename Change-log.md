@@ -1,6 +1,6 @@
 March 23, 2017
 * Business rules
-* [Bind tabs](Bind-tabs-to-an-enumBind-tabs-to-an-enum)
+* [Bind tabs](./Bind-tabs-to-an-enumBind-tabs-to-an-enum)
 * Partial validate
 * Support JSON Patch
 
