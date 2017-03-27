@@ -6,3 +6,6 @@ if (model.partialValidate(['lots', 'VAT'])) {
 }
 ```
 
+
+[Back to UX Home](./UX)
+
