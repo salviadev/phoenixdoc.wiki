@@ -27,6 +27,7 @@
 * [Bind tabs to an enum](Bind-tabs-to-an-enum)
 * [Bind a model property to a block title](Bind-a-model-property-to-a-block-title)
 * [Business Rules](./Business-Rules)
+* [Partial validate](./Partial-validate)
 
 ### Modules
 * [Widget definition](Widget-definition)
