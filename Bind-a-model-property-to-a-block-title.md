@@ -1,7 +1,7 @@
 You can use angular syntax to show model properties in the block's tilte.
 
 Example:
-```
+```json
 {
     "$title": {
         "value": "You choosed {{color}}"
