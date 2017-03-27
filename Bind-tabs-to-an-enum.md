@@ -85,4 +85,6 @@ Form layout:
 
 ```
 
+[Demo](http://salviadev.github.io/demos/binded-tabs.html)
+
 [Back to UX Home](./UX)
