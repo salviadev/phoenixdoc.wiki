@@ -11,6 +11,10 @@ Advantages of a Rule Engine over hand coded "if...then" approaches:
 * After an object is created or loaded from server (`"$events.created`, `$events.loaded`)
 * Before an object is saved (`$events.saving`)
 
+## Types of rules
+* Validation 
+* Propegation
+
 
 [Demo](http://salviadev.github.io/demos/rules.html?$showRules=true)
 
