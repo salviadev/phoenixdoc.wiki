@@ -21,7 +21,8 @@ Advantages of a Rule Engine over hand coded "if...then" approaches:
 
 ## Examples
 
-`fullName` is calculated when l'object is loaded and when `lastName` or `fullName` changed:
+* `fullName` is calculated when l'object is loaded and when `lastName` or `fullName` changed:
+*  Minimal age of user is 14:
 
 ```json
 {
