@@ -61,6 +61,7 @@ Advantages of a Rule Engine over hand coded "if...then" approaches:
             "title": "validate"
         }
     },
+    "loadRules": false,
     "rules": [
         {
             "name": "RP_001",
