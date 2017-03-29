@@ -12,5 +12,6 @@ parentForm.openInlineForm({
 })
 ```
 
+[Demo](http://salviadev.github.io/demos/detail-form.html)
 
 [Back to UX Home](./UX)
