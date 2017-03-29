@@ -19,9 +19,19 @@ Advantages of a Rule Engine over hand coded "if...then" approaches:
 * From `rules` entry in schema
 * From serveur if `loadRules` (schema)  is true  
 
+## Rules structure
+
+* `name` - name of rule
+* `description` - a short description 
+* `expression` - code source (javascript) of the rule
+* `triggers` - rule triggers 
+* `ruleType` - type of the rule (validation or propagation)
+* `entities` - rule applies to these entities
+
+
 ## Debugging
 
-To debug rule execution and to see rule triggers add `$showRules=1` to page url.
+To debug rule execution and to see rule triggers add `$showRules=1` to page address
 
 `http://salviadev.github.io/demos/rules.html?$showRules=true`  
 
