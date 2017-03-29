@@ -4,6 +4,7 @@ March 23, 2017
 * [Bind a model property to a block title](Bind-a-model-property-to-a-block-title)
 * [Partial validate](./Partial-validate)
 * [Support JSON Patch](./Support-JSON-Patch)
+* [Forms in forms](Forms-in-forms)
 
 Janvier 23, 2017
 * Creation of [Service route](./ServiceRoute) documentation
