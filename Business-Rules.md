@@ -29,8 +29,8 @@ Advantages of a Rule Engine over hand coded "if...then" approaches:
 * `entities` - rule applies to these entities
 
 ## Rule in detail
-## Instance `o`
-## Context `ctx`
+### Instance `o`
+### Context `ctx`
 
 ## Debugging
 
