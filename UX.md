@@ -23,7 +23,7 @@
 * [Authoring](Form-Authoring)
 * [Nested Forms](Nested-Forms)
 * [Modal Forms](Modal-Forms)
-* [Forms in forms](Forms-in-forms])
+* [Forms in forms](Forms-in-forms)
 * [Navigation to a section of a page](Navigation-to-a-section-of-a-page)
 * [Bind tabs to an enum](Bind-tabs-to-an-enum)
 * [Bind a model property to a block title](Bind-a-model-property-to-a-block-title)
