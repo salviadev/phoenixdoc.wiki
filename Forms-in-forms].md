@@ -4,9 +4,9 @@ Open a form in a form:
 
 //Open form
 parentForm.openInlineForm({
-    where: 'detail', // open child form  here (layout name)
+    where: 'detail', // open child form here (layout name)
     name: 'user',    // form name 
-    meta: 'user',     // meta name
+    meta: 'user',    // meta name
     controller: 'fp1.user.controller', 
     data: { firstName: 'John', lastName: 'Doe' }
 })
