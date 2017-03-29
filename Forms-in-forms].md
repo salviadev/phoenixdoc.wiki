@@ -8,7 +8,7 @@ parentForm.openInlineForm({
     name: 'user',    // form name 
     meta: 'user',    // meta name
     controller: 'fp1.user.controller', 
-    data: {firstName: }
+    data: { firstName: 'John', lastName: 'Doe' }
 })
 ```
 
