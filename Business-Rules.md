@@ -19,6 +19,12 @@ Advantages of a Rule Engine over hand coded "if...then" approaches:
 * From `rules` entry in schema
 * From serveur if `loadRules` (schema)  is true  
 
+## Debugging
+
+To debug rule execution and to see rule triggers add `$showRules=1` to page url.
+
+`http://salviadev.github.io/demos/rules.html?$showRules=true`  
+
 ## Examples
 
 * `fullName` is calculated when l'object is loaded and when `lastName` or `fullName` changed:
