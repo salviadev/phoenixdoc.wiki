@@ -28,6 +28,9 @@ Advantages of a Rule Engine over hand coded "if...then" approaches:
 * `ruleType` - type of the rule (validation or propagation)
 * `entities` - rule applies to these entities
 
+## Rule in detail
+## Instance `o`
+## Context `ctx`
 
 ## Debugging
 
