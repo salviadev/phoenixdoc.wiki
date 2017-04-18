@@ -21,6 +21,6 @@ Content-Type: application/json-patch+json
 [
      { "op": "replace", "path": "/User/10/firstname", "value": "Jean" },
      { "op": "replace", "path": "/Address/10/sheet", "value": "1 allée des écoles" },
-     { "op": "replace", "path": "/Compte/10/solde", "value": 30000 }
+     { "op": "replace", "path": "/Compte/3/solde", "value": 30000 }
 ]
 ```
