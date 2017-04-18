@@ -10,7 +10,10 @@ Support de json patch et historisation
 
 Remarques : 
 * pour le MDR le PATCH json-patch coexiste avec le PATCH classique odata. On les distinguent par le type mime dans le header "Content-Type"
-* la réponse pourra être 204 No Content ou l'objet complet ou ... un JSON patch ! Pour négocier la préférence du client ou pourrait s'appuyer sur le header "Accept" et/ou "Prefer: return=minimal"
+* la réponse pourra être 204 No Content ou l'objet complet ou un JSON patch. Pour négocier la préférence du client on pourrait s'appuyer sur le header "Prefer" :
+* "Prefer: return=minimal" => 204 No Content
+* "Prefer: return=representation" => objet complet
+* "Prefer: return=json-patch" => delta json-patch
 
 ## 2. Structure JSON Patch
 * op : test, add, remove, replace, move, copy
@@ -43,6 +46,41 @@ Content-Type: application/json-patch+json
      { "op": "add", "path": "/email", "value": "jean.paul@gmail.com" }
 ]
 ```
+
+## 3. Exemples de réponse delta avec collection
+
+Remarque : par défaut la réponse sera un delta sauf indication contraire dans le header Prefer.
+
+Exemple 1 : ajout d'un item dans collection avec clé temporaire (ex : UUID)
+```javascript
+    {op : ‘add’, path :‘/collection/xxxx’, value:{ prop:’propValue’}}
+    // xxxx = id temporaire généré  côté appelant  (ex : UUID)
+
+    // réponse :   MDR génére un nouveau id (99)
+    {op: ‘replace’, path:’/collection/xxxx/id, value:99 }
+    {op: ‘replace’, path:’/collection/99/parentId’, value:’1’}
+    {op: ‘replace’, path:’/collection/99/_dtm’, value: ’2017-03-15T00:01:12.123Z’ }
+```
+
+Exemple 2 : le même cas avec id spécifié par appelant
+```javascript
+    {op : ‘add’, path :‘/collection/99’, value:{ id: 99, prop:’propValue’}}
+
+    // réponse : 
+    {op: ‘replace’, path:’/collection/99/parentId’, value:’1’}
+    {op: ‘replace’, path:’/collection/99/_dtm’, value: ’2017-03-15T00:01:12.123Z’ }
+```
+
+Exemple 3 : le même cas sans clé spécifié par appelant
+```javascript
+    {op : ‘add’, path :‘/collection/-’, value:{ prop:’propValue’}}
+
+    // réponse : 
+    {op: ‘replace’, path:’/collection/-/id’, value:99}
+    {op: ‘replace’, path:’/collection/99/parentId’, value:’1’}
+    {op: ‘replace’, path:’/collection/99/_dtm’, value: ’2017-03-15T00:01:12.123Z’ }
+```
+
 ## 3. Extensions pour l'historisation
 Utilisation du JSON patch comme format d'historisation. La propriété `oldValue` est rajouté pour rendre réversible les modifications. En plus, l'opération remove est traduit par un archivage plutôt qu'une suppression.
 
