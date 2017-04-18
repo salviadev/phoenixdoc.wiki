@@ -1,7 +1,7 @@
 18 Avril 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
      * [Json patch et historisation](./mdr-utilisation-schema-create)
-     * [Traitement batch](./mdr-numéros-automatiques)
+     * [Traitement batch](./mdr-utilisation-batch)
 
 03 Mars 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
