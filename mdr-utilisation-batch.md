@@ -1,5 +1,5 @@
 # Traitement batch
-Utilisation du format [json-patch](./) pour des opérations batch : 
+Utilisation du format [json-patch](./mdr-support-json-patch-historisation) pour des opérations batch : 
 ```javascript
 POST {baseUrl}/odata/json-patch-batch
 ```
@@ -24,3 +24,9 @@ Content-Type: application/json-patch+json
      { "op": "replace", "path": "/Compte/3/solde", "value": 30000 }
 ]
 ```
+
+
+************
+
+
+[Back](./mdr-utilisation)
