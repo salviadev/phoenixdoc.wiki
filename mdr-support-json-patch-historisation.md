@@ -1,8 +1,7 @@
-# Support JSON Patch, historisation et traitement batch
-## Support JSON Patch et historisation
+# Support JSON Patch et historisation
 Support de json patch et historisation
 
-### 1. JSON Patch
+## 1. JSON Patch
 * [Standard IETF RFC6902](https://tools.ietf.org/html/rfc6902),
 * format JSON qui décrit une séquence d'opérations à appliquer à un document JSON ou une structure de données serialisable en JSON,
 * la séquence est transactionnelle,
@@ -16,7 +15,7 @@ Remarques :
 * "Prefer: return=representation" => objet complet
 * "Prefer: return=json-patch" => delta json-patch
 
-### 2. Structure JSON Patch
+## 2. Structure JSON Patch
 * op : test, add, remove, replace, move, copy
 * path : la propriété concernée
 * value : la nouvelle valeur
@@ -48,7 +47,7 @@ Content-Type: application/json-patch+json
 ]
 ```
 
-### 3. Exemples de réponse delta avec collection
+## 3. Exemples de réponse delta avec collection
 
 Remarque : par défaut la réponse sera un delta sauf indication contraire dans le header Prefer.
 
@@ -82,7 +81,7 @@ Exemple 3 : le même cas sans clé spécifié par appelant
     {op: "replace", path:"/collection/99/_dtm", value: "2017-03-15T00:01:12.123Z" }
 ```
 
-### 3. Extensions pour l'historisation
+## 3. Extensions pour l'historisation
 Utilisation du JSON patch comme format d'historisation. La propriété `oldValue` est rajouté pour rendre réversible les modifications. En plus, l'opération remove est traduit par un archivage plutôt qu'une suppression.
 
 
