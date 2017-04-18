@@ -1,7 +1,6 @@
 18 Avril 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
      * [Json patch, historisation et traitement batch](./mdr-support-json-patch-historisation)
-     * [Traitement batch](./mdr-utilisation-batch)
 
 03 Mars 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
