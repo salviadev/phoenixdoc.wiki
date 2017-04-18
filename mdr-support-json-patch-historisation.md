@@ -15,7 +15,7 @@ Remarques :
 * "Prefer: return=representation" => objet complet
 * "Prefer: return=json-patch" => delta json-patch
 
-## 2. Structure JSON Patch
+### a. Structure JSON Patch
 * op : test, add, remove, replace, move, copy
 * path : la propriété concernée
 * value : la nouvelle valeur
@@ -47,7 +47,7 @@ Content-Type: application/json-patch+json
 ]
 ```
 
-## 3. Exemples de réponse delta avec collection
+### b. Exemples de réponse delta avec collection
 
 Remarque : par défaut la réponse sera un delta sauf indication contraire dans le header Prefer.
 
@@ -81,11 +81,8 @@ Exemple 3 : le même cas sans clé spécifié par appelant
     {op: "replace", path:"/collection/99/_dtm", value: "2017-03-15T00:01:12.123Z" }
 ```
 
-## 4. Extensions pour l'historisation
-Utilisation du JSON patch comme format d'historisation. La propriété `oldValue` est rajouté pour rendre réversible les modifications. En plus, l'opération remove est traduit par un archivage plutôt qu'une suppression.
-
-## 5. Traitement batch
-Utilisation du format [json-patch](./mdr-support-json-patch-historisation) pour des opérations batch : 
+## 2. Traitement batch
+Utilisation du format json-patch pour des opérations batch : 
 ```javascript
 POST {baseUrl}/odata/json-patch-batch
 ```
@@ -109,6 +106,11 @@ POST localhost/data/mdr/Banque/odata/json-patch-batch HTTP/1.1
      { "op": "replace", "path": "/Compte/3/solde", "value": 30000 }
 ]
 ```
+
+
+## 3. Extensions pour l'historisation
+Utilisation du JSON patch comme format d'historisation. La propriété `oldValue` est rajouté pour rendre réversible les modifications. En plus, l'opération remove est traduit par un archivage plutôt qu'une suppression.
+
 
 
 
