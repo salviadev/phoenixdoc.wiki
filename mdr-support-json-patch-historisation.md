@@ -53,32 +53,32 @@ Remarque : par défaut la réponse sera un delta sauf indication contraire dans 
 
 Exemple 1 : ajout d'un item dans collection avec clé temporaire (ex : UUID)
 ```javascript
-    {op : ‘add’, path :‘/collection/xxxx’, value:{ prop:’propValue’}}
+    {op : "add", path :"/collection/xxxx", value:{ prop:"propValue"}}
     // xxxx = id temporaire généré  côté appelant  (ex : UUID)
 
     // réponse :   MDR génére un nouveau id (99)
-    {op: ‘replace’, path:’/collection/xxxx/id, value:99 }
-    {op: ‘replace’, path:’/collection/99/parentId’, value:’1’}
-    {op: ‘replace’, path:’/collection/99/_dtm’, value: ’2017-03-15T00:01:12.123Z’ }
+    {op: "replace", path:"/collection/xxxx/id", value:99 }
+    {op: "replace", path:"/collection/99/parentId", value:"1"}
+    {op: "replace", path:"/collection/99/_dtm", value: "2017-03-15T00:01:12.123Z" }
 ```
 
 Exemple 2 : le même cas avec id spécifié par appelant
 ```javascript
-    {op : ‘add’, path :‘/collection/99’, value:{ id: 99, prop:’propValue’}}
+    {op : "add", path :"/collection/99", value:{ id: 99, prop:"propValue"}}
 
     // réponse : 
-    {op: ‘replace’, path:’/collection/99/parentId’, value:’1’}
-    {op: ‘replace’, path:’/collection/99/_dtm’, value: ’2017-03-15T00:01:12.123Z’ }
+    {op: "replace", path:"/collection/99/parentId", value:"1"}
+    {op: "replace", path:"/collection/99/_dtm", value: "2017-03-15T00:01:12.123Z" }
 ```
 
 Exemple 3 : le même cas sans clé spécifié par appelant
 ```javascript
-    {op : ‘add’, path :‘/collection/-’, value:{ prop:’propValue’}}
+    {op : "add", path :"/collection/-", value:{ prop:"propValue"}}
 
     // réponse : 
-    {op: ‘replace’, path:’/collection/-/id’, value:99}
-    {op: ‘replace’, path:’/collection/99/parentId’, value:’1’}
-    {op: ‘replace’, path:’/collection/99/_dtm’, value: ’2017-03-15T00:01:12.123Z’ }
+    {op: "replace", path:"/collection/-/id", value:99}
+    {op: "replace", path:"/collection/99/parentId", value:"1"}
+    {op: "replace", path:"/collection/99/_dtm", value: "2017-03-15T00:01:12.123Z" }
 ```
 
 ## 3. Extensions pour l'historisation
