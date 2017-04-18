@@ -81,7 +81,7 @@ Exemple 3 : le même cas sans clé spécifié par appelant
     {op: "replace", path:"/collection/99/_dtm", value: "2017-03-15T00:01:12.123Z" }
 ```
 
-## 3. Extensions pour l'historisation
+## 4. Extensions pour l'historisation
 Utilisation du JSON patch comme format d'historisation. La propriété `oldValue` est rajouté pour rendre réversible les modifications. En plus, l'opération remove est traduit par un archivage plutôt qu'une suppression.
 
 
