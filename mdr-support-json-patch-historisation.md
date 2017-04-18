@@ -85,32 +85,7 @@ Exemple 3 : le même cas sans clé spécifié par appelant
 ### 3. Extensions pour l'historisation
 Utilisation du JSON patch comme format d'historisation. La propriété `oldValue` est rajouté pour rendre réversible les modifications. En plus, l'opération remove est traduit par un archivage plutôt qu'une suppression.
 
-## Traitement batch
-Utilisation du format json-patch pour des opérations batch : 
-```javascript
-POST {baseUrl}/odata/json-patch-batch
-```
 
-La réponse est un json-patch.
-
-Remarques : 
-* La différence par rapport au PATCH d'un objet c'est qu'ici la racine représente le Namespace lui-même et chaque entité est assimilée à une collection. Exemple de path : /{entityName}/{id}/{prop.}.
-* L'opération `test` qui est fonctionnellement équivalent à 'if-match' est gérée.
-
-Exemple : 
-```javascript
-POST {hostname}/data/mdr/{namespace}/odata/json-patch-batch HTTP/1.1
-```
-```javascript
-POST localhost/data/mdr/Banque/odata/json-patch-batch HTTP/1.1
-Content-Type: application/json-patch+json
-
-[
-     { "op": "replace", "path": "/User/10/firstname", "value": "Jean" },
-     { "op": "replace", "path": "/Address/10/sheet", "value": "1 allée des écoles" },
-     { "op": "replace", "path": "/Compte/10/solde", "value": 30000 }
-]
-```
 
 
 *******
