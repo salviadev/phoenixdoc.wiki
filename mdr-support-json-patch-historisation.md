@@ -101,9 +101,10 @@ POST {hostname}/data/mdr/{namespace}/odata/json-patch-batch HTTP/1.1
 POST localhost/data/mdr/Banque/odata/json-patch-batch HTTP/1.1
 
 [
+     { "op": "test", path:"/User/10/_dtm", value: "2017-03-15T00:01:12.123Z" }
      { "op": "replace", "path": "/User/10/firstname", "value": "Jean" },
-     { "op": "replace", "path": "/Address/10/sheet", "value": "1 allée des écoles" },
-     { "op": "replace", "path": "/Compte/3/solde", "value": 30000 }
+     { "op": "replace", "path": "/User/10/adresses/1/sheet", "value": "1 allée des écoles" },
+     { "op": "replace", "path": "/User/10/comptes/1/solde", "value": 30000 }
 ]
 ```
 
