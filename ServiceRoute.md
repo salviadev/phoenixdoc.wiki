@@ -118,7 +118,7 @@ app.listen(port, function () {
 
 * Un model: nom d'un model (`model: "ModelName"`). Ce dernier correspond aussi au nom du fichier d'un model dans le cas de la réutilisation d'un model existant se trouvant dans le répertoire indiqué dans `modelsBaseDir`. Ce Model sert à la documentation et correspond au type de retour ou de body d'une requête : dans le cas d'une requête GET (model de la réponse) et dans le cas d'une requête POST, PUT ou PATCH (model du body).
 
-* Un proxy: c'est une booléenne, à true permette de préciser que toute le traitement sur une requête est fait à l’intérieur de son contrôleur comme si le module ServiceRoute fonctionnait comme un proxy. Ainsi, le body de la requête n'est pas formaté (text/plain, application/json, ...). C'est le cas notamment d'un contrôleur qui se comporte comme un proxy.
+* Un proxy: c'est une booléenne, à true permette de préciser que tout le traitement sur une requête est fait à l’intérieur de son contrôleur comme si le module ServiceRoute fonctionnait comme un proxy. Ainsi, le body de la requête n'est pas formaté (text/plain, application/json, ...). C'est le cas notamment d'un contrôleur qui se comporte comme un proxy.
 
 * Si `"controllersBaseDir": "controllers"` et/ou `"modelsBaseDir": "models"` ne sont pas définis, c'est la racine qui est considérée.
 
