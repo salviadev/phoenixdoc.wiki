@@ -92,6 +92,14 @@ app.listen(port, function () {
                     "put": "Fichier/rename" // "put" (méthode http), "Fichier" (classe) et "rename" (méthode de la classe "Fichier")
                 },
                 "file": "fichierFile" // Fichier où est défini la classe Fichier
+            },
+            {
+                "path": "/*",
+                "controller": {
+                    "put": "Proxy/get"
+                },
+                "proxy": true,
+                "file": "Proxy"
             }
         ]
     },
@@ -100,7 +108,7 @@ app.listen(port, function () {
 
 ```
 
-* Une route est composé d'une uri (`path`), d'un contrôleur (`controller`) et d'un ou plusieurs fichiers de contrôleurs (`file`). Éventuellement, d'un model (``model`) 
+* Une route est composé d'une uri (`path`), d'un contrôleur (`controller`) et d'un ou plusieurs fichiers de contrôleurs (`file`). Éventuellement, d'un model (`model`) et/ou d'un proxy (`proxy`).
 
 * Dans une path, on peut avoir des variables (`{entity}`). Attention ! à l'utilisation de mot clé de pattern d'expression régulière (ex : $). La solution est de faire précédé le mot clé par deux backslash (une pour le mot clé et une autre pour le deuxième backslash car le format json considère un backslash comme mot clé).
 
@@ -109,6 +117,8 @@ app.listen(port, function () {
 * Un file : un fichier (`file: "filename"`) ou plusieurs fichiers (`file: ["filename1", "filename2"]`) dans le cas de fonctions séparées dans différents fichiers. Dans le cas d'un contrôleur de type class où file n'est pas défini, le nom du contrôleur sera considéré (`controller: "User"` => `file: "User"`). 
 
 * Un model: nom d'un model (`model: "ModelName"`). Ce dernier correspond aussi au nom du fichier d'un model dans le cas de la réutilisation d'un model existant se trouvant dans le répertoire indiqué dans `modelsBaseDir`. Ce Model sert à la documentation et correspond au type de retour ou de body d'une requête : dans le cas d'une requête GET (model de la réponse) et dans le cas d'une requête POST, PUT ou PATCH (model du body).
+
+* Un proxy: c'est une booléenne, à true permette de préciser que toute le traitement sur une requête est fait à l’intérieur de son contrôleur comme si le module ServiceRoute fonctionnait comme un proxy. Ainsi, le body de la requête n'est pas formaté (text/plain, application/json, ...). C'est le cas notamment d'un contrôleur qui se comporte comme un proxy.
 
 * Si `"controllersBaseDir": "controllers"` et/ou `"modelsBaseDir": "models"` ne sont pas définis, c'est la racine qui est considérée.
 
