@@ -97,7 +97,7 @@ Options :
 Options: 
 
 * options.selecting.row = true
-* options.selection.multiselect = true
+* options.selecting.multiselect = true
 
 ```json
 {
