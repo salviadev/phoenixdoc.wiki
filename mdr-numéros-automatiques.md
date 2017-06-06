@@ -27,13 +27,13 @@ Prefer: return-content; auto-expand
 ## 3. If-Match (Concurrency check)
 Le MDR supporte le contrôle d'accès concurrent à l'aide du mécanisme ETag et du header If-Match.
 
-Dans le cas de PUT, PATCH, DELETE sur 1 entité
+Dans le cas de PUT, PATCH, DELETE sur une entité
 Si le header de la requête contient :
 ```javascript
 If-Match : "xxx"
 ```
 
-Une requête conditionnelle est exécute du genre : 
+Une requête conditionnelle est exécutée du genre : 
 ```javascript
 UPDATE ... SET ... WHERE _dtm = 'xxx' AND id = ....
 ```
@@ -44,12 +44,12 @@ UPDATE ... SET ... WHERE _dtm = 'xxx' AND id = ....
 ETag : "xxx"
 ```
 
-[If-Match](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/If-Match)
-
-[Etag](https://en.wikipedia.org/wiki/HTTP_ETag)
-
 **Remarque** : 
 * cela ne concerne pas le DELETE en masse, ni le json-patch en mode batch
+
+**Utils**
+* [If-Match](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/If-Match)
+* [Etag](https://en.wikipedia.org/wiki/HTTP_ETag)
 
 
 
