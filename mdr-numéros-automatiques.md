@@ -47,7 +47,7 @@ ETag : "xxx"
 **Remarque** : 
 * cela ne concerne pas le DELETE en masse, ni le json-patch en mode batch
 
-**Utils**
+**Utils** :
 * [If-Match](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/If-Match)
 * [Etag](https://en.wikipedia.org/wiki/HTTP_ETag)
 
