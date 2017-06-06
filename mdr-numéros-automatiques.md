@@ -38,8 +38,8 @@ Une requête conditionnelle est exécutée du genre :
 UPDATE ... SET ... WHERE _dtm = 'xxx' AND id = ....
 ```
 
-* Si le résultat de la requête SQL renvoie 0 cela signifie que l'entité a changé à l'insu de l'appelant et donc qu'il y a un conflit d'accès concurrent. Dans ce dernier cas on renvoie l'erreur 412 (Precondition failed).
-* En cas de succès on est censé renvoyer dans le header de la réponse le nouvel ETag
+* Si le résultat de la requête SQL renvoie 0 cela signifie que l'entité a changé à l'insu de l'appelant et donc qu'il y a un conflit d'accès concurrent. Dans ce dernier cas, on renvoie l'erreur 412 (Precondition failed).
+* En cas de succès, on renvoye dans le header de la réponse le nouvel ETag
 ```javascript
 ETag : "xxx"
 ```
