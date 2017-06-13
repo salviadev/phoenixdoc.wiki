@@ -163,6 +163,7 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=trim(nom) eq nom
 ```javascript
 GET {hostname}/data/mdr/{namespace}/odata/SpoResa?$expand=lots&$filter=(lots/idLot in (23,24))
 ```
+Quand une propriété est une relation ou une propriété de type array, [$expand](./mdr-support-odata-query-$expand) n'est pas nécessaire. Donc, on a pas à mettre **$expand=lots**
 
 ### Exemples complexes
 ********************************** * *******************************************************
@@ -173,7 +174,7 @@ Récupérer les utilisateurs dont le prénom commence par le caractère i, le no
 
 ****************************************** * ***********************************************
 
-* [Voir des extensions du $filter] (./mdr-extensions-odata)
+* [Voir des extensions du $filter](./mdr-extensions-odata)
 
 
 [Back to Support odata options](./mdr-support-odata-options)
