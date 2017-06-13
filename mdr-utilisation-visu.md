@@ -12,13 +12,15 @@ Visualisation des schémas de toutes les entités du namespace banque
 ```
 
 * Un schéma :
-```
+```javascript
+http://localhost:7000/data/mdr/banque/odata/$entities('Compte')
+// Visualisation d'une entité à partir de son id
 http://localhost:7000/data/mdr/banque/odata/$entities(id='Compte',_nameSpace='banque')
-Visualisation d'une entité à partir de sa clé primaire (id et _nameSpace)
+// Visualisation d'une entité à partir de sa clé primaire (id et _nameSpace)
 ```
 
 #### Visualisation de données
-```
+```javascript
 http://localhost:7000/data/mdr/banque/odata/Compte // Visualisation des comptes
 http://localhost:7000/data/mdr/banque/odata/Compte(numero=10001) // Visualisation du compte 10001
 ```
