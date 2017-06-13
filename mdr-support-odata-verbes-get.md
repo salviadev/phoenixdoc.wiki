@@ -11,6 +11,7 @@ GET {hostname}/data/mdr/{namespace}/odata/Users
 ```
 GET {hostname}/data/mdr/{namespace}/odata/Users(1)
 GET {hostname}/data/mdr/{namespace}/odata/Users(id=1)
+GET {hostname}/data/mdr/{namespace}/odata/Users(id=1,pro2=xxxx)
 ```
 
 **Options :**
