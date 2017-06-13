@@ -114,10 +114,13 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=endswith(nom,'T')
 GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=contains(prenom,'fred')
 // Récupérer les utilisateurs dont le prénom contient la chaine 'fred'
 ```
-
 ```
 GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=not contains(prenom,'fred')
 // Récupérer les utilisateurs dont le prénom ne contient pas la chaine 'fred'
+```
+```
+GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=contains(prenom,'%es%te')
+// Wildcard comme l'opérateur LIKE du SQL
 ```
 
 * length
