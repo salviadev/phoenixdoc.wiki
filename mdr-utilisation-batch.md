@@ -1,4 +1,4 @@
-## 2. Traitement batch
+## 1. Traitement batch
 Utilisation du format json-patch pour des opérations batch ([cliquer ici](./mdr-support-json-patch-historisation)) 
 
 
