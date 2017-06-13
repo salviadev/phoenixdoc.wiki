@@ -24,6 +24,8 @@ GET .../odata/entity(1)
 Prefer: return-content; auto-expand
 ```
 
+La récursivité est supporté
+
 ## 3. If-Match (Concurrency check)
 Le MDR supporte le contrôle d'accès concurrent à l'aide du mécanisme ETag et du header If-Match.
 
