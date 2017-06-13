@@ -78,11 +78,9 @@ Exemple 2 : `leftJoin` sur une chaîne de relations
 
 ```javascript 
 GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin={relation1}/{relation2}/...
-GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes/operations
 
-/*
-|matricule|nom|prenom|age|salaire|gender|comptes_numero|comptes_solde|comptes_libelle|operations_id|operations_libelle
-*/
+GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes/operations
+// |matricule|nom|prenom|age|salaire|gender|comptes_numero|comptes_solde|comptes_libelle|operations_id|operations_libelle
 ```
 
 Exemple 3 : Filtrer le résultat d'un `leftJoin`
