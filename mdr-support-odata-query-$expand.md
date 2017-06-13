@@ -22,6 +22,10 @@ GET {hostname}/data/mdr/{namespace}/odata/Client(3)?$expand=comptes($select=nume
 GET {hostname}/data/mdr/{namespace}/odata/Client(3)?$expand=comptes,adresses 
 // Récupérer le client 3 avec ses comptes et ses adresses
 ```
+```
+GET {hostname}/data/mdr/{namespace}/odata/Client(3)?$expand=comptes($expand=operations) 
+// Récupérer le client 3 avec ses comptes et les opérations de chaque compte
+```
 
 
 
