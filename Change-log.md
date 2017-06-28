@@ -1,3 +1,12 @@
+June 28, 2017,
+* Tabs binded
+* Colspan for totals
+* Review of build system (group by theme)
+* Stateful protocol
+* Lookups in grid
+* Review of notification system
+
+
 March 23, 2017
 * [Business Rules](./Business-Rules)
 * [Bind tabs](./Bind-tabs-to-an-enum)
