@@ -5,6 +5,7 @@ June 28, 2017,
 * Stateful protocol
 * Lookups in grid
 * Review of notification system
+* Master-detail grids
 
 
 March 23, 2017
