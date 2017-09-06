@@ -3,7 +3,11 @@ l'option **$format** permet d'obtenir le résultat sous l'un des format suivant 
   * text/csv
   * fichier gzip
 
-Synthaxe : **$format={format}**
+Synthaxe : 
+
+**$format=text/csv** // retourne text csv 
+**$format=csv.gzip** // retourne un fichier csv gzipped
+**$format=gzip** // retourne un fichier json gzipped
 
 
 ```
