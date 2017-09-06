@@ -116,7 +116,9 @@ Un tableau d'index (un index unique ou pas)
             "foreignKey": "idXXX", // Clé étranger dans l'entité en relation avec celui-ci
             "key" : "prop1", // Clé correspondant à cette entité
             "multiplicity": "many", // Multiplicité ("many" | "one"). Par défaut "many"
-            "inverseRel": "yyy" // Nom de la propriété de navigation inverse
+            "inverseRel": "yyy", // Nom de la propriété de navigation inverse
+            "createDbFK" : true,// pour créer physiquement dans la base de données une FK associée à une relation par défaut la valeur est à false  
+            "onDelete" : "cascade" // pour définir une règle de suppression par défaut aucune action  les régles possible : cascade, noAction, setNull, setDefault 
         },
         "relation2" : {},
         ...
