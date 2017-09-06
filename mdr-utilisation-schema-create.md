@@ -23,7 +23,7 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
     "properties": { // Propriétés de l'entités
         "prop1": { 
            "type": "string", // Type (integer, number, string, boolean)
-           "format": "code", // Format (int64, int16, money, code, memo, date, date-time, stream, reate, uuid, email, hostname, uri, regex, ipv4, ipv6)
+           "format": "code", // Format (int64, int16, money, code, memo, date, date-time, stream, reate, uuid, email, hostname, uri, regex, ipv4, ipv6,json)
            "title": "Matricule", // Titre
            "precision": 10, // Nombre de chiffre total
            "decimals": 2, // Nombre de chiffre après la décimale,
