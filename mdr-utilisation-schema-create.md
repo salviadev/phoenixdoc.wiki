@@ -93,8 +93,8 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
   Le MDR : 
     
     * Ajoute une propriété parentId dans le schéma du propriété X . 
-    * Créer une fk sur ParentId qui référence le champ id du l'entité A ( ce qui permet la navigation du A vers X ).
-    * Créer automatiquement une relation de navigation invisible de X vers A qui par convention va s'appeler 
+    * Crée une fk sur ParentId qui référence le champ id du l'entité A ( ce qui permet la navigation du A vers X ).
+    * Crée automatiquement une relation de navigation invisible de X vers A qui par convention va s'appeler 
        'parentObject' (qui sera un objet simple et non un array)
 
 
