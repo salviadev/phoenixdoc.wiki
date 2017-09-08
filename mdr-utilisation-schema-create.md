@@ -89,10 +89,12 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
 **Remarques :** 
 * les propriétés complexes sont utilisées pour générer les compositions . 
   exemple : pour une entité A qui possède une propriété complexe X 
+  
   Le MDR : 
-    Ajoute une propriété parentId dans le schéma du propriété X . 
-    Créer une fk sur ParentId qui référence le champ id du l'entité A ( ce qui permet la navigation du A vers X ).
-    Créer automatiquement une relation de navigation invisible de X vers A qui par convention va s'appeler 
+    
+    * Ajoute une propriété parentId dans le schéma du propriété X . 
+    * Créer une fk sur ParentId qui référence le champ id du l'entité A ( ce qui permet la navigation du A vers X ).
+    * Créer automatiquement une relation de navigation invisible de X vers A qui par convention va s'appeler 
        'parentObject' (qui sera un objet simple et non un array)
 
 
