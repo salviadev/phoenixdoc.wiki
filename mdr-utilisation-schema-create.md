@@ -84,6 +84,12 @@ Dans la création d'une entité, on cherchera surtout à définir dans l'entité
     ...
 }
 ```
+*************
+
+**Remarques :** 
+* les propriétés complexes sont utilisés pour générer les compositions . 
+
+*************
 
 ## 2. Clé primaire d'entité
 
