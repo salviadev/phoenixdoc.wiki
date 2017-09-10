@@ -79,7 +79,8 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 ```
 
 * Le namespace `$admin` est un namespace particulié où on paramètre le stockage de modèles (schémas) de tous les namespaces. On y paramètre la base de stockage de modèles.
-* Ensuite, vient le paramétrage des namespaces ordinaires.
+* Ensuite, vient le paramétrage des namespaces ordinaires. les namespaces peuvent être  sauvegardés en dur dans le 
+  fichier config ou bien gérer dynamiquement dans la table mdr_namespaces via l'api /odata/$namespaces 
 
 ##### Autres possibilités sur la configuration de données d'une namespace 
 
