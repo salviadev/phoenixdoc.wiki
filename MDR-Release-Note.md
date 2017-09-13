@@ -1,3 +1,43 @@
+## 2017-09-11
+* 634 : aggregate=$distinct
+* FIX 635 : GET sur .../odata/<entity>/$count renvoi une erreur 500 <entity>.id n'existe pas
+
+## 2017-09-06
+* 613 : GET many permet de spécifier $format=csv;gzip (csv gziped) ou gzip (json gziped)
+* 616 : API administration des namespace (permet de créer dynamiquement des namespaces)
+* FIX 625 : casse non respecté dans le $metadata pour base PostgreSQL
+* FIX 618 : dans le mode multitenant isolated ordre création des entités non respecté
+
+## 2017-07-26
+* 615 : relation automatique d'une sous-entité vers le parent avec le nom 'parentObject'
+* 611 : support type natif json de PostgreSQL
+* 588 : support contrainte FK dans SGBD pour une relation
+* 548 : support $levels dans $expand
+* FIX 614 : requête $count=true sur un namespace multiTenant=none ne valorise pas odata.count dans la réponse
+* FIX 617 : base Postgres renvoie les noms de propriété tout en minuscule
+* FIX 622 : filtre id IN + $expand renvoie une erreur 500 nom 'id' ambigü
+
+## 2017-06-08
+* FIX 612: BATCH UPDATE sur plusieurs instances d'une entité ne met à jour qu'une seule
+
+## 2017-05-15
+* FIX 610 : $entities(id) fonctionne pour DELETE mais pas pour GET
+* 566 : support If-Match concurrency check dans le header de PUT et PATCH (hors JSON-patch)
+* 578 : $filter ou $select sur sous-entité est possible sans spécifier $expand
+
+## 2017-05-10
+* 583 : possibilité d'appliquer un leftJoin sur une chaine de relations (leftJoin=rel1/rel2/rel3/...)
+* 580 : support de wildcard dans opérateur Contains (comme un SQL LIKE)
+* 576 : possibilité d'insérer des données inter-tenant (identifié par tenantId=0) dans une entité multitenant
+* FIX 599 : BATCH ne supporte pas un add sur une entité
+* FIX : BATCH ne supporte pas un remove sur une entité
+
+## 2017-05-02
+* 582 : support $expand imbriqué
+* 586 : support Prefer autoExpand sur GET many
+* 587 : Prefer autoExpand est maintenant récursif
+* 596 : le tenanId est obligatoire ; BATCH vérifie maintenant que le paramètre est bien présent dans la requête
+
 ## 2017-04-18
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
      * [Json patch, historisation et traitement batch](./mdr-support-json-patch-historisation)
