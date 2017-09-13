@@ -82,12 +82,16 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 * Ensuite, vient le paramétrage des namespaces ordinaires. les namespaces peuvent être  sauvegardés en dur dans le 
   fichier config ou bien gérer dynamiquement dans la table mdr_namespaces via l'api --/odata/$namespaces.
   l'api gère la création , la suppression, la modification et le renommage des namespaces .
-    -- Pour la suppression ou la modification l'url est --/odata/$namespaces('_nameSpace')
-    -- Pour la création il faut faire un POST --/odata/$namespaces avec l'objet suivant : 
-          {
+   
+      -- Pour la suppression ou la modification l'url est --/odata/$namespaces('_nameSpace')
+      
+      -- Pour la création il faut faire un POST --/odata/$namespaces avec l'objet suivant : 
+      ```
+         {
             "_nameSpace" : "", // string le nom du nameSpace
              "config": {} // objet qui décrit la configuration 
           }
+      ```
  
       
   
