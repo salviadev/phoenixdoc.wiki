@@ -14,6 +14,10 @@
        * Id format int64 (563)
        * clé naturelle sur sous-entité (564)
 
+## 2017-02-07
+* support syntaxe odata {sous-entite}/{prop} dans $filter et $select de l'entité principale
+* FIX : $select imbriqué dans $expand génère une erreur id non liée
+
 01 Fevrier 2017
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
      * leftJoin et innerJoin ([Extentions odata](./mdr-extensions-odata)),
