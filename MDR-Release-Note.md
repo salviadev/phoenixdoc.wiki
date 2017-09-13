@@ -4,7 +4,7 @@
 
 ## 2017-09-06
 * 613 : [GET many permet de spécifier $format=csv;gzip (csv gziped) ou gzip (json gziped)](./mdr-support-odata-query-$format)
-* 616 : [API administration des namespace (permet de créer dynamiquement des namespaces)](./https://github.com/salviadev/phoenixdoc/wiki/mdr-installation-parametrage)
+* 616 : [API administration des namespace (permet de créer dynamiquement des namespaces)](./mdr-installation-parametrage)
 * FIX 625 : casse non respecté dans le $metadata pour base PostgreSQL
 * FIX 618 : dans le mode multitenant isolated ordre création des entités non respecté
 
