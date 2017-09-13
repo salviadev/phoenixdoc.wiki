@@ -49,13 +49,13 @@
 
 ## 2017-04-04
 * FIX 589 un PATCH au fomat json-patch fait planter le serveur
-* 252 support du batch au format json-patch (POST {baseUrl}/odata/json-patch-batch)
+* 252 [support du batch au format json-patch (POST {baseUrl}/odata/json-patch-batch)](./mdr-support-json-patch-historisation)
 
 ## 2017-03-29
 * FIX : 581 PUT d'une entité avec sous-entité provoque une erreur 500 conversion date
 * FIX : 584 suppression d'une vue ne supprime pas dans la base
 * FIX : 585 update d'une vue ne recréé pas la vue dans la base
-* 251 - suppport PATCH de type "application/json-patch+json"
+* [251 - suppport PATCH de type "application/json-patch+json"](./mdr-support-json-patch-historisation)
 
 ## 2017-03-14
 * FIX : GET avec $expand renvoi un mauvais format de date-time pour les propriétés de type date-time (#579)
@@ -76,7 +76,7 @@
        * clé naturelle sur sous-entité (564)
 
 ## 2017-02-07
-* support syntaxe odata {sous-entite}/{prop} dans $filter et $select de l'entité principale
+* [support syntaxe odata {sous-entite}/{prop} dans $filter et $select de l'entité principale](./mdr-support-odata-query-$filter)
 * FIX : $select imbriqué dans $expand génère une erreur id non liée
 
 ## 2017-02-01
