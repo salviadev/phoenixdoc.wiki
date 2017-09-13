@@ -3,7 +3,7 @@
 * FIX 635 : GET sur .../odata/<entity>/$count renvoi une erreur 500 <entity>.id n'existe pas
 
 ## 2017-09-06
-* 613 : GET many permet de spécifier $format=csv;gzip (csv gziped) ou gzip (json gziped)
+* 613 : [GET many permet de spécifier $format=csv;gzip (csv gziped) ou gzip (json gziped)](.//mdr-support-odata-query-$format)
 * 616 : API administration des namespace (permet de créer dynamiquement des namespaces)
 * FIX 625 : casse non respecté dans le $metadata pour base PostgreSQL
 * FIX 618 : dans le mode multitenant isolated ordre création des entités non respecté
