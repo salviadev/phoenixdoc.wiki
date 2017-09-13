@@ -1,3 +1,4 @@
+* [MDR Release Note](./MDR-Release-Note)
 * [Introduction](./mdr-introduction)
 * [Installation et paramétrage](./mdr-installation-parametrage)
 * [Utilisation](./mdr-utilisation)
@@ -10,6 +11,6 @@
 * [Administration](./MDR-Administration)
 * [Aggregations](./Aggregations)
 * [Odata Extensions](./Odata-Extensions)
-* [MDR Release Note](./MDR-Release-Note)
+
 
 [Back to Home](./)
