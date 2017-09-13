@@ -10,6 +10,6 @@
 * [Administration](./MDR-Administration)
 * [Aggregations](./Aggregations)
 * [Odata Extensions](./Odata-Extensions)
-* [MDR Release Note](./mdr-logs)
+* [MDR Release Note](./MDR Release Note)
 
 [Back to Home](./)
