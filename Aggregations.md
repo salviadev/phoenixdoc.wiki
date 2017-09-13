@@ -17,6 +17,9 @@ Structure:
 ```
 select count(*) as count from SpoOperation
 http://localhost:7000/sms/odata/SpoOperation?tenantId=1&aggregate=$count() as count
+
+select distinct lib as Information  from SpoOperation
+http://localhost:7000/sms/odata/SpoOperation?tenantId=1&aggregate=$distinct lib as Information 
 ```
 ```json
 {"value":[{"count":4}]}
