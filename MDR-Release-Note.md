@@ -9,10 +9,10 @@
 * FIX 618 : dans le mode multitenant isolated ordre création des entités non respecté
 
 ## 2017-07-26
-* 615 : relation automatique d'une sous-entité vers le parent avec le nom 'parentObject'
-* 611 : support type natif json de PostgreSQL
-* 588 : support contrainte FK dans SGBD pour une relation
-* 548 : support $levels dans $expand
+* 615 : [relation automatique d'une sous-entité vers le parent avec le nom 'parentObject'](./mdr-utilisation-schema-create)
+* 611 : [support type natif json de PostgreSQL](./mdr-utilisation-schema-create)
+* 588 : [support contrainte FK dans SGBD pour une relation](./mdr-utilisation-schema-create)
+* 548 : [support $levels dans $expand](./mdr-support-odata-query-$expand)
 * FIX 614 : requête $count=true sur un namespace multiTenant=none ne valorise pas odata.count dans la réponse
 * FIX 617 : base Postgres renvoie les noms de propriété tout en minuscule
 * FIX 622 : filtre id IN + $expand renvoie une erreur 500 nom 'id' ambigü
@@ -22,8 +22,8 @@
 
 ## 2017-05-15
 * FIX 610 : $entities(id) fonctionne pour DELETE mais pas pour GET
-* 566 : support If-Match concurrency check dans le header de PUT et PATCH (hors JSON-patch)
-* 578 : $filter ou $select sur sous-entité est possible sans spécifier $expand
+* 566 : [support If-Match concurrency check dans le header de PUT et PATCH (hors JSON-patch)](./mdr-numéros-automatiques)
+* 578 : [$filter ou $select sur sous-entité est possible sans spécifier $expand](./mdr-support-odata-query-$filter)
 
 ## 2017-05-10
 * 583 : possibilité d'appliquer un leftJoin sur une chaine de relations (leftJoin=rel1/rel2/rel3/...)
