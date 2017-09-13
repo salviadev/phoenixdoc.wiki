@@ -1,5 +1,5 @@
 ## 2017-09-11
-* 634 : aggregate=$distinct
+* 634 : [aggregate=$distinct] (./Aggregations)
 * FIX 635 : GET sur .../odata/<entity>/$count renvoi une erreur 500 <entity>.id n'existe pas
 
 ## 2017-09-06
