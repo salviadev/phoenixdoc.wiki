@@ -1,6 +1,27 @@
 ## 2017-04-18
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
      * [Json patch, historisation et traitement batch](./mdr-support-json-patch-historisation)
+## 2017-04-06
+* FIX 585 : création de VIEW injecte le champ id ce qui n'est pas souhaitable
+* FIX 591 : JSON-PATCH suppression enfant supprime en fait le parent
+* FIX 590 : JSON-PATCH dtm absent dans réponse
+* FIX 592 : réponse json-patch format date-time incorrect
+
+## 2017-04-04
+* FIX 589 un PATCH au fomat json-patch fait planter le serveur
+* 252 support du batch au format json-patch (POST {baseUrl}/odata/json-patch-batch)
+
+## 2017-03-29
+* FIX : 581 PUT d'une entité avec sous-entité provoque une erreur 500 conversion date
+* FIX : 584 suppression d'une vue ne supprime pas dans la base
+* FIX : 585 update d'une vue ne recréé pas la vue dans la base
+* 251 - suppport PATCH de type "application/json-patch+json"
+
+## 2017-03-14
+* FIX : GET avec $expand renvoi un mauvais format de date-time pour les propriétés de type date-time (#579)
+
+## 2017-03-13
+* FIX : PATCH, PUT d'une entité avec sous-entité provoque une erreur 500 suite renommage parent id (#577)
 
 ## 2017-03-03
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
