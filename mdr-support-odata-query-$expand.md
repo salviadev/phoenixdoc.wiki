@@ -27,6 +27,9 @@ GET {hostname}/data/mdr/{namespace}/odata/Client(3)?$expand=comptes($expand=oper
 // Récupérer le client 3 avec ses comptes et les opérations de chaque compte
 ```
 
+**Cas particulier d'un `$expand` (`$levels`)** : 
+
+Une table avec la relation sur lui même : parent avec la relation enfants. Le `$levels` nous permet de préciser à combien de niveau on souhaite s'arrêter de faire la jointure : on peut mettre une valeur numérique ou "max"
 
 
 
