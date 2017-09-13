@@ -26,17 +26,17 @@
 * 578 : [$filter ou $select sur sous-entité est possible sans spécifier $expand](./mdr-support-odata-query-$filter)
 
 ## 2017-05-10
-* 583 : possibilité d'appliquer un leftJoin sur une chaine de relations (leftJoin=rel1/rel2/rel3/...)
-* 580 : support de wildcard dans opérateur Contains (comme un SQL LIKE)
+* 583 : [possibilité d'appliquer un leftJoin sur une chaine de relations (leftJoin=rel1/rel2/rel3/...)](.//mdr-extensions-odata)
+* 580 : [support de wildcard dans opérateur Contains (comme un SQL LIKE)](./mdr-support-odata-query-$filter)
 * 576 : possibilité d'insérer des données inter-tenant (identifié par tenantId=0) dans une entité multitenant
 * FIX 599 : BATCH ne supporte pas un add sur une entité
 * FIX : BATCH ne supporte pas un remove sur une entité
 
 ## 2017-05-02
-* 582 : support $expand imbriqué
-* 586 : support Prefer autoExpand sur GET many
-* 587 : Prefer autoExpand est maintenant récursif
-* 596 : le tenanId est obligatoire ; BATCH vérifie maintenant que le paramètre est bien présent dans la requête
+* 582 : [support $expand imbriqué](./mdr-support-odata-query-$expand)
+* 586 : [support Prefer autoExpand sur GET many](./mdr-numéros-automatiques)
+* 587 : [Prefer autoExpand est maintenant récursif](./mdr-numéros-automatiques)
+* 596 : [le tenanId est obligatoire ; BATCH vérifie maintenant que le paramètre est bien présent dans la requête](./mdr-support-json-patch-historisation)
 
 ## 2017-04-18
 * [Ajout des nouvelles fonctionnalités](./MDR) avec des parties comme :
