@@ -7,7 +7,7 @@ Synthaxe :
 
 **$format=text/csv** // retourne text csv 
 
-**$format=csv.gzip** // retourne un fichier csv gzipped
+**$format=csv;gzip** // retourne un fichier csv gzipped
 
 **$format=gzip** // retourne un fichier json gzipped
 
