@@ -45,6 +45,7 @@ let app = express();
 let config: any = JSON.parse(fs.readFileSync("./config.json", 'utf8'));
 let port = process.env.port || config.server.port || 1337;
 
+// config.serviceRoute.appContext = {};
 serviceRoute.init(app, config.serviceRoute);
 
 app.listen(port, function () {
