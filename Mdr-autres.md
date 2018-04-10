@@ -57,14 +57,14 @@ ETag : "xxx"
 * [Etag](https://en.wikipedia.org/wiki/HTTP_ETag)
 
 ## 4. Download de données
-Il permet de télécharger les données d'un tenant dans une base. Les données sont téléchargées dans un zip qui contient : 
+Support du téléchargement du contenu d'une source de données sous format json dans un ZIP. Le zip contient : 
 * un script pour uploader les données,
-* un fichier pour chaque entité contenant les données du tenant.
+* un fichier pour chaque entité contenant les données
 
 ```javascript
-.../{namespace}/api/download?tenantId=1&format=odata&expandEntity=true
+.../{namespace}/api/download?expandEntity=true
 ```
-* format (optionnel) : données récupérées sous format odata,
+
 * expandEntity (optionnel) : active l'auto-expand sur les entités
 
 
