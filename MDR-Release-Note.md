@@ -39,7 +39,7 @@
 
 ## 2017-11-28
 * FIX 669 : Annulation de changement ou de suppression d'entité en cours en cas d'erreur SGBD
-* 663 : Support du téléchargement du contenu d'une source de données sous format json dans un ZIP (MDR/{namespace}/download?expandEntity=true)
+* 663 : [Support du téléchargement du contenu d'une source de données sous format json dans un ZIP (MDR/{namespace}/download?expandEntity=true)](./mdr-autres)
 
 ## 2017-11-16
 * FIX 672 : la requête sql générant une erreur ajoutée dans le message d'erreur
@@ -107,8 +107,8 @@
 
 ## 2017-05-02
 * 582 : [support $expand imbriqué](./mdr-support-odata-query-$expand)
-* 586 : [support Prefer autoExpand sur GET many](./mdr-numéros-automatiques)
-* 587 : [Prefer autoExpand est maintenant récursif](./mdr-numéros-automatiques)
+* 586 : [support Prefer autoExpand sur GET many](./mdr-autres)
+* 587 : [Prefer autoExpand est maintenant récursif](./mdr-autres)
 * 596 : [le tenanId est obligatoire ; BATCH vérifie maintenant que le paramètre est bien présent dans la requête](./mdr-support-json-patch-historisation)
 
 ## 2017-04-18
