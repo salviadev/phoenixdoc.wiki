@@ -1,5 +1,4 @@
 ## 1. Numéros automatiques : fonction `NextId()`
-
 Offre la possibilité de générer une ou plusieurs clé(s) (integer) auto incrémenté(s). Par exemple, sur un POST si l'entité n'a pas de clé (id non renseigné) le MDR lui attribuera automatiquement un numéro unique croissant. Mais si sur le POST l'entité a une clé renseigné, elle doit être unique sinon la requête sera rejeté. 
 
 Donc avec cette fonction, le client pourra obtenir le ou les prochains id : 
@@ -56,6 +55,17 @@ ETag : "xxx"
 **Utils** :
 * [If-Match](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/If-Match)
 * [Etag](https://en.wikipedia.org/wiki/HTTP_ETag)
+
+## 4. Download de données
+Il permet de télécharger les données d'un tenant dans une base. Les données sont téléchargées dans un zip qui contient : 
+* un script pour uploader les données,
+* un fichier pour chaque entité contenant les données du tenant.
+
+```javascript
+.../{namespace}/api/download?tenantId=1&format=odata&expandEntity=true
+```
+* format (optionnel) : données récupérées sous format odata,
+* expandEntity (optionnel) : active l'auto-expand sur les entités
 
 
 ***
