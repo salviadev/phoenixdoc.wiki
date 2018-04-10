@@ -7,6 +7,7 @@
 * [Extensions odata](./mdr-extensions-odata)
 * [Numéros automatiques](./mdr-numéros-automatiques)
 * [Erreurs](./Mdr-erreurs)
+* [Autres](./Mdr-autres)
 * [Documentations](./mdr-documentations)
 * [Administration](./MDR-Administration)
 * [Aggregations](./Aggregations)
