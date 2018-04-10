@@ -5,7 +5,6 @@
 * [Support odata](./mdr-support-odata)
 * [Support json patch, historisation et traitement batch](./mdr-support-json-patch-historisation)
 * [Extensions odata](./mdr-extensions-odata)
-* [Numéros automatiques](./mdr-numéros-automatiques)
 * [Erreurs](./Mdr-erreurs)
 * [Autres](./Mdr-autres)
 * [Documentations](./mdr-documentations)
