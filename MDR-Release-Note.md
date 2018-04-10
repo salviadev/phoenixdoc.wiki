@@ -1,3 +1,76 @@
+## 2018-04-09
+* FIX 668 : erreur sur modification d'une colonne reférencé (type, agrandissement) du schema d'entité
+* FIX 702 : rollback de patch contenant des erreurs dans une base sql server (transaction)
+
+## 2018-03-20
+* FIX 700 : erreur sur l'upload de schéma dans le cas d'une base isolated
+
+## 2018-03-14
+* FIX 699 : dans le service patch ou batch, l'opération add et replace produit le même résultat sur une propriété simple d'un objet
+* FIX 698 : on garde une pool de connexion par base de données
+* FIX 697 : support de la propriété host et server dans la configuration de connexion d'un namespace
+
+## 2018-03-07
+* FIX 696 : Requête avec innerJoin et aggregate ne tient pas compte de l'aggregate
+
+## 2018-03-02
+* FIX 695 : erreur sur la récupération de gros volume de données par get many
+
+## 2018-03-01
+* FIX 694 : ../odata/Entity/NextId() retourne des valeurs en format string en postgres
+* FIX 693 : date affichée est décalée dans le temps du date stockée en base à l'interrogation
+
+## 2018-02-23
+* FIX 692 : abscence du tenantId dans les relations dans le cas du multiTenant à shared
+
+## 2018-02-21
+* FIX 691 : combinaison de $expand et $top ne retourne pas le résultat attendu
+
+## 2018-01-29
+* FIX 686 : warning produit par le service download de base de données causé par une promesse non attendu
+* FIX 680 : vues exclues dans le résulat du service download de base de données
+* FIX 679 : colonne tenantId renseigné dans un mode tenant isolé
+
+## 2018-01-11
+* FIX 687 : données d'une composition imbriquée dans une autre ne sont pas prises dans une importation de données : POST ../api/upload/Entity
+
+## 2017-11-30
+* FIX 677 :  Requête get avec $count et $top ne donne pas le bon compte : get ../odata/Entity?$count=true&$top=10
+
+## 2017-11-28
+* FIX 669 : Annulation de changement ou de suppression d'entité en cours en cas d'erreur SGBD
+* 663 : Support du téléchargement du contenu d'une source de données sous format json dans un ZIP (MDR/{namespace}/download?expandEntity=true)
+
+## 2017-11-16
+* FIX 672 : la requête sql générant une erreur ajoutée dans le message d'erreur
+* FIX 671 : POST sur .../odata/json-patch-batch avec une base msql renvoie une erreur 500 avec le message d'érreur de la dernière ligne de la requête sql 
+
+## 2017-11-07
+* FIX 662 : $count avec $filter sur une requête impbriquée produit une erreur 500 ($count=true&$filter=fields/code eq 'aa')
+
+## 2017-10-24
+* FIX 659 : mise à jour du nom de la fonction lookup du module mime renommé en getType
+* FIX 660 : erreur 400 sur l'upload de données binaires avec clé de type string : post .../odata/Image(name='xxxxx')
+
+## 2017-10-18
+* FIX 613 : on a complété la fiche 613 : GET many permet de spécifier $format=csv;gzip (csv gziped) ou gzip (json gziped)
+
+## 2017-10-11
+* FIX 653 : POST d’une entité avec imbrication et option manualUpdate renvoie erreur 500
+* FIX 654 : base système SQL SERVER le MDR plante au démarrage avec erreur sur _dtm
+
+## 2017-10-05
+* FIX 650 : comportement différent entre Postgress et MS SQL pour 1 entité no multitenant dans un nampespace isolated
+* FIX 649 : suppression des tables ne respecte pas l'ordre chronologique inverse
+* FIX 648 : changement type sur colonne Postgres renvoie erreur 500
+
+## 2017-09-22
+* FIX 647 : mots clés dans chaine de caractères renvoie erreur 500
+
+## 2017-09-19
+* FIX 641 : entités imbriqués à plus de 2 niveaux
+* FIX 642 : multiTenant isolated avec Postgres
+
 ## 2017-09-11
 * 634 : [aggregate=$distinct](./Aggregations)
 * FIX 635 : GET sur .../odata/<entity>/$count renvoi une erreur 500 <entity>.id n'existe pas
