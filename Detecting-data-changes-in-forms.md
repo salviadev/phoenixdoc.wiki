@@ -6,12 +6,12 @@ To be able to manage the enable/disable state of the button 'save' you have to m
 
 ```
 {
-	"links": {
-		"save": {
-			"title": "Appliquer",
-			"isSave": true
-		}
-	}
+  "links": {
+    "save": {
+      "title": "Appliquer",
+      "isSave": true
+    }
+  }
 }
 
 ```
