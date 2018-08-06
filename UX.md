@@ -35,7 +35,7 @@
 * [Sync Dataset](Sync-Dataset)
 * [Navigation actions](Navigation-actions)
 * [Detecting data changes in forms](Detecting-data-changes-in-forms)
-
+* [Information messages](Information-messages)
 
 ### Modules
 * [Widget definition](Widget-definition)
