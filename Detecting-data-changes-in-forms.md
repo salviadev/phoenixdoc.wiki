@@ -1,6 +1,6 @@
 The model in SyncForm has the `isContainerModified` property which indicates that there are changes and the save action is enable.
 
-### Save/Apply action.
+### Save/Apply action
 
 To be able to manage the enable/disable state of the button 'save' you have to mark in the schema which action is the action save. To do that you have to put `"isSave" : true`
 
@@ -15,3 +15,5 @@ To be able to manage the enable/disable state of the button 'save' you have to m
 }
 
 ```
+
+### Navigation actions
