@@ -18,9 +18,11 @@ To be able to manage the enable/disable state of the button 'save' you have to m
 
 ### Display a warning message when trying to navigate to another page
 
-Pour naviguer sur une autre page dans le controlleur il faut faire :  
 
-```
+To navigate on another page in the controller you have to do something like that:  
+
+```javascript
+  _link.execLink({ $page: 'ponderation/ponderation', $replace: false, $isDetail: true }, {}, { operation: ctx.$url.operation });
 ```
 
 [Back to UX Home](./UX)
