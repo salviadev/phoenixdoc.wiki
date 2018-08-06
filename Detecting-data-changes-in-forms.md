@@ -22,9 +22,18 @@ To be able to manage the enable/disable state of the button 'save' you have to m
 To navigate on another page in the controller you have to do something like that:  
 
 ```javascript
-_link.execLink({ $page: 'ponderation/ponderation', $replace: false, $isDetail: true }, {}, { operation: 'stade' });
+_link.execLink({ $page: 'ponderation', $replace: false, $isDetail: true }, {}, { operation: 'stade' });
+
+```
+To have a confirmation message when there are changes you must add `$checkForChanges` and `$form`.
+
+```javascript
+_link.execLink({ $page: 'ponderation', $replace: false, $isDetail: true, $checkForChanges: true, $form: form}, {}, { operation: 'stade' });
+
 ```
 
+
 [Back to UX Home](./UX)
+
 
 
