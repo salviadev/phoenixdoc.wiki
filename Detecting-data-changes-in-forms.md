@@ -1,0 +1,1 @@
+The model in SyncForm has the `isContainerModified` property which indicates that there are changes and the save action is enable.
