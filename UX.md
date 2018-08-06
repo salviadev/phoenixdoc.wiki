@@ -30,6 +30,12 @@
 * [Business Rules](./Business-Rules)
 * [Partial validate](./Partial-validate)
 
+### Sync Forms
+
+* [Sync Dataset](Sync-Dataset)
+* [Detecting data changes in forms](Detecting-data-changes-in-forms)
+
+
 ### Modules
 * [Widget definition](Widget-definition)
 * [Dataset definition](Dataset-definition)
