@@ -33,6 +33,7 @@
 ### Sync Forms
 
 * [Sync Dataset](Sync-Dataset)
+* [Navigation actions](Navigation-actions)
 * [Detecting data changes in forms](Detecting-data-changes-in-forms)
 
 
