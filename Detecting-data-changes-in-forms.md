@@ -16,4 +16,11 @@ To be able to manage the enable/disable state of the button 'save' you have to m
 
 ```
 
-### Navigation actions
+### Display a warning message when trying to navigate to another page
+
+Pour naviguer sur une autre page dans le controlleur il faut faire :  
+
+```
+```
+
+
