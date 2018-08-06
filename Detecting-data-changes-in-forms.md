@@ -23,4 +23,6 @@ Pour naviguer sur une autre page dans le controlleur il faut faire :
 ```
 ```
 
+[Back to UX Home](./UX)
+
 
