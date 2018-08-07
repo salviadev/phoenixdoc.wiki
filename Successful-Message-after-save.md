@@ -9,7 +9,7 @@ To display a successful message after executing an action you must add the  `suc
     }
   }
 }
-
+```
 
 The successful dialog box has a title and a message.
 
