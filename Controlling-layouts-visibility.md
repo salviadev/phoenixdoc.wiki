@@ -1,5 +1,5 @@
 * [Controling visibility of a layout using the state isHidden](#controling-visibility-of-a-layout-using-the-state-ishidden)
-* [Controling visibility of a layout using the value of a property](eurl)
+* [Controling visibility of a layout using the value of a property](#controling-visibility-of-a-layout-using-the-value-of-a-property)
 
 ## Controling visibility of a layout using the state `isHidden`
 
