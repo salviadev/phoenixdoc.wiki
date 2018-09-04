@@ -35,9 +35,9 @@ In grid options, set "total" property :
 		"vertical": true
 	},
 	"total": {
-		"property": "Summary",
-                 "firstTotal": "PV",
-		"field": "Name"
+		"property": "Summary", // or  "SummaryObj"
+                "firstTotal": "PV", 
+		"field": "Name" // Title of total line
 	},
 	"selecting": {
 		"row": true
