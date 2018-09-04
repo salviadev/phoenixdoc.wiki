@@ -2,7 +2,7 @@
 
 ## Schema
 Summary property must be array or an object type  :
-```json
+```application/json
 {
         "properties": {
 		"Pokemons": {
