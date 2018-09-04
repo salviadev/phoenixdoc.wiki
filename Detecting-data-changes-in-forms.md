@@ -19,7 +19,7 @@ To manage the enable/disable state of the button 'save' you must mark in the sch
 ### Display a warning message when trying to navigate to another page
 
 
-To navigate on another page in the controller you have to do something like that:  
+Normally, to navigate to another page in the controller you have  something like that:  
 
 ```javascript
 _link.execLink({ $page: 'ponderation'}, {}, { operation: 'stade' });
