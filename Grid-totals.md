@@ -2,25 +2,25 @@
 
 ## Schema
 Summary property must be array or an object type  :
-```application/json
+```json
 {
-        "properties": {
-		"Pokemons": {
-			"type": "array",
-			"items": {
-				"$ref": "#/definitions/Pokemon"
-			}
-		},
-		"Summary": {
-			"type": "array",
-			"items": {
-				"$ref": "#/definitions/Pokemon"
-			}
-		},
-		"SummaryObj": {
-			"$ref": "#/definitions/Pokemon"
-		}
-	}
+    "properties": {
+        "Pokemons": {
+            "type": "array",
+            "items": {
+                "$ref": "#/definitions/Pokemon"
+            }
+        },
+        "Summary": {
+            "type": "array",
+            "items": {
+                "$ref": "#/definitions/Pokemon"
+            }
+        },
+        "SummaryObj": {
+            "$ref": "#/definitions/Pokemon"
+        }
+    }
 }
 ```
 ## Form
