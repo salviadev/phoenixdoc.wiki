@@ -2,7 +2,7 @@ In the case of  SyncForms, the model  has the property `containerHasChanges`  wh
 
 ### Save/Apply action
 
-To be able to manage the enable/disable state of the button 'save' you have to mark in the schema which action is the action save. To do that you have to add `"isSave" : true`
+To manage the enable/disable state of the button 'save' you must mark in the schema which action is the action save. To do that you have to add `"isSave" : true`
 
 ```json
 {
