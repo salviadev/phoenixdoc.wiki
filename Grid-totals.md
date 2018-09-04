@@ -53,3 +53,5 @@ if (action.property === "$links.upd") {
 	data.Summary.get(0).PV = data.Summary.get(0).PV + 32;
 }
 ```
+
+[Back to Grid](./Grid)
