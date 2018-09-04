@@ -2,8 +2,9 @@
 
 ## Schema
 Summary property must be array or an object type  :
-``` json
-"properties": {
+```json
+{
+        "properties": {
 		"Pokemons": {
 			"type": "array",
 			"items": {
@@ -20,6 +21,7 @@ Summary property must be array or an object type  :
 			"$ref": "#/definitions/Pokemon"
 		}
 	}
+}
 ```
 ## Form
 In grid options, set "total" property :
