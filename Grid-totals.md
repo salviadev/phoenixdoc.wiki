@@ -1,5 +1,26 @@
-[Demo](http://salviadev.github.io/demos/grid-totals.html)
+[Demo](http://salviadev.github.io/ergo/ergo/index.html#!/demos/grid-totals?$inline=true)
 
+## Schema
+Summary property must be array or an object type  :
+``` json
+"properties": {
+		"Pokemons": {
+			"type": "array",
+			"items": {
+				"$ref": "#/definitions/Pokemon"
+			}
+		},
+		"Summary": {
+			"type": "array",
+			"items": {
+				"$ref": "#/definitions/Pokemon"
+			}
+		},
+		"SummaryObj": {
+			"$ref": "#/definitions/Pokemon"
+		}
+	}
+```
 ## Form
 In grid options, set "total" property :
 ``` javascript
