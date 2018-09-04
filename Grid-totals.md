@@ -1,4 +1,4 @@
-[Demo] (http://salviadev.github.io/demos/grid-totals.html)
+[Demo](http://salviadev.github.io/demos/grid-totals.html)
 
 ## Form
 In grid options, set "total" property :
