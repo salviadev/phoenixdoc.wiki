@@ -10,7 +10,7 @@ The Widget grid is used to show an array relationship as a grid.
 * [Action column](Action-column)
 * [Remove item column](Remove-column)
 * [Link column](Link-Column)
-* [Grid Totals](Grid-Totals)
+* [Grid Totals](Grid-totals)
 * [Controlling columns visibility](Controlling-columns-visibility)
 * [Custom Renderers](Custom-Renderers)
 * [Movable and resizable columns](Movable-and-resizable-columns)
