@@ -12,6 +12,21 @@
 }
 ```
 
+### Enums using a relation
+
+{
+  "$properties": {
+      "status": {
+          "$type" : "string",
+          "enum": {
+		"arrayProperty": "datasets.statusValues",
+		"code": "code",
+		"title": "libelle"
+	  }
+      } 
+  }  
+}
+
 ### Loading enums using an EnumManager
 
 
