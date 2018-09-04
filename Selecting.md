@@ -124,6 +124,6 @@ Options:
 }
 ```
 ## Demo
-[Demo](http://salviadev.github.io/demos/grid-selecting.html)
+[Demo](http://salviadev.github.io/ergo/ergo/index.html#!/demos/grid-selecting?$inline=true)
 
 [Back to Grid](./Grid)
