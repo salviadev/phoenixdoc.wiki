@@ -1,4 +1,4 @@
-The model in SyncForm has the `containerHasChanges` property which indicates that there are changes and the save action is enable.
+In the case of  SyncForms, the model  has the property `containerHasChanges`  which indicates that there are changes and the save action is enable.
 
 ### Save/Apply action
 
