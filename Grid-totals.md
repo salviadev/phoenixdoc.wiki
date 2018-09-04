@@ -24,6 +24,9 @@ Total property (Summary / SummaryObj) must be array or an object type  :
 }
 ```
 ## Form
+
+## Form with multiple totals 
+
 In grid options, set "total" property :
 ``` javascript
 "options": {
@@ -32,7 +35,9 @@ In grid options, set "total" property :
 		"vertical": true
 	},
 	"total": {
-		"property": "Summary"
+		"property": "Summary",
+                 "firstTotal": "PV",
+		"field": "Name"
 	},
 	"selecting": {
 		"row": true
@@ -49,32 +54,5 @@ In grid options, set "total" property :
 }
 ```
 
-## Schema
-Summary property must be array type :
-``` javascript
-"properties": {
-	"Pokemons": {
-		"type": "array",
-		"items": { "$ref": "#/definitions/Pokemon" }
-	},
-	"Summary": {
-		"type": "array",
-		"items": { "$ref": "#/definitions/Pokemon" }
-	}
-}
-```
-In many cases, schema grid = schema total.
-
-## Controller
-You have to know that "total" property isn't really binded to principal grid.
-"total" property is a new grid, acting like a summary grid, with a different display : (footer of principal grid)
-
-In this example, we update the summary grid like this :
-``` javascript
-if (action.property === "$links.upd") {
-	data.Summary.get(0).Price = data.Summary.get(0).Price + 20;
-	data.Summary.get(0).PV = data.Summary.get(0).PV + 32;
-}
-```
 
 [Back to Grid](./Grid)
