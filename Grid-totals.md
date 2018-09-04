@@ -1,7 +1,7 @@
 [Demo](http://salviadev.github.io/ergo/ergo/index.html#!/demos/grid-totals?$inline=true)
 
 ## Schema
-Total property (Summary / SummaryObj) must be array or an object type  :
+Total total property (Summary / SummaryObj) must be array or an object type  :
 ```json
 {
     "properties": {
