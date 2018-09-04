@@ -14,6 +14,11 @@
 
 ### Enums using a relation
 
+Values of enums are loaded from data.
+
+Schema: 
+
+```javascript
 {
   "$properties": {
       "status": {
@@ -26,6 +31,21 @@
       } 
   }  
 }
+```
+Data: 
+```javascript
+{
+  "datasets": {
+      "statusValues": [
+          { "code": "ok", "libelle": "OK"},
+          { "code": "error", "libelle": "eRROR"}
+      ] 
+  }
+  // ...  
+}
+```
+
+
 
 ### Loading enums using an EnumManager
 
