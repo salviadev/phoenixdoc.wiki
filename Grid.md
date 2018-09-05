@@ -6,7 +6,6 @@ The Widget grid is used to show an array relationship as a grid.
 * [Frozen (fixed) columns](Frozen-Columns)
 * [Vertical scrolling](Vertical-scrolling)
 * [Expression column](Expression-column)
-* [Odata List](Odata-List)
 * [Action column](Action-column)
 * [Remove item column](Remove-column)
 * [Link column](Link-Column)
@@ -16,6 +15,7 @@ The Widget grid is used to show an array relationship as a grid.
 * [Movable and resizable columns](Movable-and-resizable-columns)
 * [Tree Grid](Tree-Grid)
 * [Multi selection with drag & drop](Multi-selection-with-drag-&-drop)
+* [Odata List](Odata-List)
 
 
 [Back to UX Home](./UX)
