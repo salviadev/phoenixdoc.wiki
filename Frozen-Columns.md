@@ -37,6 +37,6 @@ Here the columns $index, Name and Type are frozen (always visible)
 ```
 
 ## Demo
-[Demo](http://salviadev.github.io/demos/grid-frozen-columns.html)
+[Demo](http://salviadev.github.io/ergo/ergo/index.html#!/demos/grid-frozen-columns?$inline=true)
 
 [Back to Grid](./Grid)
