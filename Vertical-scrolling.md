@@ -1,4 +1,4 @@
-* [Vertical scrolling](#Vertical-scrolling)
+* [Vertical scrolling](#vertical-scrolling)
 * [Demo](#demo)
 
 
