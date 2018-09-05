@@ -25,8 +25,6 @@ Total total property (Summary / SummaryObj) must be array or an object type  :
 ```
 ## Form
 
-## Grids with multiple totals 
-
 In grid options, set "total" property :
 ``` javascript
 "options": {
