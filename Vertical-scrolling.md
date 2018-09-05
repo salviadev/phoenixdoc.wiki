@@ -64,6 +64,6 @@ Schema :
 ```
 
 ## Demo
-[Demo](http://salviadev.github.io/demos/grid-scroll-y.html)
+[Demo](http://salviadev.github.io/ergo/ergo/index.html#!/demos/grid-vertical-scrolling?$inline=true)
 
 [Back to Grid](./Grid)
