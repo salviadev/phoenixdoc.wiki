@@ -26,11 +26,11 @@ Here the columns $index, Name and Type are frozen (always visible)
 		"allowFrozenColumns": true,
 		"columns": [
 			{ "$bind": "$index", "options": { "frozen": true, "width": 50 } },
-			{ "$bind": "Name", "options": { "frozen": true, "width": 200 } },
+			{ "$bind": "title", "options": { "frozen": true, "width": 200 } },
 			{ "$bind": "Type", "options": { "frozen": true, "width": 200 } },
-			{ "$bind": "DateOfBirth", "options": { "width": 300 } },
-			{ "$bind": "PV", "options": { "width": 450 } },
-			{ "$bind": "Price", "options": { "width": 800 } },
+			{ "$bind": "Date", "options": { "width": 300 } },
+			{ "$bind": "PriceHT", "options": { "width": 450 } },
+			{ "$bind": "PriceTTC", "options": { "width": 800 } },
 		]
 	}
 }
