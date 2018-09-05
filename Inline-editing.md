@@ -15,6 +15,6 @@ To disable the editing mode for a column,  you can set `editing` false for the c
 }
 ```
 
-[Demo](http://salviadev.github.io/demos/gridedit.html)
+[Demo](http://salviadev.github.io/ergo/ergo/index.html#!/demos/grid-inline-editing?$inline=true)
 
 [Back to Grid](./Grid)
