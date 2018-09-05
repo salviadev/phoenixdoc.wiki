@@ -1,5 +1,5 @@
 * [Vertical scrolling](#Vertical-scrolling)
-* [Demo](#Demo)
+* [Demo](#demo)
 
 
 ## Vertical scrolling
