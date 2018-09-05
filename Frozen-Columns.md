@@ -9,7 +9,7 @@ In the widget description, you need to :
 
 ## Description of widget example
 
-Here the columns $index, Name and Type have frozen state
+Here the columns $index, Name and Type are frozen (always visible)
 ```json
 {
 	"$bind": "Pokemon",
