@@ -4,9 +4,9 @@
 * Layout / Authoring
 * Schema
 * [Form Controller](./Form-Controller)
-* Ecrans: inline / modals
-* Navigation
-* Controls 
+
+### Ecrans:  Schema / Layout / Controller
+
 
 
 
