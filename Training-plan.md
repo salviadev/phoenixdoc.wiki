@@ -2,7 +2,7 @@
 ### Ecrans:  Schema / Layout / Controller
 * [Création d'un écran](./Page-with-a-Form)
 * Layout / Authoring
-* Schema
+* Schema (enums)
 * [Form Controller](./Form-Controller)
 * Ecran complexe
 
@@ -12,6 +12,12 @@
 * Grid with inline editing
 * Grid actions
 * Global Actions (Save / Cancel)
+
+### Controls
+* Navigation
+* Inline/Modal Forms
+* Controling blocks visibility
+* Controls
 
 
 
