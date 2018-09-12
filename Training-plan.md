@@ -5,7 +5,7 @@
 * Schema
 * [Form Controller](./Form-Controller)
 
-### Sample form
+### Sample List form
 * Grid with inline editing
 * Grid actions
 * Global Actions (Save / Cancel)
