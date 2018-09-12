@@ -1,7 +1,7 @@
 ### Create View Instance
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/CreateView.png)
 
-### RefeshView Instance
+### Refesh View Instance
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/RefreshView.png)
 
 ### User action
