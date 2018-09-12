@@ -6,7 +6,7 @@
 * [Form Controller](./Form-Controller)
 * Ecran complexe
 
-### Sample Form List
+### Form List
 * Sync Dataset (params)
 * Blocks with titles
 * Grid with inline editing
