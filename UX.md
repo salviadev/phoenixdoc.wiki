@@ -29,6 +29,8 @@
 * [Bind a model property to a block title](Bind-a-model-property-to-a-block-title)
 * [Business Rules](./Business-Rules)
 * [Partial validate](./Partial-validate)
+* [Form Controller](./Form-Controller)
+
 
 ### Sync Forms
 
