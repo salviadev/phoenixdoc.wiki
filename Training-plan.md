@@ -22,8 +22,8 @@
 
 Links:
 
-[Examples](https://github.com/salviadev/phoenix-ux)
-[Bootstrap](https://getbootstrap.com/)
+* [Examples](https://github.com/salviadev/phoenix-ux)
+* [Bootstrap](https://getbootstrap.com/)
 
 
 
