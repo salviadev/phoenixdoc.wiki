@@ -5,7 +5,6 @@ Declaring a sync dataset in a form:
 {
   "datasets": {
     "lots": {
-      "name": "initLots",
       "$type": "sync",
       "$params": {
          "$entity": "GrillePrix",
