@@ -4,8 +4,11 @@
 * Layout / Authoring
 * Schema
 * [Form Controller](./Form-Controller)
+* Ecran complexe
 
 ### Sample Form List
+* Sync Dataset
+* Blocks with titles
 * Grid with inline editing
 * Grid actions
 * Global Actions (Save / Cancel)
