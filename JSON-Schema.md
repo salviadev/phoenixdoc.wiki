@@ -8,7 +8,7 @@ Json schema:
 * [Binary](./JSON-Schema-Binary)
 * [Dates](./JSON-Schema-Dates)
 * [Boolean](./JSON-Schema-Boolean)
-* [Enums](./JSON-Schema---EnumNames)
+* [Enums](./Enums)
 
 Primary key, Indexes && Capabilities:
 * [Primary Key](./JSON-Schema-Primary-Key)
