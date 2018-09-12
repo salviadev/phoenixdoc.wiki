@@ -7,7 +7,7 @@
 * Ecran complexe
 
 ### Sample Form List
-* Sync Dataset
+* Sync Dataset (params)
 * Blocks with titles
 * Grid with inline editing
 * Grid actions
