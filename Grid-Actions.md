@@ -2,7 +2,7 @@
 * [Demo](#demo)
 
 
-## Oprtions
+## Options
 
 Show actions for a array property 
 
