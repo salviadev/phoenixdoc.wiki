@@ -6,7 +6,6 @@ The Widget grid is used to show an array relationship as a grid.
 * [Grid Actions](Grid-Actions)
 * [Grid Totals](Grid-totals)
 * [Controlling columns visibility](Controlling-columns-visibility)
-
 * [Frozen (fixed) columns](Frozen-Columns)
 * [Vertical scrolling](Vertical-scrolling)
 * [Expression column](Expression-column)
