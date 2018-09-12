@@ -2,7 +2,7 @@
 ### Ecrans:  Schema / Layout / Controller
 * [Création d'un écran](./Page-with-a-Form)
 * Layout / Authoring
-* Schema (enums)
+* Schema (enums / lookups)
 * [Form Controller](./Form-Controller)
 * Ecran complexe
 
