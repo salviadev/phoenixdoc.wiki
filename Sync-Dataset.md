@@ -19,6 +19,11 @@ Declaring a sync dataset in a form:
 
 ```
 
+* `$type` must be `sync`
+* `$entity` is the name of the server side view 
+* `$data` is used create views with parameters
+
+
 
 
 [Back to UX Home](./UX)
