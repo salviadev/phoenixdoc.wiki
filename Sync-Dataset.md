@@ -5,15 +5,15 @@ Declaring a sync dataset in a form:
 {
   "datasets": {
     "lots": {
-    "name": "initLots",
-    "$type": "sync",
-    "$params": {
-      "$entity": "GrillePrix",
-      "$data": {
-      "tranche": "$url.tranche",
-      "operation": "$url.operation"
+      "name": "initLots",
+      "$type": "sync",
+      "$params": {
+         "$entity": "GrillePrix",
+         "$data": {
+            "tranche": "$url.tranche",
+            "operation": "$url.operation"
+         }
       }
-    }
     }
   }
 } 
