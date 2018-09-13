@@ -8,7 +8,6 @@ To manage the enable/disable state of the button 'save' you must mark in the sch
 {
   "links": {
     "save": {
-      "title": "Appliquer",
       "isSave": true
     }
   }
