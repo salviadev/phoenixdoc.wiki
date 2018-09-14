@@ -62,7 +62,7 @@ Toggle Content visibility:
 
 ## Controling visibility of a layout using the value of a property
 
-You can control the visibility of a layout via  `$bindValue` and  `$bindValueInv`.
+You can control the visibility of a layout via  `bindVisibility` and  `bindVisibilityValue`.
 
 Example:
 
@@ -77,8 +77,8 @@ Layout:
     "$items": [
         {
             "$type": "html",
-            "$bindValue": "showContent",
-            "$bindInv": false,
+            "bindVisibility": "showContent",
+            "bindVisibilityValue": false,
             "$html": "<div><h2>Content</h2>Anim pariatur cliche reprehenderit, enim eiusmod high life accusamus terry richardson ad squid. 3 wolf moon officia aute, non cupidatat skateboard dolor brunch. Food truck quinoa nesciunt laborum eiusmod. Brunch 3 wolf moon tempor, sunt aliqua put a bird on it squid single-origin coffee nulla assumenda shoreditch et. Nihil anim keffiyeh helvetica, craft beer labore wes anderson cred nesciunt sapiente ea proident. Ad vegan excepteur butcher vice lomo. Leggings occaecat craft beer farm-to-table, raw denim aesthetic synth nesciunt you probably haven't heard of them accusamus labore sustainable VHS.</div>",
             "$items": [
 
