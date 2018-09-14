@@ -63,7 +63,7 @@ Toggle Content visibility:
 ## Controling visibility of a layout using the value of a property
 
 You can control the visibility of a layout via  `bindVisibility` and  `bindVisibilityValue`.
-When the property refered by `bindVisibility` is equal with `bindVisibilityValue` the block is visible.
+When the value of property refered by `bindVisibility` is equal with `bindVisibilityValue` the block is visible.
 
 Example:
 
