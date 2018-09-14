@@ -119,7 +119,7 @@ Toggle Content visibility:
 ```javascript
   data.showContent = !data.showContent;
 ```
-If `$bindInv` is true the block is visible when `showContent` is false.
+
 
 
 [Back to UX Home](./UX)
