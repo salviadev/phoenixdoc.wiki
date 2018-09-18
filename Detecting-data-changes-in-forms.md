@@ -21,15 +21,14 @@ To manage the enable/disable state of the button 'save' you must mark in the sch
 Normally, to navigate to another page in the controller you have  something like that:  
 
 ```javascript
-_link.execLink({ $page: 'ponderation'}, {}, { operation: 'stade' });
-
+  form.navigate('societe/societe', {
+    canGoBack: true,
+    checkForChanges: true,
+    urlSearch: { codeSociete: action.actionParams.code }
+  });
 ```
-To have a confirmation message when there are changes you must add `$checkForChanges` and `$form`.
+To have a confirmation message when there are changes you must set `checkForChanges=true` .
 
-```javascript
-_link.execLink({ $page: 'ponderation', $checkForChanges: true, $form: form}, {}, { operation: 'stade' });
-
-```
 
 
 [Back to UX Home](./UX)
