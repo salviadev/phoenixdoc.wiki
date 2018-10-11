@@ -5,7 +5,7 @@
 | integer  | int16  |  SmallInt|
 | number  | money  | Currency|
 | number  |   | use precision, decimals to DECIMAL(precision, decimals) |
-| string  |   | Default maxLength = 256 |
+| string  |   | Default maxLength = 200 |
 | string  | code  | String used for codes, Default maxLength = 32 |
 | string  | memo  | Long string Default maxLength = 2000/4000  |
 | string  | date  | Date|
