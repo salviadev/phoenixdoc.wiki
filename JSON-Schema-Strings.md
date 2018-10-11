@@ -13,7 +13,7 @@ Codes: used for codes
 }
 ```
 
-String with constraiints
+String with constraints
 ```json
 {
    "type": "string",
