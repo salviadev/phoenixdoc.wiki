@@ -109,7 +109,8 @@ Options:
             "vertical": true
         },
         "selecting": {
-            "row": true
+            "row": true,
+            "multiselect": true
         },
         "border": true,
         "columns": [
