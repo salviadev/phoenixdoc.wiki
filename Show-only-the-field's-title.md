@@ -10,7 +10,10 @@
 ```json
 {
   "$bind": "firstName",
-  "$widget": "label"
+  "$widget": "label",
+  "options": {
+    "columns": true
+  }
 }
 ```
 
