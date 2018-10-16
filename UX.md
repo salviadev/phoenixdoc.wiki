@@ -9,6 +9,7 @@
 * [Filtered enum](Filtered-enum)
 * [Multiple selected enums](Multiple-selected-enums)
 * [Grid control](Grid)
+* [Show only the field's title](Show-only-the-field's-title)
 
 ### Layouts
 * [Structure](JSON-Structure-of-layouts)
