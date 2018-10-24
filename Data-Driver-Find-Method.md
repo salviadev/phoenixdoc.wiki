@@ -21,10 +21,19 @@ public find(entityName: string,
 Examples:
 
 ```typescript
+// const os = await c.getObjectStore(RVAppelFond);
 const dataTiers = await os.find('RVTiers', {
   select: 'code',
   filter: {
     libelle: { $regex: libelleTiers }
+  }
+});
+
+const resultFilterAppels = await os.find('RVAppelFond', {
+  join: ['dossier.lots.lotImmo.trancheCommerciale'],
+  select: 'code',
+  filter: {
+    'trancheCommerciale.operation': operation
   }
 });
 
