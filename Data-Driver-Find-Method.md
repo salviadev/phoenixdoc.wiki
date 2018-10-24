@@ -156,7 +156,7 @@ Result
 ```
 Sql
 ```sql
-select [totalAmount] from [Order] where [id] = 'ORDER01'
+SELECT (select (select [items].[id], [items].[itemCode] from [TestOrderItem] as [items] where [TestOrder].[id] = [items].[orderId] and ([items].[itemCode] = 'car') FOR XML AUTO, TYPE), [TestOrder].[id] from [TestOrder] as [TestOrder] where ([TestOrder].[id] = 'ORDER01') FOR XML AUTO, TYPE, ROOT('root')) as result"
 ```
 Odata URL
 ```
