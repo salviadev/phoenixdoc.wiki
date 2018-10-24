@@ -95,7 +95,7 @@ select [id], [totalAmount] from [Order] where [id] = 'ORDER01'
 ```
 Odata URL
 ```
-http://localhost/MDR/testMdr/odata/Order?tenantId=1&$filter=id eq 'ORDER01'
+Order?$filter=id eq 'ORDER01'
 ```
 
 ### Query with select
@@ -115,7 +115,7 @@ select [totalAmount] from [Order] where [id] = 'ORDER01'
 ```
 Odata URL
 ```
-http://localhost/MDR/testMdr/odata/Order?tenantId=1&$filter=id eq 'ORDER01'&$select=totalAmount
+Order?$filter=id eq 'ORDER01'&$select=totalAmount
 ```
 
 
@@ -167,7 +167,7 @@ SELECT (
 ```
 Odata URL
 ```
-http://localhost/MDR/testMdr/odata/Order?tenantId=1&$filter=id eq 'ORDER01'&$select=totalAmount
+Order?filter=id eq 'ORDER01' &$expand=items($filter=itemCode eq 'car'),$select=id,itemCode)&$select=id
 ```
 
 ### Query with join
