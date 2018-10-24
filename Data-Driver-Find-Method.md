@@ -78,5 +78,9 @@ Result
 ```typescript
 { count: 1, value: [{ id: 'ORDER01', totalAmount: 2000 }] }
 ```
+Sql
+```sql
+select [id], [totalAmount] from [Order] where [id] = 'ORDER01'
+```
 
 [Back to Home](./)
