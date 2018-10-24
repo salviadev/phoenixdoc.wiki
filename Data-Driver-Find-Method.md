@@ -167,7 +167,7 @@ SELECT (
 ```
 Odata URL
 ```
-Order?filter=id eq 'ORDER01' &$expand=items($filter=itemCode eq 'car'),$select=id,itemCode)&$select=id
+Order?$expand=items($filter=itemCode eq 'car',$select=id,itemCode)$filter=id eq 'ORDER01'&$select=id
 ```
 
 ### Query with join
