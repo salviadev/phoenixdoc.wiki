@@ -38,11 +38,11 @@ const resultFilterAppels = await os.find('RVAppelFond', {
 });
 
 ```
-
-## Database model
+## Examples
+### Database model
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/Order.png)
 
-## Data
+### Data
 Items:
 
 | code  | title | price |
