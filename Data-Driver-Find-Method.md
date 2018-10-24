@@ -1,5 +1,9 @@
 ## Definition
 
+```typescript
+public find(entityName: any, options?: FindOptions): Promise<FindResult> 
+```
+
 ## Database model
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/Order.png)
 
