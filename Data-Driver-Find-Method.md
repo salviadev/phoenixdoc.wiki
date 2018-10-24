@@ -16,7 +16,7 @@ Orders:
 | ORDER01 | 2000.00 |
 | ORDER02 | 2000.00 |
 
-OrdersItems:
+Orders Items:
 
 | id  | orderId | itemCode | quantity |
 | --- | --- | --- | ---: |
