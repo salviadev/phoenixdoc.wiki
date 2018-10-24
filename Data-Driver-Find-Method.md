@@ -3,6 +3,7 @@
 
 ## Data
 Items
+
 | code  | title | price |
 | --- | --- | ---: |
 | car | Car | 100.00 |
