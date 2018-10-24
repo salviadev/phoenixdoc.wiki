@@ -69,7 +69,7 @@ Orders Items:
 
 ### Basic Query
 
-Query
+Code
 
 ```typescript
 const items = await driver.find('Order', { filter: { id: 'ORDER01' } });
