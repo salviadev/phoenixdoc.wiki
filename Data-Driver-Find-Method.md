@@ -1,7 +1,21 @@
 ## Definition
 
 ```typescript
-public find(entityName: any, options?: FindOptions): Promise<FindResult> 
+public find(entityName: any, 
+options?: {
+    filter?: any;
+    select?: string;
+    skip?: number;
+    groupBy?: string;
+    having?: string;
+    limit?: number;
+    sort?: string;
+    count?: boolean;
+    join?: (string | {
+        entity: string;
+        type?: 'expand' | 'inner' | 'left';
+        alias?: string;
+    }): Promise<FindResult> 
 ```
 
 ## Database model
