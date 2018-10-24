@@ -72,7 +72,7 @@ Orders Items:
 Query
 
 ```typescript
-const items = await driver.find('TestOrder', { filter: { id: 'ORDER01' } });
+const items = await driver.find('Order', { filter: { id: 'ORDER01' } });
 ```
 Result
 ```typescript
