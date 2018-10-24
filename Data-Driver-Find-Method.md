@@ -121,6 +121,31 @@ http://localhost/MDR/testMdr/odata/Order?tenantId=1&$filter=id eq 'ORDER01'&$sel
 
 ### Query with expand
 
+Code
+
+```typescript
+const items = await driver.find('TestOrder', {
+  join: [{ entity: 'items', type: 'expand' }],
+  select: 'id, items.id, items.itemCode',
+  filter: {
+    id: 'ORDER01',
+    items.itemCode': 'car'
+  }
+})
+```
+Result
+```typescript
+{ count: 1, value: [{ totalAmount: 2000 }] }
+```
+Sql
+```sql
+select [totalAmount] from [Order] where [id] = 'ORDER01'
+```
+Odata URL
+```
+http://localhost/MDR/testMdr/odata/Order?tenantId=1&$filter=id eq 'ORDER01'&$select=totalAmount
+```
+
 ### Query with join
 
 ### Query with groupby
