@@ -1,8 +1,8 @@
 ## Definition
 
 ```typescript
-public find(entityName: any, 
-options?: {
+public find(entityName: string, 
+  options?: {
     filter?: any;
     select?: string;
     skip?: number;
@@ -12,10 +12,10 @@ options?: {
     sort?: string;
     count?: boolean;
     join?: (string | {
-        entity: string;
-        type?: 'expand' | 'inner' | 'left';
-        alias?: string;
-    }): Promise<FindResult> 
+      entity: string;
+      type?: 'expand' | 'inner' | 'left';
+      alias?: string;
+  }): Promise<{ value: any[]; count: number;}> 
 ```
 
 ## Database model
