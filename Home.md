@@ -5,7 +5,7 @@
 * [MDR](./MDR)
 * [BUS](./BUS)
 * [Service Route](./ServiceRoute)
-* [Data Driver: `find` method](./Direct-SQL-Data-Driver)
+* [Data Driver: `find` method](./Data Driver: `find` method)
 * [Training plan](./Training-plan)
 * [Change log](./Change-log)
 
