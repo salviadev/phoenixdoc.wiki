@@ -125,7 +125,7 @@ Code
 
 ```typescript
 
-const items = await driver.find('TestOrder', {
+const items = await driver.find('Order', {
     join: [{ entity: 'items', type: 'expand' }],
     select: 'id, items.id, items.itemCode',
     filter: {
@@ -137,7 +137,21 @@ const items = await driver.find('TestOrder', {
 ```
 Result
 ```typescript
-{ count: 1, value: [{ totalAmount: 2000 }] }
+{
+    count: 1,
+    value: [{
+        id: 'ORDER01', items: [
+            {
+                id: 'OI01',
+                itemCode: 'car'
+            },
+            {
+                id: 'OI03',
+                itemCode: 'car'
+            }
+        ]
+    }]
+}
 ```
 Sql
 ```sql
