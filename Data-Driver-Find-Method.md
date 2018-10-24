@@ -124,13 +124,14 @@ http://localhost/MDR/testMdr/odata/Order?tenantId=1&$filter=id eq 'ORDER01'&$sel
 Code
 
 ```typescript
+
 const items = await driver.find('TestOrder', {
-  join: [{ entity: 'items', type: 'expand' }],
-  select: 'id, items.id, items.itemCode',
-  filter: {
-    id: 'ORDER01',
-    items.itemCode': 'car'
-  }
+    join: [{ entity: 'items', type: 'expand' }],
+    select: 'id, items.id, items.itemCode',
+    filter: {
+        id: 'ORDER01',
+        'items.itemCode': 'car'
+    }
 });
 
 ```
