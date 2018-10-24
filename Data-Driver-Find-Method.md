@@ -82,5 +82,8 @@ Sql
 ```sql
 select [id], [totalAmount] from [Order] where [id] = 'ORDER01'
 ```
-
+Odata URL
+```
+http://localhost/MDR/testMdr/odata/Order?tenantId=1&$filter=id eq 'ORDER01'
+```
 [Back to Home](./)
