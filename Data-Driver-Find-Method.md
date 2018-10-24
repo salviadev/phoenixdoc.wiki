@@ -67,4 +67,16 @@ Orders Items:
 | OI04 | ORDER02 | car | 6 |
 | OI05 | ORDER02 | engine | 5 |
 
+### Examples
+
+Query
+
+```typescript
+const items = await driver.find('TestOrder', { filter: { id: 'ORDER01' } });
+```
+Result
+```typescript
+{ count: 1, value: [{ id: 'ORDER01', totalAmount: 2000 }] }
+```
+
 [Back to Home](./)
