@@ -131,7 +131,8 @@ const items = await driver.find('TestOrder', {
     id: 'ORDER01',
     items.itemCode': 'car'
   }
-})
+});
+
 ```
 Result
 ```typescript
