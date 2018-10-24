@@ -18,6 +18,18 @@ public find(entityName: string,
   }): Promise<{ value: any[]; count: number;}> 
 ```
 
+Examples:
+
+```typescript
+const dataTiers = await os.find('RVTiers', {
+  select: 'code',
+  filter: {
+    libelle: { $regex: libelleTiers }
+  }
+});
+
+```
+
 ## Database model
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/Order.png)
 
