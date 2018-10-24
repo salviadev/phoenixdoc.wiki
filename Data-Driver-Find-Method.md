@@ -67,7 +67,7 @@ Orders Items:
 | OI04 | ORDER02 | car | 6 |
 | OI05 | ORDER02 | engine | 5 |
 
-### Examples
+### Basic Query
 
 Query
 
@@ -86,4 +86,19 @@ Odata URL
 ```
 http://localhost/MDR/testMdr/odata/Order?tenantId=1&$filter=id eq 'ORDER01'
 ```
+
+### Query with select
+
+### Query with expand
+
+### Query with join
+
+### Query with groupby
+
+### Pagination
+
+### Complex examples
+
+
+
 [Back to Home](./)
