@@ -89,6 +89,25 @@ http://localhost/MDR/testMdr/odata/Order?tenantId=1&$filter=id eq 'ORDER01'
 
 ### Query with select
 
+Code
+
+```typescript
+const items = await driver.find('Order', { filter: { id: 'ORDER01' }, select: 'totalAmount' });
+```
+Result
+```typescript
+{ count: 1, value: [{ totalAmount: 2000 }] }
+```
+Sql
+```sql
+select [totalAmount] from [Order] where [id] = 'ORDER01'
+```
+Odata URL
+```
+http://localhost/MDR/testMdr/odata/Order?tenantId=1&$filter=id eq 'ORDER01'&$select=totalAmount
+```
+
+
 ### Query with expand
 
 ### Query with join
