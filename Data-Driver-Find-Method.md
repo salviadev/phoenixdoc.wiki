@@ -16,4 +16,14 @@ Orders:
 | ORDER01 | 2000.00 |
 | ORDER02 | 2000.00 |
 
+OrdersItems:
+
+| id  | orderId | itemCode | quantity |
+| --- | --- | --- | ---: |
+| OI01 | ORDER01 | car | 1 |
+| OI02 | ORDER01 | engine | 1 |
+| OI03 | ORDER01 | car | 4 |
+| OI04 | ORDER02 | car | 6 |
+| OI05 | ORDER02 | engine | 5 |
+
 [Back to Home](./)
