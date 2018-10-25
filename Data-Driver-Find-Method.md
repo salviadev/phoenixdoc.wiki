@@ -172,6 +172,40 @@ Order?$expand=items($filter=itemCode eq 'car',$select=id,itemCode)$filter=id eq 
 
 ### Query with join
 
+Code
+
+```typescript
+
+const items = await driver.find('TestOrderItem', {
+    join: [{ entity: 'parentObject', type: 'inner' }, { entity: 'item', type: 'inner' }],
+    select: 'parentObject.id, item.price'
+});
+
+```
+Result
+```typescript
+{ 
+    count: 5, 
+    value: [
+        { parentObject_id: 'ORDER01', item_price: 100 }, 
+        { parentObject_id: 'ORDER01', item_price: 100 }, 
+        { parentObject_id: 'ORDER01', item_price: 100 }, 
+        { parentObject_id: 'ORDER02', item_price: 100 }, 
+        { parentObject_id: 'ORDER02', item_price: 100 }
+    ] 
+}
+```
+Sql
+```sql
+select [t3].[id] as [parentObject_id], [t2].[price] as [item_price] from [TestOrderItem] as [t1] 
+inner join [TestItem] as [t2] on [t1].[itemCode] = [t2].[code] 
+inner join [TestOrder] as [t3] on [t1].[orderId] = [t3].[id] 
+```
+Odata URL
+```
+Order?$expand=items($filter=itemCode eq 'car',$select=id,itemCode)$filter=id eq 'ORDER01'&$select=id
+```
+
 ### Query with groupby
 
 ### Pagination
