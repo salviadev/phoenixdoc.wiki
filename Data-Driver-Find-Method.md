@@ -138,7 +138,7 @@ const items = await driver.find('Order', {
 Result
 ```typescript
 {
-    count: 1,
+    count: 2,
     value: [{
         id: 'ORDER01', 
         items: [
