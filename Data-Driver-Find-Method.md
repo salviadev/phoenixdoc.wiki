@@ -270,11 +270,8 @@ Result
 ```
 Sql
 ```sql
-select [t3].[id] as [parentObject_id], sum([t2].[price]) as [price] 
-from [OrderItem] as [t1] 
-inner join [Item] as [t2] on [t1].[itemCode] = [t2].[code] 
-inner join [Order] as [t3] on [t1].[orderId] = [t3].[id] 
-group by [t3].[id] 
+select [itemCode], [quantity] from [TestOrderItem] 
+order by [id] asc offset 2 rows fetch next 2 rows only 
 ```
 Odata URL
 ```
