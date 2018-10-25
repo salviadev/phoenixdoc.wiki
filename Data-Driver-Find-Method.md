@@ -176,7 +176,7 @@ Code
 
 ```typescript
 
-const items = await driver.find('TestOrderItem', {
+const items = await driver.find('OrderItem', {
     join: [{ entity: 'parentObject', type: 'inner' }, { entity: 'item', type: 'inner' }],
     select: 'parentObject.id, item.price'
 });
@@ -198,9 +198,9 @@ Result
 Sql
 ```sql
 select [t3].[id] as [parentObject_id], [t2].[price] as [item_price] 
-from [TestOrderItem] as [t1] 
-inner join [TestItem] as [t2] on [t1].[itemCode] = [t2].[code] 
-inner join [TestOrder] as [t3] on [t1].[orderId] = [t3].[id] 
+from [OrderItem] as [t1] 
+inner join [Item] as [t2] on [t1].[itemCode] = [t2].[code] 
+inner join [Order] as [t3] on [t1].[orderId] = [t3].[id] 
 ```
 Odata URL
 ```
@@ -208,6 +208,40 @@ Order?innerJoin=parentObject,item&$select=parentObject_id,item_price
 ```
 
 ### Query with groupby
+
+Code
+
+```typescript
+
+const items = await driver.find('OrderItem', {
+    join: [{ entity: 'parentObject', type: 'inner' }, { entity: 'item', type: 'inner' }],
+    groupBy: 'id',
+    select: 'id, $sum(item.price) price'
+});
+
+```
+Result
+```typescript
+{
+    count: 2,
+    value: [
+        { parentObject_id: 'ORDER01', item_price: 300 },
+        { parentObject_id: 'ORDER02', item_price: 200 }
+    ]
+}
+```
+Sql
+```sql
+select [t3].[id] as [parentObject_id], sum([t2].[price]) as [price] 
+from [TestOrderItem] as [t1] 
+inner join [TestItem] as [t2] on [t1].[itemCode] = [t2].[code] 
+inner join [TestOrder] as [t3] on [t1].[orderId] = [t3].[id] 
+group by [t3].[id] 
+```
+Odata URL
+```
+Order?innerJoin=parentObject,item&groupby=parentObject_id&aggregate=parentObject_id,$sum(item_price) as price
+```
 
 ### Pagination
 
