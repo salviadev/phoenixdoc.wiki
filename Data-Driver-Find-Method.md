@@ -197,13 +197,14 @@ Result
 ```
 Sql
 ```sql
-select [t3].[id] as [parentObject_id], [t2].[price] as [item_price] from [TestOrderItem] as [t1] 
+select [t3].[id] as [parentObject_id], [t2].[price] as [item_price] 
+from [TestOrderItem] as [t1] 
 inner join [TestItem] as [t2] on [t1].[itemCode] = [t2].[code] 
 inner join [TestOrder] as [t3] on [t1].[orderId] = [t3].[id] 
 ```
 Odata URL
 ```
-Order?$expand=items($filter=itemCode eq 'car',$select=id,itemCode)$filter=id eq 'ORDER01'&$select=id
+Order?innerJoin=parentObject,item&$select=parentObject_id,item_price
 ```
 
 ### Query with groupby
