@@ -225,17 +225,17 @@ Result
 {
     count: 2,
     value: [
-        { parentObject_id: 'ORDER01', item_price: 300 },
-        { parentObject_id: 'ORDER02', item_price: 200 }
+        { parentObject_id: 'ORDER01', price: 300 },
+        { parentObject_id: 'ORDER02', price: 200 }
     ]
 }
 ```
 Sql
 ```sql
 select [t3].[id] as [parentObject_id], sum([t2].[price]) as [price] 
-from [TestOrderItem] as [t1] 
-inner join [TestItem] as [t2] on [t1].[itemCode] = [t2].[code] 
-inner join [TestOrder] as [t3] on [t1].[orderId] = [t3].[id] 
+from [OrderItem] as [t1] 
+inner join [Item] as [t2] on [t1].[itemCode] = [t2].[code] 
+inner join [Order] as [t3] on [t1].[orderId] = [t3].[id] 
 group by [t3].[id] 
 ```
 Odata URL
@@ -245,8 +245,44 @@ Order?innerJoin=parentObject,item&groupby=parentObject_id&aggregate=parentObject
 
 ### Pagination
 
-### Complex examples
 
+Code
+
+```typescript
+
+const items = await driver.find('OrderItem', {
+   skip: 2,
+   limit: 2,
+   count: true,
+   select: 'itemCode, quantity'
+});
+
+```
+Result
+```typescript
+{
+    count: 5,
+    value: [
+        { itemCode: 'car', quantity: 4 },
+        { itemCode: 'car', quantity: 6 }
+    ]
+}
+```
+Sql
+```sql
+select [t3].[id] as [parentObject_id], sum([t2].[price]) as [price] 
+from [OrderItem] as [t1] 
+inner join [Item] as [t2] on [t1].[itemCode] = [t2].[code] 
+inner join [Order] as [t3] on [t1].[orderId] = [t3].[id] 
+group by [t3].[id] 
+```
+Odata URL
+```
+Order?$select=itemCode,quantity&$skip=2&$top=2&$count=true
+```
+
+### Complex examples
+To complete. 
 
 
 [Back to Home](./)
