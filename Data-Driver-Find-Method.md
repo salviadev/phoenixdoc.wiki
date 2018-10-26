@@ -4,12 +4,12 @@
 public find(entityName: string, 
   options?: {
     filter?: any;
-    select?: string;
+    select?: string | string[];
     skip?: number;
-    groupBy?: string;
-    having?: string;
+    groupBy?: string | string[];
+    having?: string | string[];
     limit?: number;
-    sort?: string;
+    sort?: string | string[];
     count?: boolean;
     join?: (string | {
       entity: string;
