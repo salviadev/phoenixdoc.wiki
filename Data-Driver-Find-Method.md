@@ -107,7 +107,13 @@ const items = await driver.find('Order', { filter: { id: {$eq: { $field: 'id'}}}
 ```
 Result
 ```typescript
-{ count: 2, value: [{ id: 'ORDER01', totalAmount: 2000 }, { id: 'ORDER02', totalAmount: 2000 }] }
+{ 
+  count: 2,
+  value: [
+    { id: 'ORDER01', totalAmount: 2000 },
+    { id: 'ORDER02', totalAmount: 2000 }
+  ]
+}
 ```
 Sql
 ```sql
