@@ -43,6 +43,7 @@ const resultFilterAppels = await os.find('RVAppelFond', {
 * [Database model](#database-model)
 * [Data](#data)
 * [Basic Query](#basic-query)
+* [Basic Query with `$field`](#basic-query)
 * [Query with select](#query-with-select)
 * [Query with expand](#query-with-expand)
 * [Query with join](#)
@@ -97,6 +98,26 @@ Odata URL
 ```
 Order?$filter=id eq 'ORDER01'
 ```
+### Basic Query with `$field`
+
+Code
+
+```typescript
+const items = await driver.find('Order', { filter: { id: {$eq: { $field: 'id'}}}});
+```
+Result
+```typescript
+{ count: 1, value: [{ id: 'ORDER01', totalAmount: 2000 }] }
+```
+Sql
+```sql
+select [id], [totalAmount] from [Order] where [id] = [id]
+```
+Odata URL
+```
+Order?$filter=id eq id
+```
+
 
 ### Query with select
 
