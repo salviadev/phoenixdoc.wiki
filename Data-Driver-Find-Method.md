@@ -45,6 +45,7 @@ const resultFilterAppels = await os.find('RVAppelFond', {
 * [Basic Query](#basic-query)
 * [Basic Query with `$field`](#basic-query-with-field)
 * [Query with select](#query-with-select)
+* [Query with sort](#query-with-sort)
 * [Query with expand](#query-with-expand)
 * [Query with join](#)
 * [Query with groupby](#)
