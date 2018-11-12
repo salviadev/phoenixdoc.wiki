@@ -146,6 +146,26 @@ Odata URL
 Order?$filter=id eq 'ORDER01'&$select=totalAmount
 ```
 
+### Query with sort
+
+Code
+
+```typescript
+const items = await driver.find('Order', { filter: { id: 'ORDER01' }, select: 'totalAmount', sort: 'id desc' });
+```
+Result
+```typescript
+{ count: 1, value: [{ totalAmount: 2000 }] }
+```
+Sql
+```sql
+select [totalAmount] from [Order] where [id] = 'ORDER01' order by id desc
+```
+Odata URL
+```
+Order?$filter=id eq 'ORDER01'&$select=totalAmount&$orderby=id desc
+```
+
 
 ### Query with expand
 
