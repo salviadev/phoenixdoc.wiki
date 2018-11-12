@@ -151,7 +151,11 @@ Order?$filter=id eq 'ORDER01'&$select=totalAmount
 Code
 
 ```typescript
-const items = await driver.find('Order', { filter: { id: 'ORDER01' }, select: 'totalAmount', sort: 'id desc' });
+const items = await driver.find('Order', { 
+  filter: { id: 'ORDER01' }, 
+  select: 'totalAmount', 
+  sort: 'id desc' 
+});
 ```
 Result
 ```typescript
