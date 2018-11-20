@@ -10,7 +10,7 @@ Les paquets développes par Salvia sont des paquets privés, nous n’allons pas
 Nous avons choisi `@phoenix` comme scope.
 
 ### Semantic Versioning
-Les versions des paquets node utilisent la numérotation>> « Semantic Versioning » :
+Les versions des paquets node utilisent la numérotation  « Semantic Versioning » :
 
 En bref :
 
