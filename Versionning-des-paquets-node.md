@@ -1,7 +1,7 @@
 * [Les paquets développes par Salvia](#les-paquets-développes-par-salvia)
 * [Semantic Versioning](#semantic-versioning)
 * [Dépendances dans package.json](#dépendances-dans-packagejson)
-* [Publication](#publication-dune-nouvelle-version-dun-paquet)
+* [Publication d’une nouvelle version d’un paquet](#publication-dune-nouvelle-version-dun-paquet)
 
 
 ### Les paquets développes par Salvia
