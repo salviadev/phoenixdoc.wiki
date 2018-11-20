@@ -31,19 +31,14 @@ Comment gérer les dépendances dans package.json :
 ### Publication d’une nouvelle version d’un paquet.
 
 * Quand un paquet est prêt à être publié suite à une correction ou amélioration il faut déterminer la partie du numéro version (MAJEUR.MINEUR.CORRECTIF) qui est à incrémenter.
-* S’assurer que le registre du yarn est bien http://verdacio par la commande :
-
-`yarn config get registry` 
-
-Si non
-
-`yarn config set registry http://verdaccio`
+* S’assurer que le registre du yarn est bien [http://verdacio](http://verdacio) par la commande :
+    - `yarn config get registry` 
+* Si non configurer le registre du yarn:  
+    - `yarn config set registry http://verdaccio`
 * S’assurer que toutes les modifications sont « commited » dans git
 *  Publier la nouvelle version avec
-
-`yarn publish`
-
-Il faut changer le n° de version en fonction des modifications. Yarn change automatiquement le n° de version dans package.json et il va ajouter un tag vX.Y.Z dans git
+    - `yarn publish`
+    - Il faut changer le n° de version en fonction des modifications. Yarn change automatiquement le n° de version dans package.json et il va ajouter un tag vX.Y.Z dans git
 * Il faut pousser les modifications et le tag (2 push)
 * Il faut appeler yarn upgrade dans les autres paquets pour bénéficier de la nouvelle version
 
