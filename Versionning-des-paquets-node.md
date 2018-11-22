@@ -31,7 +31,7 @@ Comment gérer les dépendances dans package.json :
 ### Publication d’une nouvelle version d’un paquet.
 
 * Quand un paquet est prêt à être publié suite à une correction ou amélioration il faut déterminer la partie du numéro version (MAJEUR.MINEUR.CORRECTIF) qui est à incrémenter.
-* S’assurer que le registre du yarn est bien [http://verdacio](http://verdacio) par la commande :
+* S’assurer que le registre du yarn est bien [http://verdaccio](http://verdaccio) par la commande :
     - `yarn config get registry` 
 * Si non configurer le registre du yarn:  
     - `yarn config set registry http://verdaccio`
