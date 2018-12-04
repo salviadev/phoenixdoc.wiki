@@ -369,16 +369,45 @@ Order?$select=itemCode,quantity&$skip=2&$top=2&$count=true
 ```
 
 ### Filters
-For filters we use Mongodb filter syntax (. 
+For filters we use Mongodb filter syntax . 
 
 ```javascript
-// (price === 0.99 || price === 1.99) and (sale === true || qty < 20)
+// (price === 0.99 || price === 1.99) && (sale === true || qty < 20)
 {
     $and : [
         { $or : [ { price : 0.99 }, { price : 1.99 } ] },
         { $or : [ { sale : true }, { qty : { $lt : 20 } } ] }
     ]
 }
+```
+
+```javascript
+// price === 0.99 && parentObject.id === 10
+{
+    price: 0.99;
+    'parentObject.id': 10
+} 
+```
+
+```javascript
+// qte === 1 || qte === 2
+{
+    qte: { $in: [1, 2] }
+} 
+```
+
+```javascript
+// qte !== 1 && qte !== 2
+{
+    qte: { $nin: [1, 2] }
+} 
+```
+
+```javascript
+// code.indexOf('fr') >= 0 -code contains 'fr'
+{
+    code: { $regex: 'fr' }
+} 
 ```
 
 
