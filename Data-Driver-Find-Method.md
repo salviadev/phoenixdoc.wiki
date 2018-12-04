@@ -48,6 +48,7 @@ const resultFilterAppels = await os.find('RVAppelFond', {
 * [Query with sort](#query-with-sort)
 * [Query with expand](#query-with-expand)
 * [Query with join](#query-with-join)
+* [Using aliases](#using-aliases)
 * [Query with groupby](#query-with-groupby)
 * [Pagination](#pagination)
 * [Complex examples](#)
@@ -257,6 +258,43 @@ inner join [Order] as [t3] on [t1].[orderId] = [t3].[id]
 Odata URL
 ```
 Order?innerJoin=parentObject,item&$select=parentObject_id,item_price
+```
+
+### Using aliases
+
+Code
+
+```typescript
+
+const items = await driver.find('OrderItem', {
+    join: [{ entity: 'parentObject', type: 'inner', alias: 'parent' }, { entity: 'item', type: 'inner', alias: 'detail' }],
+    filter: {'parent.id': 'ORDER01' },
+    select: 'parentObject.id as parentId, item.price'
+});
+
+```
+Result
+```typescript
+{ 
+    count: 3, 
+    value: [
+        { parentId: 'ORDER01', detail_price: 100 }, 
+        { parentId: 'ORDER01', detail_price: 100 }, 
+        { parentId: 'ORDER01', detail_price: 100 }
+    ] 
+}
+```
+Sql
+```sql
+select [t3].[id] as [parentId], [t2].[price] as [detail_price] 
+from [OrderItem] as [t1] 
+inner join [Item] as [t2] on [t1].[itemCode] = [t2].[code] 
+inner join [Order] as [t3] on [t1].[orderId] = [t3].[id] 
+where [t2].id = 'ORDER01'
+```
+Odata URL
+```
+Order?innerJoin=parentObject as parent,item as detail&$select=parent_id as parentId,detail_price
 ```
 
 ### Query with groupby
