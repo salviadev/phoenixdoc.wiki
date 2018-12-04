@@ -437,5 +437,19 @@ For filters we use Mongodb filter syntax .
 } 
 ```
 
+```javascript
+// qte === 3 
+{
+    qte: { $eq: 3 }
+} 
+```
+
+```javascript
+// qte !== 3
+{
+    qte: { $ne: 3 }
+} 
+```
+
 
 [Back to Home](./)
