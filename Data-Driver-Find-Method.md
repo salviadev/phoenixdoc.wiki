@@ -368,8 +368,19 @@ Odata URL
 Order?$select=itemCode,quantity&$skip=2&$top=2&$count=true
 ```
 
-### Complex examples
-To complete. 
+### Filters
+For filters we use Mongodb filter syntax (. 
+
+```javascript
+// (price === 0.99 || price === 1.99) and (sale === true || qty < 20)
+{
+    $and : [
+        { $or : [ { price : 0.99 }, { price : 1.99 } ] },
+        { $or : [ { sale : true }, { qty : { $lt : 20 } } ] }
+    ]
+}
+```
+
 
 
 [Back to Home](./)
