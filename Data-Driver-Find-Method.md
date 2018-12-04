@@ -290,7 +290,7 @@ select [t3].[id] as [parentId], [t2].[price] as [detail_price]
 from [OrderItem] as [t1] 
 inner join [Item] as [t2] on [t1].[itemCode] = [t2].[code] 
 inner join [Order] as [t3] on [t1].[orderId] = [t3].[id] 
-where [t2].id = 'ORDER01'
+where [t3].id = 'ORDER01'
 ```
 Odata URL
 ```
