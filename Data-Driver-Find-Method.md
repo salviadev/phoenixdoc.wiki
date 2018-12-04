@@ -269,7 +269,7 @@ Code
 const items = await driver.find('OrderItem', {
     join: [{ entity: 'parentObject', type: 'inner', alias: 'parent' }, { entity: 'item', type: 'inner', alias: 'detail' }],
     filter: {'parent.id': 'ORDER01' },
-    select: 'parentObject.id as parentId, item.price'
+    select: 'parent.id as parentId, detail.price'
 });
 
 ```
