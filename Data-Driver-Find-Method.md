@@ -51,7 +51,7 @@ const resultFilterAppels = await os.find('RVAppelFond', {
 * [Using aliases](#using-aliases)
 * [Query with groupby](#query-with-groupby)
 * [Pagination](#pagination)
-* [Complex examples](#)
+* [Filters](#filters)
 
 ### Database model
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/Order.png)
