@@ -404,12 +404,38 @@ For filters we use Mongodb filter syntax .
 ```
 
 ```javascript
-// code.indexOf('fr') >= 0 -code contains 'fr'
+// code.indexOf('fr') >= 0 - code contains 'fr'
 {
     code: { $regex: 'fr' }
 } 
 ```
 
+```javascript
+// qte > 3
+{
+    qte: { $gt: 3 }
+} 
+```
+
+```javascript
+// qte >= 3
+{
+    qte: { $ge: 3 }
+} 
+```
+```javascript
+// qte < 3 
+{
+    qte: { $lt: 3 }
+} 
+```
+
+```javascript
+// qte <= 3
+{
+    qte: { $lte: 3 }
+} 
+```
 
 
 [Back to Home](./)
