@@ -1,3 +1,43 @@
+## 2018-12-06
+* FIX 721 : correction de $filtre contenant des apostrophes (apostrophe doublé)
+* FIX 720 : corrections sur des dates dans une requête get : decalage de valeur dans une colonne de format date-time et valeur date-time dans une colonne de format date.
+
+## 2018-11-26
+* 719 : fusion des modules réalisés pour le mdr avec le mdr : node-utils, mdr-mssql, mdr-postgresql, mdr-mongoDB
+
+## 2018-11-19
+* 718 : support des alias dans les selections ($select=id as idDossier, lots/id as idLot) et les jointures (leftJoin=lots as lots2, lots/lotImmo as immo)
+* 717 : support de la configuration du mdr dans un fichier js nommé config.js
+* FIX 716 : correction du bug relatif au retour d'une colonne simple dans le resultat sous forme de tableau suite à son ajout dans l'aggregate et le groupby à la fois
+
+## 2018-11-07
+* 715 : support de doublure dans les jointures en ajoutant des alias (leftJoin=rel1,rel2/rel1 => alias rel1_id, rel2_id, rel1_2_id)
+* FIX 714 : correction de bug généré par la duplication de jointure de relation si elle est exprimé plus d'une fois (rel1,rel1/rel2 => rel1 x rel1 x rel2 au lieu de rel1 x rel2)
+
+## 2018-10-17
+* FIX 713 : innerJoin avec des relations imbriquées se comporte comme un leftJoin
+
+## 2018-10-02
+* FIX 711 : upload de données avec des caractères spéciaux ne persistent pas correctement (caractère remplacé en base)
+* FIX 712 : sérialisation de requêtes en upload de données pour corriger le bug de deadlook ou de relations
+
+## 2018-09-20
+* FIX 710 : correction d'un bug relatif à l'import de données sur une entité qui a une propriété au format stream
+
+## 2018-09-10
+* 709 : ajout de l'opération remove sur une propriété simple en patch ou en batch pour supprimer sa valeur
+
+## 2018-06-28
+* FIX 707 : erreur produit sur la mise à jour de schema avec ajout d'une composition : foreignkey sur parentId créé deux fois
+* 708 : ne plus rajouté la propriété _nameSpace dans la définition d'entité en bd
+
+## 2018-06-12
+* FIX 706 : rendre paramétrable le repertoire de sortie de blob par namespace (blobStorage: { type: "disk", path: "./documents" })
+* FIX 705 : parametrer erreur sur récupération d'un blob avec entityId contenant des " ou entityId différent entre upload et download
+
+## 2018-04-18
+* FIX 703 : erreur "path n'est pas au bon format" causé par une limite à un niveau de composition sur un patch 
+
 ## 2018-04-09
 * FIX 668 : erreur sur modification d'une colonne reférencé (type, agrandissement) du schema d'entité
 * FIX 702 : rollback de patch contenant des erreurs dans une base sql server (transaction)
