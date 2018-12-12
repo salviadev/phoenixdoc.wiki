@@ -131,6 +131,7 @@ GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes as mes_comptes,c
 /*
 |name|numeroCompe|libelleOperation|comptes|
 */
+```
 
 ***
 
