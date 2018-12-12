@@ -35,7 +35,8 @@ Remarques :
 
 Remarques :
 * pour le MDR : dans le cas SQL on utilise le id de l'item au lieu de l'index du array
-* pour le MDR : move et copy ont peu d'utilité, add et remove a priori uniquement pour les collections
+* pour le MDR : move et copy ont peu d'utilité, add a priori uniquement pour les collections
+* pour le MDR : remove pour les collections et pour une propriété simple servant à supprimer sa valeur
 
 Exemple de requête http : 
 ```javascript
