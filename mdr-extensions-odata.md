@@ -114,7 +114,8 @@ GET {hostname}/data/mdr/{namespace}/odata/Person?leftJoin=children($levels=2)
 
 $levels=2 => Une personne, ses enfants, les enfants de ses enfants
 
-*Remarque :* 
+**Remarque :** 
+
 les doublures dans les jointures sont gérés en ajoutant des alias (leftJoin=rel1,rel2/rel1 => alias rel1_id, rel2_id, rel1_2_id)
 
 ## 6. Paramètre `innerJoin` (Correspond au jointure Inner Join)
