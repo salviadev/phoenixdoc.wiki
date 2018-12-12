@@ -120,6 +120,17 @@ INNER JOIN, aussi appelée EQUIJOIN, est un type de jointure entre deux tables. 
 
 Son fonctionnement est identique à celui de `leftJoin`.
 
+## 7. Paramètre `$select`
+
+Support des alias dans les selections ($select=id as idDossier, lots/id as idLot) et les jointures (leftJoin=lots as lots2, lots/lotImmo as immo)
+
+```javascript 
+
+GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes as mes_comptes,comptes/operations as mes_operations&$select=nom as name,mes_comptes_numero as numeroCompte,mes_operations_libelle as libelleOperation,comptes/operations/libelle as lib&$filter=mes_comptes_numero eq 100000
+
+/*
+|name|numeroCompe|libelleOperation|comptes|
+*/
 
 ***
 
