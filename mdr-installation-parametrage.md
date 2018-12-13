@@ -101,7 +101,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 ```javascript
 {
     "multiTenant": "shared", // ou "isolated" ou "none" (isolated => chaque tenant a sa propre base)
-    "blobStorage": "disk", // Stocker les blobs sur disk. Par défaut, il sont enregistrés dans la base de données.
+    "blobStorage": { type: "disk", path: "./documents" }, // Stocker les blobs sur disk. Par défaut, il sont enregistrés dans la base de données.
     "storage": {
           "type": "mongodb", // ou "mssql" (SQL Server) ou "postgresql" (PostgreSQL). A définir obligatoirement.
           "connect": {
