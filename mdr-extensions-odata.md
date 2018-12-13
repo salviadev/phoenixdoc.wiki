@@ -18,7 +18,7 @@ GET {hostname}/data/mdr/{namespace}/odata/Users?$filter=nom in ('DURANT','KAMARA
 
 ## 2. Paramètre `aggregate` (Agrégation)
 
-l'option **aggregate** permet de faire des agrégations telles que $sum (faire la somme), $count (compter), $avg, $max, $min, $first ou $last
+l'option **aggregate** permet de faire des agrégations telles que $sum (faire la somme), $count (compter), $avg, $max, $min, $first, $last ou $distinct
 
 ```
 GET {hostname}/data/mdr/{namespace}/odata/Users?aggregate=$sum(salaire) as totalSalaires 
@@ -142,9 +142,8 @@ GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes as mes_comptes,c
 Support de la récupération de données sous différents formats (json, csv), compressé ou pas (gzip) : par défaut format json
 
 ```javascript 
-GET {hostname}/data/mdr/{namespace}/odata/User?$format=json // json non compressé
+GET {hostname}/data/mdr/{namespace}/odata/User?$format=json // json non compressé, format par défaut
 GET {hostname}/data/mdr/{namespace}/odata/User?$format=gzip // json compressé
-GET {hostname}/data/mdr/{namespace}/odata/User?$format=json;gzip // json compressé
 GET {hostname}/data/mdr/{namespace}/odata/User?$format=csv // csv non compressé
 GET {hostname}/data/mdr/{namespace}/odata/User?$format=csv;gzip // csv compressé
 ```
