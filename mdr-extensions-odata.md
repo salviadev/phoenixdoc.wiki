@@ -137,6 +137,18 @@ GET {hostname}/data/mdr/{namespace}/odata/User?leftJoin=comptes as mes_comptes,c
 */
 ```
 
+## 8. Paramètre `$format`
+
+Support de la récupération de données sous différents formats (json, csv), compressé ou pas (gzip) : par défaut format json
+
+```javascript 
+GET {hostname}/data/mdr/{namespace}/odata/User?$format=json // json non compressé
+GET {hostname}/data/mdr/{namespace}/odata/User?$format=gzip // json compressé
+GET {hostname}/data/mdr/{namespace}/odata/User?$format=json;gzip // json compressé
+GET {hostname}/data/mdr/{namespace}/odata/User?$format=csv // csv non compressé
+GET {hostname}/data/mdr/{namespace}/odata/User?$format=csv;gzip // csv compressé
+```
+
 ***
 
 [Back to MDR](./MDR)
