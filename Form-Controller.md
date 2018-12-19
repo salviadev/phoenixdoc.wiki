@@ -1,5 +1,5 @@
 ```typescript
-/// <reference types="phoenix-cli" />
+/// <reference types="@phoenix/phoenix-cli" />
 namespace Accession {
     const
         _p = Phoenix,
