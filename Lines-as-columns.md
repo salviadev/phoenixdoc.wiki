@@ -5,6 +5,8 @@
 
 ## Model
 
+![](https://raw.github.com/salviadev/phoenixdoc/master/images/grid/lines-as-columns-model.png)
+
 Sample data: 
 
 ```json
