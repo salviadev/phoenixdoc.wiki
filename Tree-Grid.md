@@ -13,6 +13,6 @@ Allow to show hierarchical data.
  
 
 ## Demo
-[Demo](http://salviadev.github.io/demos/grid-tree.html)
+[Demo](http://salviadev.github.io/ergo/ergo/index.html#!/demos/grid-lines-as-cols?$inline=true)
 
 [Back to Grid](./Grid)
