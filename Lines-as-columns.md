@@ -1,14 +1,11 @@
-* [Vertical scrolling](#vertical-scrolling)
+* [Model](#Model)
+* [Grid Options](#Grid Options)
 * [Demo](#demo)
 
 
-## Vertical scrolling
+## Model
 
-Requirements :
-* height fixed
-* scrolling.vertical = true
-
-Grid options:
+## Grid Options
 
 ```json
 {
