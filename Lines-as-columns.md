@@ -13,8 +13,6 @@ Schema:
   "type": "object",
   "properties": {
     "documents": {
-      "syncSelected": false,
-      "autoSelect": false,
       "children": "children",
       "type": "array",
       "items": {
