@@ -111,9 +111,11 @@ Schema:
 
 ## Grid Options
 
-Form
-* ``
-* ``
+
+*  `linesAsColumns` - The property that contains column's definition  
+*  `linesAsColumnsInsertAfter` - Insert columns described in `linesAsColumns` after tis column
+
+Form: 
 
 ```json
 {
@@ -171,7 +173,8 @@ Form
       }
     ]
   }
-}```
+}
+```
 
 ## Demo
 [Demo](http://salviadev.github.io/ergo/ergo/index.html#!/demos/grid-lines-as-cols?$inline=true)
