@@ -11,6 +11,7 @@ Schema:
 ```json
 {
   "type": "object",
+  "name": "View",
   "properties": {
     "documents": {
       "children": "children",
@@ -24,9 +25,30 @@ Schema:
       "items": {
         "$ref": "#/definitions/State"
       }
-    }
+    },
+    "sizesCols": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/ColumnsDesc"
+      }
+	}
   },
   "definitions": {
+    "ColumnsDesc": {
+      "name": "ColumnsDesc",
+      "type": "object",
+      "primaryKey": "name",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "Column defintition (sizes[code='area'].value) "
+        },
+        "title": {
+          "type": "string",
+          "title": "Column Title"
+        }
+      }
+    },
     "Size": {
       "name": "Size",
       "type": "object",
