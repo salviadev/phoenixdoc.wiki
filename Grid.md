@@ -9,6 +9,7 @@ The Widget grid is used to show an array relationship as a grid.
 * [Frozen (fixed) columns](Frozen-Columns)
 * [Vertical scrolling](Vertical-scrolling)
 * [Lines as columns](Lines-as-columns)
+* [Tree Grid](Tree-Grid)
 
 To review: 
 
@@ -19,7 +20,6 @@ To review:
 * [Link column](Link-Column)
 * [Custom Renderers](Custom-Renderers)
 * [Movable and resizable columns](Movable-and-resizable-columns)
-* [Tree Grid](Tree-Grid)
 * [Multi selection with drag & drop](Multi-selection-with-drag-&-drop)
 * [Odata List](Odata-List)
 
