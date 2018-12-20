@@ -1,5 +1,5 @@
-* [Model](#Model)
-* [Grid Options](#Grid Options)
+* [Model](#model)
+* [Grid Options](#grid-options)
 * [Demo](#demo)
 
 
