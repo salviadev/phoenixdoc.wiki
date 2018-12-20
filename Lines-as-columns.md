@@ -5,7 +5,53 @@
 
 ## Model
 
+Sample data: 
 
+```json
+{
+  "sizesCols": [
+    { "name": "sizes[code='area'].value", "title": "Area"},
+    { "name": "sizes[code='population'].value",  "title": "Population" }
+  ],
+  "documents": [
+    {
+      "id": 1,
+      "Name": "United States of America",
+      "Description": "United States of America",
+      "sizes": [
+        {
+          "id": 1,
+          "code": "area",
+          "value": 9826675
+        },
+        {
+          "id": 2,
+          "code": "population",
+          "value": 318212000
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "Name": "France",
+      "Description": "France",
+      "sizes": [
+        {
+          "id": 1,
+          "code": "area",
+          "value": 675000
+        },
+        {
+          "id": 2,
+          "code": "population",
+          "value": 67314000
+        }
+      ]
+    }
+  ],
+  "totals": []
+}
+```
 Schema: 
 
 ```json
