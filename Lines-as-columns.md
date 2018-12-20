@@ -31,7 +31,7 @@ Schema:
       "items": {
         "$ref": "#/definitions/ColumnsDesc"
       }
-	}
+    }
   },
   "definitions": {
     "ColumnsDesc": {
