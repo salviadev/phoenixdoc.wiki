@@ -5,6 +5,90 @@
 
 ## Model
 
+
+Schema: 
+
+```json
+{
+	"type": "object",
+	"properties": {
+		"documents": {
+			"syncSelected": false,
+			"autoSelect": false,
+			"children": "children",
+			"type": "array",
+			"items": {
+				"$ref": "#/definitions/State"
+			}
+		},
+		"totals": {
+			"type": "array",
+			"items": {
+				"$ref": "#/definitions/State"
+			}
+		}
+	},
+	"definitions": {
+		"Size": {
+			"name": "Size",
+			"type": "object",
+			"primaryKey": "id",
+			"properties": {
+				"id": {
+					"type": "integer",
+					"title": "Id"
+				},
+				"code": {
+					"type": "string",
+					"title": "Code"
+				},
+				"value": {
+					"type": "number",
+					"decimals": 2,
+					"title": "Value"
+				}
+			}
+		},
+		"State": {
+			"name": "State",
+			"type": "object",
+			"primaryKey": "id",
+			"properties": {
+				"id": {
+					"type": "integer",
+					"title": "Id"
+				},
+				"Name": {
+					"type": "string",
+					"title": "Name"
+				},
+				"Description": {
+					"type": "string",
+					"title": "Description"
+				},
+				"sizes": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/Size"
+					}
+				},
+				"children": {
+					"type": "array",
+					"children": "children",
+					"items": {
+						"$ref": "#/definitions/State"
+					}
+				}
+			},
+			"links": {
+				"$remove": {
+				}
+			}
+		}
+	}
+}
+```
+
 ## Grid Options
 
 ```json
