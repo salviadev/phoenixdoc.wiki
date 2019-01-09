@@ -129,7 +129,7 @@ Dans la racine de src récupéré du MDR, il y a un fichier de paramétrage au f
 
 * Dans le cas d'un namespace avec `blobStorage: "disk"`, les fichiers seront stockés dans le répertoire uploads qui est à la racine du serveur MDR. Un fichier sera stocké sous le nom : `{namespace}/{tenantId}/{entity}_{property}_{id}.{extension}` (ex: banque/1/Image_img_3.png).
 * `multiTenant` à `isolated` avec une base de type `postgresql`, `database` est obligatoire donc il faut donner un nom de base qui existe. Les différentes base sont nommées par  `{prefix}_{tenantId}`. Si prefix n'est pas défini alors prefix est égal à `TENANT`.
-* Dans `host` (nom du serveur), on peut mettre 'localhost\\SqlExpress' pour se connecter au serveur qui porte le nom "SqlExpress" (dans le cas de plusieurs serveurs sur la machine).
+* Dans `host` (nom du serveur), on peut mettre 'localhost\\SqlExpress' pour se connecter au serveur qui porte le nom "SqlExpress" (dans le cas de plusieurs serveurs sur la machine). Mais aussi, on peut ajouter dans host directement le port ainsi `localhost,8080`.
 * Dans une base multi-tenants (multiTenant à shared), pour dire qu'une table en particulier n'est pas multi-tenants, il faut rajouter, à la création du schéma, le propriété multiTenant à "none".
 
 ```javascript
