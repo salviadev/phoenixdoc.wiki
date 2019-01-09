@@ -1,3 +1,8 @@
+## 2019-01-09
+725 : prise en compte dans la config de la syntaxe { connect: { host: "localhost,8080" } } équivalent à { connect: { host: "localhost", port: 8080 } }
+* FIX 724 : bug généré par la mise à jour du schema contenant des propriétés de colonne autre que celles définies (type, format, ...)
+* FIX 723 : bug généré par un get avec $count et $orderby contenant au minimun deux colonnes
+
 ## 2018-12-06
 * FIX 721 : correction de $filtre contenant des apostrophes (apostrophe doublé)
 * FIX 720 : corrections sur des dates dans une requête get : decalage de valeur dans une colonne de format date-time et valeur date-time dans une colonne de format date.
