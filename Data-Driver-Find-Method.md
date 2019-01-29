@@ -15,7 +15,8 @@ public find(entityName: string,
       entity: string;
       type?: 'expand' | 'inner' | 'left';
       alias?: string;
-  }): Promise<{ value: any[]; count: number;}> 
+    })[]
+): Promise<{ value: any[]; count: number;}> 
 ```
 
 Examples:
