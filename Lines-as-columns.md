@@ -242,6 +242,6 @@ Form:
 ```
 
 ## Demo
-[Demo](http://salviadev.github.io/ergo/ergo/index.html#!/demos/grid-lines-as-cols?$inline=true)
+[Demo](https://salviadev.github.io/ergo/ergo/index.html#!/demos/grid-lines-as-cols?$inline=true)
 
 [Back to Grid](./Grid)
