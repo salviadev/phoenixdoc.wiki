@@ -12,7 +12,14 @@ Sample data:
 ```json
 {
   "sizesCols": [
-    { "name": "sizes[code='area'].value", "title": "Area"},
+    { 
+      "name": [
+        { "name": "sizes[code='area'].value", "type": "number"},
+        { "name": "descriptions[code='area'].value", "type": "number"}
+      ], 
+      "title": "Area",
+      "type": "typeLigne"
+    },
     { "name": "sizes[code='population'].value",  "title": "Population" }
   ],
   "documents": [
