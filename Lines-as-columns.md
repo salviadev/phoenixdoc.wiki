@@ -8,7 +8,7 @@
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/grid/lines-as-columns-model.png)
 
 Sample data: 
-We use "typeLigne" (from Size) to control tha content of column "Area".
+"typeLigne" (from Size) is used  to control the content of column "Area".
 
 ```json
 {
