@@ -16,7 +16,7 @@ Sample data:
     { 
       "name": [
         { "name": "sizes[code='area'].value", "type": "number"},
-        { "name": "descriptions[code='area'].value", "type": "number"}
+        { "name": "descriptions[code='area'].value", "type": "string"}
       ], 
       "title": "Area",
       "type": "typeLigne"
