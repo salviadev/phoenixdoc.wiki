@@ -8,6 +8,7 @@
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/grid/lines-as-columns-model.png)
 
 Sample data: 
+We use "typeLigne" (from Size) to control tha content of column "Area".
 
 ```json
 {
@@ -27,6 +28,14 @@ Sample data:
       "id": 1,
       "Name": "United States of America",
       "Description": "United States of America",
+      "typeLigne": "string",
+      "descriptions": [
+        {
+          "id": 1,
+          "code": "area",
+          "value": "Under construction"
+        }
+       ],
       "sizes": [
         {
           "id": 1,
@@ -44,6 +53,7 @@ Sample data:
       "id": 15,
       "Name": "France",
       "Description": "France",
+      "typeLigne": "number",
       "sizes": [
         {
           "id": 1,
