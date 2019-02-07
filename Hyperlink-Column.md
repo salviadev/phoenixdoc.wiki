@@ -23,11 +23,15 @@ Form:
              "action": "detail"
           }
        }
+      }
     ]
+  }
 }
 ```
 
 Schema: 
+
+Declare link `detail` in schema:
 
 ```json
 {
