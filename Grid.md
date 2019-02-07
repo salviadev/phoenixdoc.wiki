@@ -10,7 +10,7 @@ The Widget grid is used to show an array relationship as a grid.
 * [Vertical scrolling](Vertical-scrolling)
 * [Lines as columns](Lines-as-columns)
 * [Tree Grid](Tree-Grid)
-* [Column as HyperLink](Column-as-HyperLink)
+* [HyperLink Column](Hyperlink-Column)
 
 To review: 
 
