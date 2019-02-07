@@ -6,7 +6,7 @@ A hyperlink column allows you to display hyperlinks in the Grid.
 ## Grid Options
 
 
-Declare column `title` as HyperLink
+Declare the column `title` as HyperLink
 
 Form: 
 
@@ -31,7 +31,7 @@ Form:
 
 ## Schema 
 
-Declare link `detail` in schema:
+Declare the action `detail` in the schema:
 
 ```json
 {
