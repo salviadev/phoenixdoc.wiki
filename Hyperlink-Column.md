@@ -2,6 +2,7 @@ A hyperlink column allows you to display hyperlinks in the Grid.
 
 * [Grid Options](#grid-options)
 * [Schema](#schema)
+* [Controller](#controller)
 
 ## Grid Options
 
