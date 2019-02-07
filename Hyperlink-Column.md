@@ -1,75 +1,65 @@
-* [Model](#model)
+A hyperlink column allows you to display hyperlinks in the Grid.
+
 * [Grid Options](#grid-options)
-* [Demo](#demo)
+* [Schema](#schema)
+
+## Grid Options
 
 
-## Model
+*  `linesAsColumns` - The property that contains column's definition  
 
-Shao 
-
-Sample data: 
-"typeLigne" (from Size) is used  to control the content of column "Area".
+Form: 
 
 ```json
 {
-  "sizesCols": [
-    { 
-      "name": [
-        { "name": "sizes[code='area'].value", "type": "number"},
-        { "name": "descriptions[code='area'].value", "type": "string"}
-      ], 
-      "title": "Area",
-      "type": "typeLigne"
+  "$bind": "documents",
+  "$widget": "basicgrid",
+  "options": {
+    "height": 300,
+    "scrolling": {
+      "vertical": true
     },
-    { "name": "sizes[code='population'].value",  "title": "Population" }
-  ],
-  "documents": [
-    {
-      "id": 1,
-      "Name": "United States of America",
-      "Description": "United States of America",
-      "typeLigne": "string",
-      "descriptions": [
-        {
-          "id": 1,
-          "code": "area",
-          "value": "Under construction"
-        }
-       ],
-      "sizes": [
-        {
-          "id": 1,
-          "code": "area",
-          "value": 9826675
-        },
-        {
-          "id": 2,
-          "code": "population",
-          "value": 318212000
-        }
-      ]
+    "selecting": {
+      "row": true,
+      "cell": true
     },
-    {
-      "id": 15,
-      "Name": "France",
-      "Description": "France",
-      "typeLigne": "number",
-      "sizes": [
-        {
-          "id": 1,
-          "code": "area",
-          "value": 675000
-        },
-        {
-          "id": 2,
-          "code": "population",
-          "value": 67314000
+    "total": {
+      "property": "totals"
+    },
+    "expandingProperty": "children",
+    "sorting": true,
+    "editing": true,
+    "expanding": {
+      "selectChildren": true
+    },
+    "border": true,
+    "allowColumnResize": true,
+    "allowFrozenColumns": true,
+    "linesAsColumns": "sizesCols",
+    "linesAsColumnsInsertAfter": "Description",
+    "columns": [
+      {
+        "$bind": "$expand",
+        "options": {
+          "editing": false,
+          "width": 250,
+          "display": "Name",
+          "frozen": true
         }
-      ]
-    }
-  ],
-  "totals": []
-}
+      },
+      {
+        "$bind": "Description",
+        "options": {
+          "editing": false,
+          "width": 200
+        }
+      },
+      {
+
+
+* [Demo](#demo)
+
+
 ```
 Schema: 
 
