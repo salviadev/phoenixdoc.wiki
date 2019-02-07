@@ -18,7 +18,6 @@ To review:
 * [Expression column](Expression-column)
 * [Action column](Action-column)
 * [Remove item column](Remove-column)
-* [Link column](Link-Column)
 * [Custom Renderers](Custom-Renderers)
 * [Movable and resizable columns](Movable-and-resizable-columns)
 * [Multi selection with drag & drop](Multi-selection-with-drag-&-drop)
