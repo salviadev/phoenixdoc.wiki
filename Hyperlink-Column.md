@@ -12,50 +12,23 @@ Form:
 
 ```json
 {
-  "$bind": "documents",
-  "$widget": "basicgrid",
-  "options": {
-    "height": 300,
-    "scrolling": {
-      "vertical": true
-    },
-    "selecting": {
-      "row": true,
-      "cell": true
-    },
-    "total": {
-      "property": "totals"
-    },
-    "expandingProperty": "children",
-    "sorting": true,
-    "editing": true,
-    "expanding": {
-      "selectChildren": true
-    },
-    "border": true,
-    "allowColumnResize": true,
-    "allowFrozenColumns": true,
-    "linesAsColumns": "sizesCols",
-    "linesAsColumnsInsertAfter": "Description",
-    "columns": [
-      {
-        "$bind": "$expand",
-        "options": {
-          "editing": false,
-          "width": 250,
-          "display": "Name",
-          "frozen": true
-        }
-      },
-      {
-        "$bind": "Description",
-        "options": {
-          "editing": false,
-          "width": 200
-        }
-      },
-      {
-
+	"$bind": "Offres",
+	"$widget": "basicgrid",
+	"options": {
+		"columns": [
+			{
+				"$bind": "title",
+				"options": {
+					"width": 200,
+					"$link": {
+						"action": "detail"
+					}
+				}
+			}
+		]
+	}
+}
+```
 
 * [Demo](#demo)
 
