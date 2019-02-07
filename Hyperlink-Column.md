@@ -22,8 +22,8 @@ Form:
           "$link": {
              "action": "detail"
           }
-       }
-      
+        }
+      }
     ]
   }
 }
