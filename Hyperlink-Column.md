@@ -6,7 +6,7 @@ A hyperlink column allows you to display hyperlinks in the Grid.
 ## Grid Options
 
 
-*  `linesAsColumns` - The property that contains column's definition  
+Declare column `title` as HyperLink
 
 Form: 
 
@@ -23,13 +23,13 @@ Form:
              "action": "detail"
           }
        }
-      }
+      
     ]
   }
 }
 ```
 
-Schema: 
+## Schema 
 
 Declare link `detail` in schema:
 
@@ -44,8 +44,41 @@ Declare link `detail` in schema:
       },
       "links": {
         "detail": {
-          "ux": true
+        "ux": true
       }
+    }
+  } 
+}
+```
+
+## Controller
+
+Execute some code on click: 
+
+```typescript
+
+namespace Ergo {
+    const _p = Phoenix,
+        _customData = _p.customData;
+    class GridWithLink extends Phoenix.ui.FormController {
+        public onModelChanged(action, model, form) {
+            switch (action.property) {
+                case 'Offres.$links.detail':
+                    const item = action.actionParams;
+                    form.navigate('demos/grid-selecting', {
+                        canGoBack: true,
+                        checkForChanges: false,
+                        urlSearch: {
+                            code: item.title
+                        }
+                    });
+                    break;
+                
+            }
+
+        }
+    }
+    _customData.register('demos.grid-link.controller', new GridWithLink());
 }
 ```
 
