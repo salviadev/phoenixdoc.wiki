@@ -1,2 +1,74 @@
 ## Declare method
+
+Use `links` entry to declare methods: 
+
+```json
+{
+    "type": "object",
+    "name": "FactureView",
+    "primaryKey": "id",
+    "theme": "facture",
+    "isTransient": true,
+    "properties": {},
+    "links": {
+        "getTotal": {
+            "returnType": "number"
+        },
+        "getFirstLine": {
+            "returnType": "FactureLine",
+            "imports": ["FactureLine"]
+        },
+        "calculate": {
+        }
+    }
+}
+```
+
+Generated code: 
+
+```typescript
+
+import * as boc from '@phoenix/boc';
+import { FactureLine } from '../../../models/FactureLine';
+@boc.ClsInfo({
+    title: 'FactureView',
+    primaryKey: ['id'],
+    isTransient: true,
+})
+export class FactureView extends boc.BaseViewModel {
+    public static defineRoles(): boc.IRoleDeclaration[] {
+        return [
+        ];
+    }
+
+    // read only property id
+    @boc.PropertyInfo({
+        jsFormats: ['integer'],
+        type: 'integer',
+        title: 'FactureView',
+    })
+    public get id(): number {
+        return this.getProp('id');
+    }
+
+    // method getTotal
+    public get getTotal(data?: any): Promise<number> {
+        return this.callAction<number>(data);
+    }
+
+    // method getFirstLine
+    public get getFirstLine(data?: any): Promise<FactureLine> {
+        return this.callAction<FactureLine>(data);
+    }
+
+    // method calculate
+    public get calculate(data?: any): Promise<void> {
+        return this.callAction<void>(data);
+    }
+}
+
+```
+
 ## Implement method
+
+[Back to Boc](./Boc)
