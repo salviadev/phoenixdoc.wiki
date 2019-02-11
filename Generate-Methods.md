@@ -1,4 +1,4 @@
-## Declare method
+## Declare methods
 
 Use `links` entry to declare methods: 
 
@@ -69,7 +69,7 @@ export class FactureView extends boc.BaseViewModel {
 }
 ```
 
-## Implement method
+## Implement a method
 
 To implement a method as a rule, `actionId` of rule must be `ClassName.MethodName`. 
 
@@ -86,7 +86,7 @@ export class FactureViewRules {
 }
 ```
 
-## Call the method
+## Call a method
 
 ```typescript
   const firstLine = await facture.getFirstLine();
