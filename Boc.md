@@ -1,4 +1,5 @@
 * [Versionning des paquets node](./Versionning-des-paquets-node)
 * [Data Driver: Using `find` method](./Data-Driver-Find-Method)
+* [Code generator: Generate methods](./Generate-Methods)
 
 [Back to Home](./)
