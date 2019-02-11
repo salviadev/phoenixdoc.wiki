@@ -53,29 +53,29 @@ export class FactureView extends boc.BaseViewModel {
 
     // method getTotal
     public get getTotal(data?: any): Promise<number> {
-        return this.callAction<number>(data);
+        return this.callAction<number>('FactureView.getTotal', data);
     }
 
     // method getFirstLine
     public get getFirstLine(data?: any): Promise<FactureLine> {
-        return this.callAction<FactureLine>(data);
+        return this.callAction<FactureLine>('FactureView.getFirstLine', data);
     }
 
     // method calculate
     public get calculate(data?: any): Promise<void> {
-        return this.callAction<void>(data);
+        return this.callAction<void>('FactureView.calculate', data);
     }
 }
-
 ```
 
 ## Implement method
+
+To implement a method as a rule, `actionId` of rule must be `ClassName.MethodName`. 
 
 ```typescript
 export class FactureViewRules {
     @boc.Action({
         constr: FactureView,
-        id: 'FactureView.getFirstLine',
         actionId: 'FactureView.getFirstLine',
     })
     public static async getFirstLineAsRule(target: FactureView, msg: boc.Message): Promise<FactureLine> {
