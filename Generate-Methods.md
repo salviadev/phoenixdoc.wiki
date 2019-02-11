@@ -71,6 +71,20 @@ export class FactureView extends boc.BaseViewModel {
 
 ## Implement method
 
+```typescript
+export class FactureViewRules {
+    @boc.Action({
+        constr: FactureView,
+        id: 'FactureView.getFirstLine',
+        actionId: 'FactureView.getFirstLine',
+    })
+    public static async getFirstLine(target: FactureView, msg: boc.Message): Promise<FactureLine> {
+        const lines = await target.lines.toArray();
+        return lines[0];
+    }
+}
+```
+
 ## Call the method
 
 ```typescript
