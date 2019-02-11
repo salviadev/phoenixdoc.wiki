@@ -53,17 +53,17 @@ export class FactureView extends boc.BaseViewModel {
     }
 
     // method getTotal
-    public get getTotal(data?: any): Promise<number> {
+    public getTotal(data?: any): Promise<number> {
         return this.callAction<number>('FactureView.getTotal', data);
     }
 
     // method getFirstLine
-    public get getFirstLine(data?: any): Promise<FactureLine> {
+    public getFirstLine(data?: any): Promise<FactureLine> {
         return this.callAction<FactureLine>('FactureView.getFirstLine', data);
     }
 
     // method calculate
-    public get calculate(data?: any): Promise<void> {
+    public calculate(data?: any): Promise<void> {
         return this.callAction<void>('FactureView.calculate', data);
     }
 }
