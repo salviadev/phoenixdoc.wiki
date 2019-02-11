@@ -78,7 +78,7 @@ export class FactureViewRules {
         id: 'FactureView.getFirstLine',
         actionId: 'FactureView.getFirstLine',
     })
-    public static async getFirstLine(target: FactureView, msg: boc.Message): Promise<FactureLine> {
+    public static async getFirstLineAsRule(target: FactureView, msg: boc.Message): Promise<FactureLine> {
         const lines = await target.lines.toArray();
         return lines[0];
     }
