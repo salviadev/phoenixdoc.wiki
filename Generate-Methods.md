@@ -71,4 +71,12 @@ export class FactureView extends boc.BaseViewModel {
 
 ## Implement method
 
+## Call the method
+
+```typescript
+  const firstLine = await facture.getFirstLine();
+```
+
+
+
 [Back to Boc](./Boc)
