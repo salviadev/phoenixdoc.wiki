@@ -23,6 +23,7 @@ Use `links` entry to declare methods:
     }
 }
 ```
+For persistent entities use config file (by example schema/code-gen/accession.js) 
 
 Generated code: 
 
