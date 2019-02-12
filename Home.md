@@ -5,7 +5,6 @@
 * [MDR](./MDR)
 * [BUS](./BUS)
 * [Service Route](./ServiceRoute)
-* [Data Driver: Using `find` method](./Data-Driver-Find-Method)
 * [Training plan](./Training-plan)
 * [Change log](./Change-log)
 * [Boc Docs](./Boc) 
