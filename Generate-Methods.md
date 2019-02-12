@@ -41,7 +41,11 @@ export class FactureView extends boc.BaseViewModel {
         return [
         ];
     }
-
+    public static $method = {
+        getTotal: 'FactureView.getTotal',
+        getFirstLine: 'FactureView.getFirstLine',
+        calculate: 'FactureView.calculate',
+    }
     // read only property id
     @boc.PropertyInfo({
         jsFormats: ['integer'],
@@ -54,17 +58,17 @@ export class FactureView extends boc.BaseViewModel {
 
     // method getTotal
     public getTotal(data?: any): Promise<number> {
-        return this.callAction<number>('FactureView.getTotal', data);
+        return this.callAction<number>(FactureView.$method.getTotal, data);
     }
 
     // method getFirstLine
     public getFirstLine(data?: any): Promise<FactureLine> {
-        return this.callAction<FactureLine>('FactureView.getFirstLine', data);
+        return this.callAction<FactureLine>(FactureView.$method.getFirstLine, data);
     }
 
     // method calculate
     public calculate(data?: any): Promise<void> {
-        return this.callAction<void>('FactureView.calculate', data);
+        return this.callAction<void>(FactureView.$method.calculate, data);
     }
 }
 ```
@@ -77,7 +81,7 @@ To implement a method as a rule, `actionId` of rule must be `ClassName.MethodNam
 export class FactureViewRules {
     @boc.Action({
         constr: FactureView,
-        actionId: 'FactureView.getFirstLine',
+        actionId: FactureView.$method.getFirstLine,
     })
     public static async getFirstLineAsRule(target: FactureView, msg: boc.Message): Promise<FactureLine> {
         const lines = await target.lines.toArray();
