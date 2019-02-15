@@ -9,6 +9,7 @@ We want to show a paginated list of **OpExercice**:
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/boc/paginated/result.png)
 
 ## View Model
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/boc/paginated/model-view.png)
 
 ExercicesSocieteView
 
