@@ -4,7 +4,7 @@
 
 ## Function
 
-We want to show a paginated list of **OpExercice**: 
+We want to show a paginated list of **OpSocieteExercice**: 
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/boc/paginated/result.png)
 
