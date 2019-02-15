@@ -137,8 +137,35 @@ ExerciceItemView:
 }
 ```
 
-
-## Generated Code
 ## Form (front-end side)
+
+```json
+{
+    "$type": "block",
+    "datasets": {
+        "maindata": {
+            "name": "maindata",
+            "$type": "sync",
+            "$params": {
+                "$entity": "ExercicesSociete",
+                "$data": {
+                    "codeSociete": "$url.codeSociete"
+                }
+            }
+        }
+    },
+    "$items": [
+        {
+            "$bind": "exercices",
+            "$name": "exercices",
+            "$widget": "basicgrid",
+            "options": {
+                "expandingProperty": "periodes",
+                "columns": []
+            }
+        }
+    ]
+}
+```
 
 [Back to Boc](./Boc)
