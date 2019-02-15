@@ -10,6 +10,8 @@ We want to show a paginated list of **OpExercice**:
 
 ## View Model
 
+ExercicesSocieteView
+
 ```json
 {
     "name": "ExercicesSocieteView",
@@ -61,6 +63,13 @@ We want to show a paginated list of **OpExercice**:
     }
 }
 ```
+ExerciceItemView: 
+
+```json
+
+```
+
+
 ## Generated Code
 ## Form (front-end side)
 
