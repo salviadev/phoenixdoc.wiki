@@ -66,7 +66,74 @@ ExercicesSocieteView
 ExerciceItemView: 
 
 ```json
-
+{
+    "name": "ExerciceItemView",
+    "theme": "exercices",
+    "isTransient": true,
+    "properties": {
+        "code": {
+            "type": "string",
+            "format": "code"
+        },
+        "libelle": {
+            "type": "string"
+        },
+        "refSociete": {
+            "type": "string",
+            "format": "code"
+        },
+        "dateDebut": {
+            "type": "string",
+            "format": "date"
+        },
+        "dateFin": {
+            "type": "string",
+            "format": "date"
+        },
+        "nbMois": {
+            "type": "integer",
+            "format": "int16"
+        },
+        "periode": {
+            "type": "string",
+            "format": "code"
+        },
+        "statut": {
+            "type": "string",
+            "format": "code"
+        },
+        "refExercice": {
+            "type": "string",
+            "format": "code"
+        }
+    },
+    "relations": {
+        "periodes": {
+            "type": "hasMany",
+            "aggregationKind": "composite",
+            "model": "ExerciceItemView",
+            "invRel": "parentObject",
+            "localFields": [
+                "code"
+            ],
+            "foreignFields": [
+                "refExercice"
+            ]
+        },
+        "parentObject": {
+            "type": "belongsTo",
+            "aggregationKind": "composite",
+            "model": "ExerciceItemView",
+            "invRel": "periodes",
+            "localFields": [
+                "refExercice"
+            ],
+            "foreignFields": [
+                "code"
+            ]
+        }
+    }
+}
 ```
 
 
