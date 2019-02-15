@@ -1,5 +1,8 @@
 ## Model
 ## Function
+
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/boc/paginated/result.png)
+
 ## View Model
 ## Generated Code
 ## Form (front-end side)
