@@ -1,4 +1,4 @@
-## Model
+## Database Model
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/boc/paginated/model.png)
 
