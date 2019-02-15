@@ -1,4 +1,7 @@
 ## Model
+
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/boc/paginated/model.png)
+
 ## Function
 
 We want to show a paginated list of **OpExercice**: 
