@@ -19,7 +19,8 @@ Sample data:
         { "name": "descriptions[code='area'].value", "type": "string"}
       ], 
       "title": "Area",
-      "type": "typeLigne"
+      "type": "typeLigne",
+      "editing": false 
     },
     { "name": "sizes[code='population'].value",  "title": "Population" }
   ],
