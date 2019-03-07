@@ -2,9 +2,9 @@
 
 ### View Model
 
-### Editing
-
 ### Loading using find
+
+### Editing
 
 ``` typescript
 @boc.PropChange({
