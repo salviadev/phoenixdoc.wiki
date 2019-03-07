@@ -1,6 +1,8 @@
-1/ DB Model 
-2/ View Model
-3/ Editing
+## DB Model 
+
+## View Model
+
+## Editing
 
 ``` typescript
 @boc.PropChange({
