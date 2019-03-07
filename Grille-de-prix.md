@@ -54,3 +54,5 @@ public static async loadLot(target: GPLotView): Promise<RVLotImmo> {
   return res;
 }
 ```
+
+[Back to Boc](./Boc)
