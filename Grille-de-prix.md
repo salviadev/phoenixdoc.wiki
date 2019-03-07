@@ -1,8 +1,10 @@
-## DB Model 
+### DB Model 
 
-## View Model
+### View Model
 
-## Editing
+### Editing
+
+### Loading using find
 
 ``` typescript
 @boc.PropChange({
