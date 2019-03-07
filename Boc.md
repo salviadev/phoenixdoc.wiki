@@ -5,4 +5,4 @@
 * [How to create a read-only paginated list](./How-to-create-a-read-only-paginated-list)
 * [GP](./Grille de prix)
 
-[Back to Home](./Grille de Prix)
+[Back to Home]((./)
