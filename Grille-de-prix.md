@@ -37,6 +37,8 @@ public static async expositionPrincipaleOfLotChanged(target: GPLotView, msg: boc
   if (modified.id === target.idLotImmo)
     await target.set_expositionPrincipale(modified.expositionPrincipale);
 }
+
+// Load LotImmo and register listener
 public static async loadLot(target: GPLotView): Promise<RVLotImmo> {
   let res: RVLotImmo = await target.lotImmo();
   if (!res) {
