@@ -73,9 +73,8 @@ const data = container.getData(RVDossierLot, {
      
   }
 })
-```
 
-``sql
+```sql
 WITH aides 
      AS (SELECT parentid, 
                 Sum(montantoffertttc) AS montant 
@@ -86,6 +85,6 @@ SELECT id,
 FROM   RVDossier 
        LEFT OUTER JOIN aides ON id = aides.parentid 
 WHERE  aides.montant IS NOT NULL 
-``
+```
 
 
