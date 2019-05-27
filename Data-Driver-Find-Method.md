@@ -1,7 +1,7 @@
 ## Definition
 
 ```typescript
-public find(entityName: string, 
+public getData(entityName: string, 
   options?: {
     filter?: any;
     select?: string | string[];
@@ -22,15 +22,14 @@ public find(entityName: string,
 Examples:
 
 ```typescript
-// const os = await c.getObjectStore(RVAppelFond);
-const dataTiers = await os.find('RVTiers', {
+const dataTiers = await container.getData(RVTiers, {
   select: 'code',
   filter: {
     libelle: { $regex: libelleTiers }
   }
 });
 
-const resultFilterAppels = await os.find('RVAppelFond', {
+const resultFilterAppels = await container.getData(RVAppelFond, {
   join: ['dossier.lots.lotImmo.trancheCommerciale'],
   select: 'code',
   filter: {
@@ -87,7 +86,7 @@ Orders Items:
 Code
 
 ```typescript
-const items = await driver.find('Order', { filter: { id: 'ORDER01' } });
+const items = await container.getData(Order, { filter: { id: 'ORDER01' } });
 ```
 Result
 ```typescript
@@ -106,7 +105,7 @@ Order?$filter=id eq 'ORDER01'
 Code
 
 ```typescript
-const items = await driver.find('Order', { filter: { id: {$eq: { $field: 'id'}}}});
+const items = await container.getData(Order, { filter: { id: {$eq: { $field: 'id'}}}});
 ```
 Result
 ```typescript
@@ -133,7 +132,7 @@ Order?$filter=id eq id
 Code
 
 ```typescript
-const items = await driver.find('Order', { filter: { id: 'ORDER01' }, select: 'totalAmount' });
+const items = await container.getData(Order, { filter: { id: 'ORDER01' }, select: 'totalAmount' });
 ```
 Result
 ```typescript
@@ -153,7 +152,7 @@ Order?$filter=id eq 'ORDER01'&$select=totalAmount
 Code
 
 ```typescript
-const items = await driver.find('Order', { 
+const items = await container.getData(Order, { 
   filter: { id: 'ORDER01' }, 
   select: 'totalAmount', 
   sort: 'id desc' 
@@ -179,7 +178,7 @@ Code
 
 ```typescript
 
-const items = await driver.find('Order', {
+const items = await container.getData(Order, {
     join: [{ entity: 'items', type: 'expand' }],
     select: 'id, items.id, items.itemCode',
     filter: {
@@ -230,7 +229,7 @@ Code
 
 ```typescript
 
-const items = await driver.find('OrderItem', {
+const items = await container.getData(OrderItem, {
     join: [{ entity: 'parentObject', type: 'inner' }, { entity: 'item', type: 'inner' }],
     select: 'parentObject.id, item.price'
 });
@@ -267,7 +266,7 @@ Code
 
 ```typescript
 
-const items = await driver.find('OrderItem', {
+const items = await container.getData(OrderItem, {
     join: [{ entity: 'parentObject', type: 'inner', alias: 'parent' }, { entity: 'item', type: 'inner', alias: 'detail' }],
     filter: {'parent.id': 'ORDER01' },
     select: 'parent.id parentId, detail.price'
@@ -304,7 +303,7 @@ Code
 
 ```typescript
 
-const items = await driver.find('OrderItem', {
+const items = await container.getData(OrderItem, {
     join: [{ entity: 'parentObject', type: 'inner' }, { entity: 'item', type: 'inner' }],
     groupBy: 'id',
     select: 'id, $sum(item.price) price'
@@ -341,7 +340,7 @@ Code
 
 ```typescript
 
-const items = await driver.find('OrderItem', {
+const items = await container.getData(OrderItem, {
    skip: 2,
    limit: 2,
    count: true,
