@@ -29,7 +29,7 @@ public getData(entityName: any, options:IGetDataParameters): Promise<{ value: an
 
 ## Example 01
 
-``typescript
+```typescript
 
 const data = container.getData(RVDossier, {
   entities: {
@@ -44,7 +44,8 @@ const data = container.getData(RVDossier, {
   },
   join: [
      {'enity':'aides', 'type': 'inner', condition:{ id: 'parentId'}  }
-  ]
+  ],
+ select: ['id', 'aides.montant']
 })
 ```
 
