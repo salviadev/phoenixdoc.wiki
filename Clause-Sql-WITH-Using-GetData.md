@@ -45,7 +45,7 @@ const data = container.getData(RVDossier, {
   join: [
      {'enity':'aides', 'type': 'inner', condition:{ id: 'parentId'}  }
   ],
- select: ['id', 'aides.montant']
+  select: ['id', 'aides.montant']
 })
 ```
 
