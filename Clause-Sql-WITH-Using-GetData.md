@@ -26,8 +26,8 @@ interface IGetDataParameters {
 
 public getData(entityName: any, options:IGetDataParameters): Promise<{ value: any[]; count: number;}> 
 ```
-
-## Example 01
+## Examples
+### 01
 
 ```typescript
 
