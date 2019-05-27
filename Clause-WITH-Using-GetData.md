@@ -24,20 +24,5 @@ interface IGetDataParameters {
     })[]
 }
 
-public getData(entityName: string, 
-  options?: {
-    filter?: any;
-    select?: string | string[];
-    skip?: number;
-    groupBy?: string | string[];
-    having?: string | string[];
-    limit?: number;
-    sort?: string | string[];
-    count?: boolean;
-    join?: (string | {
-      entity: string;
-      type?: 'expand' | 'inner' | 'left';
-      alias?: string;
-    })[]
-): Promise<{ value: any[]; count: number;}> 
+public getData(entityName: any, options:IGetDataParameters): Promise<{ value: any[]; count: number;}> 
 ```
