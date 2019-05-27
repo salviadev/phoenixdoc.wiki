@@ -79,7 +79,7 @@ WITH aides
      AS (SELECT parentid, 
                 Sum(montantoffertttc) AS montant 
          FROM   RVDossierAideVente 
-         GROUP  BY parentid) 
+         GROUP BY parentid) 
 SELECT id, 
        aides.montant 
 FROM   RVDossier 
