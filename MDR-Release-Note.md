@@ -1,3 +1,23 @@
+## 2019-05-27
+* 733 : impacter la taille d'une colonne de type string d'une table en base avec maxLength (varchar (maxLength || 256))
+* 732 : chagement de la taille d'une colonne de format `memo` : 4000 à 8000 caractères
+
+## 2019-04-04
+* FIX 731 : bug généré par un get avec $top sur requête simple
+
+## 2019-04-02
+* FIX 730 : bug généré par un get avec $expand sur une relation réflexive
+
+## 2019-03-07
+* FIX 729 : bug généré par un get avec la combinaison de $expand et $orderby
+
+## 2019-02-20
+* 728 : prise en compte du tri sur des sous entités ($expand avec $orderby) : $expand=lots($orderby=prixHT desc)
+* 727 : prise en compte dans une sélection des propriétés de l'expand implicitement ($select=id&$expand=lots => [{id, lots}])
+
+## 2019-02-01
+* FIX 726 : bug généré par un get avec la combinaison de $expand et $count
+
 ## 2019-01-09
 725 : prise en compte dans la config de la syntaxe { connect: { host: "localhost,8080" } } équivalent à { connect: { host: "localhost", port: 8080 } }
 * FIX 724 : bug généré par la mise à jour du schema contenant des propriétés de colonne autre que celles définies (type, format, ...)
