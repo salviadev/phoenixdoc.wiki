@@ -43,7 +43,7 @@ const data = container.getData(RVDossier, {
     }
   },
   join: [
-     {'enity':'aides', 'type': 'inner', condition:{ id: 'parentId'}  }
+     {'entity':'aides', 'type': 'inner', condition:{ id: 'parentId'}  }
   ],
   select: ['id', 'aides.montant']
 })
@@ -65,16 +65,37 @@ WHERE  aides.montant IS NOT NULL
 ```
 
 ## 02
+
+```typescript
+
+const data = container.getData(Order, {
+  entities: {
+    aides: {
+       entityName: 'RVDossierAideVente',
+       select:['parentId', '$sum(montantOffertTTC) montant'],
+       join: [
+          {entity: 'lots', type: 'inner', condition: {parentId: 'parentId'}}
+       ]
+       groupBy: ['parentId']
+    }
+  },
+  join: [
+     {'entity':'aides', 'type': 'inner', condition:{ id: 'parentId'}  }
+  ],
+  select: ['id', 'aides.montant']
+})
+```
+
 ```sql
 WITH [details] AS
   (SELECT [t1].[parentId],
           sum([t1].[amount]) AS [amount],
           [t2].[code] AS [code]
-   FROM [TestOrderItem] AS [t1]
-   INNER JOIN [TestItem] AS [t2] ON [t1].[itemCode] = [t2].[code])
+   FROM [OrderItem] AS [t1]
+   INNER JOIN [Item] AS [t2] ON [t1].[itemCode] = [t2].[code])
 SELECT [details].[code] AS [code],
        sum([details].[amount]) AS [amount]
-FROM [TestOrder] AS [t1]
+FROM [Order] AS [t1]
 INNER JOIN [details] ON [t1].[id] = [details].[parentId]
 GROUP BY [details].[code]
 ```
