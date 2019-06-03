@@ -29,9 +29,9 @@ public getData(entityName: any, options:IGetDataParameters, os?: IObjectStore): 
 ## Examples
 ### 01
 
-```typescript
 Code: 
 
+```typescript
 const data = container.getData(RVDossier, {
   entities: {
     aides: {
