@@ -30,6 +30,7 @@ public getData(entityName: any, options:IGetDataParameters, os?: IObjectStore): 
 ### 01
 
 ```typescript
+Code: 
 
 const data = container.getData(RVDossier, {
   entities: {
@@ -65,6 +66,7 @@ WHERE  aides.montant IS NOT NULL
 ```
 
 ## 02
+Code: 
 
 ```typescript
 
@@ -81,7 +83,7 @@ const data = container.getData(Order, {
   select: ['details.code code', '$sum(details.amount) amount']
 })
 ```
-
+Sql: 
 ```sql
 WITH [details] AS
   (SELECT [t1].[parentId],
