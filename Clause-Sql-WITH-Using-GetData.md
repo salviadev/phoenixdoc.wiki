@@ -64,4 +64,18 @@ FROM   RVDossier
 WHERE  aides.montant IS NOT NULL 
 ```
 
+## 02
+```sql
+WITH [details] AS
+  (SELECT [t1].[parentId],
+          sum([t1].[amount]) AS [amount],
+          [t2].[code] AS [code]
+   FROM [TestOrderItem] AS [t1]
+   INNER JOIN [TestItem] AS [t2] ON [t1].[itemCode] = [t2].[code])
+SELECT [details].[code] AS [code],
+       sum([details].[amount]) AS [amount]
+FROM [TestOrder] AS [t1]
+INNER JOIN [details] ON [t1].[id] = [details].[parentId]
+GROUP BY [details].[code]
+```
 [Back to Boc](./Boc)
