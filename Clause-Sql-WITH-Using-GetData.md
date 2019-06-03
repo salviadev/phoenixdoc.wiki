@@ -66,6 +66,11 @@ WHERE  aides.montant IS NOT NULL
 ```
 
 ## 02
+
+Model:
+
+![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/with.png)
+
 Code: 
 
 ```typescript
