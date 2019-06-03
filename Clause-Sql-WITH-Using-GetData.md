@@ -70,19 +70,15 @@ WHERE  aides.montant IS NOT NULL
 
 const data = container.getData(Order, {
   entities: {
-    aides: {
-       entityName: 'RVDossierAideVente',
-       select:['parentId', '$sum(montantOffertTTC) montant'],
-       join: [
-          {entity: 'lots', type: 'inner', condition: {parentId: 'parentId'}}
-       ]
-       groupBy: ['parentId']
+    details: {
+      entityName: 'OrderItem',
+      join: [{ entity: 'item', type: 'inner' }],
+      select: ['parentId', '$sum(amount) amount', 'item.code code']
     }
   },
-  join: [
-     {'entity':'aides', 'type': 'inner', condition:{ id: 'parentId'}  }
-  ],
-  select: ['id', 'aides.montant']
+  join: [{'entity':'details', 'type': 'inner',  condition: { id: 'details.parentId' }  }]
+  groupBy: 'details.code',
+  select: ['details.code code', '$sum(details.amount) amount']
 })
 ```
 
