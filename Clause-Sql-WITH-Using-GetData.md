@@ -60,7 +60,7 @@ WITH aides
 SELECT id, 
        aides.montant 
 FROM   RVDossier 
-       LEFT OUTER JOIN aides ON id = aides.parentid 
+       INNER JOIN aides ON id = aides.parentid 
 WHERE  aides.montant IS NOT NULL 
 ```
 
