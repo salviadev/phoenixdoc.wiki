@@ -24,7 +24,7 @@ interface IGetDataParameters {
     })[]
 }
 
-public getData(entityName: any, options:IGetDataParameters, os?: IObjectStore): Promise<{ value: any[]; count: number;}> 
+public getData(entityName: any, options:IGetDataParameters, dataStore?: string): Promise<{ value: any[]; count: number;}> 
 ```
 ## Examples
 ### 01
