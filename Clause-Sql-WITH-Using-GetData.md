@@ -64,11 +64,6 @@ FROM   RVDossier
 WHERE  aides.montant IS NOT NULL 
 ```
 
-# MDR
-
-Add  a new route
-
-POST /odata/
 
 
 
