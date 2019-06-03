@@ -24,7 +24,7 @@ interface IGetDataParameters {
     })[]
 }
 
-public getData(entityName: any, options:IGetDataParameters): Promise<{ value: any[]; count: number;}> 
+public getData(entityName: any, options:IGetDataParameters, os?: IObjectStore): Promise<{ value: any[]; count: number;}> 
 ```
 ## Examples
 ### 01
@@ -64,6 +64,4 @@ FROM   RVDossier
 WHERE  aides.montant IS NOT NULL 
 ```
 
-
-
-
+[Back to Boc](./Boc)
