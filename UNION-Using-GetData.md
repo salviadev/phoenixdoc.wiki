@@ -1,0 +1,64 @@
+## Definition
+
+```typescript
+
+interface IGetDataParameters {
+    filter?: any;
+    select?: string | string[];
+    skip?: number;
+    groupBy?: string | string[];
+    having?: string | string[];
+    limit?: number;
+    sort?: string | string[];
+    count?: boolean;
+    entities?: {
+       [key: string]: IGetDataParameters 
+    },
+    join?: (string | {
+      entity: string;
+      type?: 'expand' | 'inner' | 'left';
+      alias?: string;
+      condition?: {
+         [localField: string]: string
+      }
+    })[]
+}
+
+public getData(entityName: any, options:IGetDataParameters, dataStore?: string): Promise<{ value: any[]; count: number;}> 
+```
+## Examples
+### 01
+
+Code: 
+
+```typescript
+const data = container.getData(RVDossier, {
+  entities: {
+    a1: {
+       entityName: 'RVDossier',
+       select:['code'],
+       filter:{ code: '0000001'},
+    },
+    a1: {
+       entityName: 'RVPoseOption',
+       select:['code'],
+       filter:{ code: '0000001'},
+    }
+  },
+  join: [
+     {'entity':'a1', 'type': 'union' },
+     {'entity':'a1', 'type': 'union' }
+  ]
+})
+```
+
+Sql: 
+
+```sql
+WITH a1 AS (SELECT code FROM RVDossier where code = '0000001'),
+a2 AS (SELECT code FROM RVPoseOption where code = '0000001'),
+select * from a1 union all select * from a2
+```
+
+
+[Back to Boc](./Boc)
