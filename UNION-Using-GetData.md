@@ -39,7 +39,7 @@ const data = container.getData(RVDossier, {
        select:['code'],
        filter:{ code: '0000001'},
     },
-    a1: {
+    a2: {
        entityName: 'RVPoseOption',
        select:['code'],
        filter:{ code: '0000001'},
@@ -47,7 +47,7 @@ const data = container.getData(RVDossier, {
   },
   join: [
      {'entity':'a1', 'type': 'union' },
-     {'entity':'a1', 'type': 'union' }
+     {'entity':'a2', 'type': 'union' }
   ]
 })
 ```
