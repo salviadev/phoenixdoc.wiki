@@ -4,7 +4,12 @@
 
 interface IGetDataParameters {
     filter?: any;
-    select?: string | string[];
+    select?: string | string[] | {
+        field?: string;
+        value?: any;
+        schema?: any;
+        alias?: string;
+    }[];
     skip?: number;
     groupBy?: string | string[];
     having?: string | string[];
