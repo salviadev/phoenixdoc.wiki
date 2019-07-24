@@ -53,7 +53,8 @@ const data = container.getData(RVDossier, {
   join: [
      {'entity':'a1', 'type': 'union' },
      {'entity':'a2', 'type': 'union' }
-  ]
+  ],
+  sort: 'title'
 })
 ```
 
@@ -64,7 +65,7 @@ WITH a1 AS (SELECT code as code, 'First Line' as title
 FROM RVDossier where code = '0000001'),
 a2 AS (SELECT code as code, 'Second Line' as title 
 FROM RVPoseOption where code = '0000001'),
-select * from a1 union all select * from a2
+select * from a1 union all (select * from a2) order by title
 ```
 
 
