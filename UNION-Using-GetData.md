@@ -41,12 +41,12 @@ const data = container.getData(RVDossier, {
   entities: {
     a1: {
        entityName: 'RVDossier',
-       select:['code'],
+       select:[{field: 'code', alias: 'code'}, {value: 'First Line', alias: 'title', schema: { type: 'string'}],
        filter:{ code: '0000001'},
     },
     a2: {
        entityName: 'RVPoseOption',
-       select:['code'],
+       select:[{field: 'code', alias: 'code'}, {value: 'Second Line', alias: 'title', schema: { type: 'string'}}],
        filter:{ code: '0000001'},
     }
   },
@@ -60,8 +60,10 @@ const data = container.getData(RVDossier, {
 Sql: 
 
 ```sql
-WITH a1 AS (SELECT code FROM RVDossier where code = '0000001'),
-a2 AS (SELECT code FROM RVPoseOption where code = '0000001'),
+WITH a1 AS (SELECT code as code, 'First Line' as title
+FROM RVDossier where code = '0000001'),
+a2 AS (SELECT code as code, 'Second Line' as title 
+FROM RVPoseOption where code = '0000001'),
 select * from a1 union all select * from a2
 ```
 
