@@ -1,6 +1,6 @@
 Use `level` to 
 
-In the following example on deleting `FirstRule` is executed before `SecondRule` because `FirstRule.level > SecondRule.level`.
+In the following example `FirstRule` is executed before `SecondRule` because `FirstRule.level > SecondRule.level`.
  
 ```typescript
     @boc.Deleting({
