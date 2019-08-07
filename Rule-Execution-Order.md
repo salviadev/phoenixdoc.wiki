@@ -1,5 +1,3 @@
-Use `level` to 
-
 In the following example `FirstRule` is executed before `SecondRule` because `FirstRule.level > SecondRule.level`.
  
 ```typescript
