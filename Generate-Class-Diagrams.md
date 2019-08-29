@@ -31,5 +31,7 @@ File `AccessionRV/schema/Views/diagrams/diagrams.json`
 
 Result: `AccessionRV/diagrams/GPView.png` :
 
+![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/GPView.png)
+
 
 [Back to Boc](./Boc)
