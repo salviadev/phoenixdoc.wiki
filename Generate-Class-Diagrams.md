@@ -29,7 +29,7 @@ File `AccessionRV/schema/Views/diagrams/diagrams.json`
 }
 ```
 
-Result: `AccessionRV/diagrams/GPView.png' :
+Result: `AccessionRV/diagrams/GPView.png` :
 
 
 [Back to Boc](./Boc)
