@@ -14,7 +14,7 @@ class UserView extends boc.ViewModel<DBUser> {
   }
 }
 ```
-Calculate `fullName` : 
+To access to model properties you have to use **path: 'model'**.
 
 ```typescript
 class UserViewRules {
