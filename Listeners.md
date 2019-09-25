@@ -37,7 +37,7 @@ class UserViewRules {
   }
 }
 ```
-### Listen in a standalone for a role changes
+### Listen in a standalone view for a one-to-one role changes
 
 ```typescript
 export class EditUserView extends boc.BaseViewModel {
@@ -85,7 +85,7 @@ class EditUserViewRules {
   }
   @boc.PropChange({
     constr: EditUserView,
-    path: 'currentUser',
+    path: 'currentUser', // 'currentUser' was set on RoleChange
     propName: ['firstName', 'lastName'],
   })
   private async calculateFullName(target: UserView) {
