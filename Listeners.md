@@ -26,7 +26,7 @@ class UserViewRules {
     path: '#model',
     propName: ['firstName', 'lastName'],
   })
-  public async calculateFullName(target: UserView) {
+  private async calculateFullName(target: UserView) {
      const user = target.model;
      const fullName: string[] = [];
      if (user && user.firstName)
@@ -67,15 +67,28 @@ Calculate `fullName` :
 
 ```typescript
 class EditUserViewRules {
-  @boc.Link({
+  @boc.RoleChange({
       constr: EditUserView,
+      propName: 'user',
   })
+  private static async userChanged(target: EditUserView, msg: boc.Message) {
+     const c: boc.Container = target.container;
+     const user = c.getInMemByRef(msg.data.opposite);
+     if (msg.kind === boc.MessageType.Link) {
+       user.registerListener(target, 'currentUser');
+       await this.calculateFullName(target);
+     } else if (msg.kind === boc.MessageType.Unlink) {
+       user.unregisterListener(target, 'currentUser');
+       await this.calculateFullName(target);
+     }
+     await this.updateMontants(appelFond);
+  }
   @boc.PropChange({
     constr: EditUserView,
     path: 'currentUser',
     propName: ['firstName', 'lastName'],
   })
-  public async calculateFullName(target: UserView) {
+  private async calculateFullName(target: UserView) {
      const user = await target.user();
      const fullName: string[] = [];
      if (user && user.firstName)
