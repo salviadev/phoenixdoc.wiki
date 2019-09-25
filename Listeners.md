@@ -16,7 +16,7 @@ class UserView extends boc.ViewModel<DBUser> {
 ```
 Calculate `fullName` : 
 
-`typescript
+``typescript
 class UserViewRules {
   @boc.ModelChanged({
       constr: UserView,
@@ -36,7 +36,7 @@ class UserViewRules {
      target.set_fullName(fullName.join(' '));
   }
 }
-`
+``
 ### Listen in a standalone view (or model) for a one-to-one role changes
 
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/listeners/edituserview.png)
