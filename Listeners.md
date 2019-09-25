@@ -14,7 +14,7 @@ class UserView extends boc.ViewModel<DBUser> {
   }
 }
 ```
->To listen to model changes you use **path: 'model'**.
+>To listen to model changes you use **path: '#model'**.
 
 ```typescript
 class UserViewRules {
@@ -65,7 +65,7 @@ export class EditUserView extends boc.BaseViewModel {
 }
 ```
 
-Calculate `fullName` : 
+>To listen to role changes you have to register listener **user.unregisterListener(target, 'currentUser');**. 
 
 ```typescript
 class EditUserViewRules {
