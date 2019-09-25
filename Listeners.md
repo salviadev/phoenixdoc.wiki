@@ -37,7 +37,9 @@ class UserViewRules {
   }
 }
 ```
-### Listen in a standalone view for a one-to-one role changes
+### Listen in a standalone view (or model) for a one-to-one role changes
+
+![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/listeners/edituserview.png)
 
 ```typescript
 export class EditUserView extends boc.BaseViewModel {
