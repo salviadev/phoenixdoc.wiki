@@ -1,4 +1,3 @@
-## Listeners
 
 ### Listen in a view model to model changes
 
