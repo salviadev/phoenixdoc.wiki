@@ -83,7 +83,6 @@ class EditUserViewRules {
        user.unregisterListener(target, 'currentUser');
        await this.calculateFullName(target);
      }
-     await this.updateMontants(appelFond);
   }
   @boc.PropChange({
     constr: EditUserView,
