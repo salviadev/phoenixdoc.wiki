@@ -14,6 +14,29 @@ class UserView extends boc.ViewModel<DBUser> {
   }
 }
 ```
+Calculate `fullName` : 
+
+```typescript
+class UserViewRules {
+  @boc.ModelChanged({
+      constr: UserView,
+  })
+  @boc.PropChange({
+    constr: UserView,
+    path: '#model',
+    propName: ['firstName', 'lastName'],
+  })
+  public async calculateFullName(target: UserView) {
+     const user = target.model;
+     const fullName: string[] = [];
+     if (user && user.firstName)
+       fullName.push(user.firstName);
+     if (user && user.lastName)
+       fullName.push(user.lastName);
+     target.set_fullName(fullName.join(' '));
+  }
+}
+```
 
 
 
