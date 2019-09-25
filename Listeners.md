@@ -6,7 +6,7 @@
 
 ```typescript
 class UserView extends boc.ViewModel<DBUser> {
-   public get fullName(): string {
+  public get fullName(): string {
     return this.getProp('fullName');
   }
   public set_fullName(value: string): Promise<boc.IRuleExecutionResult[]> {
