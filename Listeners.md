@@ -65,7 +65,7 @@ export class EditUserView extends boc.BaseViewModel {
 }
 ```
 
->To listen to role changes you have to register listener **user.unregisterListener(target, 'currentUser');**. 
+>To listen to role changes you have to register a listener **user.registerListener(target, 'currentUser');**. 
 
 ```typescript
 class EditUserViewRules {
