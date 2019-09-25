@@ -73,8 +73,8 @@ class EditUserViewRules {
       propName: 'user',
   })
   private static async userChanged(target: EditUserView, msg: boc.Message) {
-     const c: boc.Container = target.container;
-     const user = c.getInMemByRef(msg.data.opposite);
+     const c = target.container;
+     const user: DBUser = c.getInMemByRef(msg.data.opposite);
      if (msg.kind === boc.MessageType.Link) {
        user.registerListener(target, 'currentUser');
        await this.calculateFullName(target);
