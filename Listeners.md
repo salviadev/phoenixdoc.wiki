@@ -37,7 +37,25 @@ class UserViewRules {
   }
 }
 ```
+### Listen in a view to
 
+```typescript
+export class EditUserView extends boc.BaseViewModel {
+  public static defineRoles(): boc.IRoleDeclaration[] {
+    return [
+      // relation user
+      {
+        constr: boc.TransientHasOne,
+        settings: {
+          roleProp: 'user',
+          oppositeConstr: DBUser,
+        }
+      },
+    ]
+    // ...
+  }
+}
+```
 
 
 [Back to Boc](./Boc)
