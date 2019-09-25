@@ -23,7 +23,7 @@ class UserViewRules {
   })
   @boc.PropChange({
     constr: UserView,
-    path: **`'#model'`**,
+    path: `**`'#model'`**`,
     propName: ['firstName', 'lastName'],
   })
   private async calculateFullName(target: UserView) {
