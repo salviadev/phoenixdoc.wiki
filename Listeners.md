@@ -1,6 +1,6 @@
 ## Listeners
 
-### Listen in a view to model changes
+### Listen in a view model to model changes
 
 `UserView` is a view of `DBUser`:
 
