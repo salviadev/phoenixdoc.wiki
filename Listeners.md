@@ -67,7 +67,7 @@ export class EditUserView extends boc.BaseViewModel {
 }
 ```
 
->To listen to role changes you have to register a listener **user.registerListener(target, 'currentUser');**. 
+>To listen to role changes you have to register a listener:  **user.registerListener(target, 'currentUser');**. 
 
 ```typescript
 class EditUserViewRules {
@@ -108,7 +108,7 @@ class EditUserViewRules {
 
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/listeners/orderview.png)
 
->To listen to a onane-to-many role changes use `listen` **order.orders.listen('orders');**. 
+>To listen to a one-to-many role changes use `listen`: **order.orders.listen('orders');**. 
 
 ```typescript
 class OrderViewRules {
