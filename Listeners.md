@@ -88,7 +88,7 @@ class EditUserViewRules {
   }
   @boc.PropChange({
     constr: EditUserView,
-    path: 'currentUser', // 'currentUser' was set on RoleChange
+    path: 'currentUser',
     propName: ['firstName', 'lastName'],
   })
   private async calculateFullName(target: UserView) {
@@ -129,8 +129,21 @@ class OrderViewRules {
     path: '#/model/orders',
     propName: ['amount'],
   })
-  private async calculateTotalAmount(target: UserView, msg: boc.Message) {
-      await target.set_totalAmount(target.total + (msg.newValue || 0) + (msg.oldValue || 0));
+  private async calculateTotalAmount(target: Order, msg: boc.Message) {
+      await target.set_totalAmount(target.total + (msg.newValue || 0) - (msg.oldValue || 0));
+  }
+  @boc.RoleChange({
+    constr: OrderView,
+    path: '#model',
+    propName: ['orders'],
+  })
+  private async addOrRemoveOrdersItem(target: Order, msg: boc.Message) {
+      const orderItem = target.container.getInMemByRef(msg.data.opposite) as OrderItem;
+      if (msg.kind === boc.MessageType.Link) {
+        await target.set_totalAmount(target.total + (orderItem.amount || 0));
+      } else if (msg.kind === boc.MessageType.UnLink) {
+        await target.set_totalAmount(target.total - (orderItem.amount || 0));
+      }
   }
 }
 ```
