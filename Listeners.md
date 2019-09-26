@@ -104,5 +104,35 @@ class EditUserViewRules {
 ```
 ### Listen in a standalone view (or model) to a one-to-many role changes
 
+`OrderView` is a view of `Order`:
+
+![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/listeners/orderview.png)
+
+>To listen to a onane-to-many role changes use `listen` **order.orders.listen('orders');**. 
+
+```typescript
+class OrderViewRules {
+  @boc.ModelChanged({
+      constr: OrderView,
+  })
+  private static async modelChanged(target: OrderView, msg: boc.Message) {
+     const order = target.model;
+     if (order) {
+       order.orders.listen('orders');
+       const orders = await order.orders.toArray();
+       const total = orders.reduce((order1, order2) => order1.amount + order2.amount);
+       await target.set_totalAmount(total);
+     }
+  }
+  @boc.PropChange({
+    constr: OrderView,
+    path: '#/model/orders',
+    propName: ['amount'],
+  })
+  private async calculateTotalAmount(target: UserView, msg: boc.Message) {
+      await target.set_totalAmount(target.total + (msg.newValue || 0) + (msg.oldValue || 0));
+  }
+}
+```
 
 [Back to Boc](./Boc)
