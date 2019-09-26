@@ -128,7 +128,7 @@ class OrderViewRules {
   
   @boc.PropChange({
     constr: OrderView,
-    path: '#/model/orders',
+    path: '#model/orders',
     propName: ['amount'],
   })
   private async calculateTotalAmount(target: Order, msg: boc.Message) {
