@@ -1,6 +1,6 @@
-* Listen in a view model to model changes
-* Listen in a standalone view (or model) to a one-to-one role changes
-* Listen in a standalone view (or model) to a one-to-many role changes
+* [Listen in a view model to model changes](#database-model)
+* [Listen in a standalone view (or model) to a one-to-one role changes](#database-model)
+* [Listen in a standalone view (or model) to a one-to-many role changes](#database-model)
 
 ### Listen in a view model to model changes
 
