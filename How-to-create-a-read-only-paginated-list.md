@@ -9,9 +9,12 @@ We want to show a paginated list of **OpSocieteExercice**:
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/boc/paginated/result.png)
 
 ## View Model
+
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/boc/paginated/model-view.png)
 
-ExercicesSocieteView
+Create files `ExercicesSocieteView.json` and `ExerciceItemView.json` in  the folder `/schema/views/Accession` and generate view's code using `npm run view`.
+
+ExercicesSocieteView.json:
 
 ```json
 {
@@ -64,7 +67,7 @@ ExercicesSocieteView
     }
 }
 ```
-ExerciceItemView: 
+ExerciceItemView.json: 
 
 ```json
 {
