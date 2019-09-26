@@ -5,6 +5,7 @@
 ### Listen in a view model to model changes
 
 `UserView` is a view of `DBUser`:
+
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/listeners/userview.png)
 
 ```typescript
