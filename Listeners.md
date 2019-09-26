@@ -86,6 +86,7 @@ class EditUserViewRules {
        await this.calculateFullName(target);
      }
   }
+  
   @boc.PropChange({
     constr: EditUserView,
     path: 'currentUser',
@@ -124,6 +125,7 @@ class OrderViewRules {
        await target.set_totalAmount(total);
      }
   }
+  
   @boc.PropChange({
     constr: OrderView,
     path: '#/model/orders',
@@ -132,6 +134,7 @@ class OrderViewRules {
   private async calculateTotalAmount(target: Order, msg: boc.Message) {
       await target.set_totalAmount(target.total + (msg.newValue || 0) - (msg.oldValue || 0));
   }
+  
   @boc.RoleChange({
     constr: OrderView,
     path: '#model',
