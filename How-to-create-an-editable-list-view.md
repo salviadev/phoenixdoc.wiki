@@ -1,4 +1,6 @@
+### Introduction
 We want to build a form that allow to create or modify orders.
+We start by defining the database model.
 
 ### Database model
 
