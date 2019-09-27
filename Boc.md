@@ -8,7 +8,7 @@
 * [Rule Execution Order](./Rule-Execution-Order)
 * [Propriétés non persistantes](./Propriétés-non-persistantes)
 * [How to create a read-only paginated list](./How-to-create-a-read-only-paginated-list)
-* [Create an editable list view] 
+* [How to create an editable list view](./How-to-create-an-editable-list-view) 
 * [Grille de prix](./Grille-de-prix)
 
 [Back to Home](./)
