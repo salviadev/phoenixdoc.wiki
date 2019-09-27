@@ -1,11 +1,11 @@
+We want to build a form that allow to create or modify orders.
 
-Database model
+### Database model
 
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/listeners/order.png)
 
-We want to build a form that allow to create or modify orders.
 
-View model:
+### View model
 
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/listeners/orderview-edit.png)
 
