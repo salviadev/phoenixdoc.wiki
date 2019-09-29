@@ -104,6 +104,23 @@ public static async addOrderItemtarget: OrderView, msg: boc.Message) {
       await target.model.orders.link(orderItem);
   }
 }
+
+@boc.Action({
+  constr: OrderView,
+  actionId: 'orders.remove',
+})
+public static async supprEcheance(target: OrderView, msg: boc.Message) {
+  if (msg.data && msg.data.length) {
+      const ids = msg.data;
+      const allItems = await target.orders.toArray();
+      const itemsToRemove = boc.ObjectFilter.filter<OrderItemView>({ id: { $in: ids } }, allItems);
+
+      for (const item of itemsToRemove) {
+          const model = item.model;
+          await model.toDelete();
+      }
+  }
+}
 ```
 
 
