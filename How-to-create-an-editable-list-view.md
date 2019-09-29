@@ -76,7 +76,7 @@ OrderItemView.json
     }
 }
 ```
-
+> We use **`"syncSource": "orders"`**
  
 
 
