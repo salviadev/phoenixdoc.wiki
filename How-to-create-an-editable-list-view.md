@@ -86,10 +86,11 @@ OrderItemView.json
     constr: OrderView
   })
   public static async init(target: OrderView, msg: boc.Message) {
+    // Load or create new order
     const order = (msg.data && msg.data.orderId) ?
       await target.container.getOne<Order>(Order, { id: msg.data.orderId }) :
       await target.container.creatNew<Order>(Order);
-      await target.set_model(order);
+    await target.set_model(order);
   }
 ```
 
