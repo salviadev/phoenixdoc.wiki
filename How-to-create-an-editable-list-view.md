@@ -109,7 +109,7 @@ public static async addOrderItemtarget: OrderView, msg: boc.Message) {
   constr: OrderView,
   actionId: 'orders.remove',
 })
-public static async supprEcheance(target: OrderView, msg: boc.Message) {
+public static async removeOrderItem(target: OrderView, msg: boc.Message) {
   if (msg.data && msg.data.length) {
       const ids = msg.data;
       const allItems = await target.orders.toArray();
