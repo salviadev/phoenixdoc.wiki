@@ -82,16 +82,28 @@ OrderItemView.json
 ### Rules
 
  ```typescript
-  @boc.ObjectInit({
-    constr: OrderView
-  })
-  public static async init(target: OrderView, msg: boc.Message) {
-    // Load or create order
-    const order = (msg.data && msg.data.orderId) ?
-      await target.container.getOne<Order>(Order, { id: msg.data.orderId }) :
-      await target.container.creatNew<Order>(Order);
-    await target.set_model(order);
+@boc.ObjectInit({
+  constr: OrderView
+})
+public static async init(target: OrderView, msg: boc.Message) {
+  // Load or create order
+  const order = (msg.data && msg.data.orderId) ?
+    await target.container.getOne<Order>(Order, { id: msg.data.orderId }) :
+    await target.container.creatNew<Order>(Order);
+  await target.set_model(order);
+}
+
+@boc.Action({
+  constr: OrderView,
+   actionId: 'orders.add,
+})
+public static async addItemToOrder(target: OrderView, msg: boc.Message): Promise<void> {
+  const c = target.container;
+  if (target.model) {
+      const orderItem = await c.createNew<OrderItem>(OrderItem);
+      await target.model.orders.link(orderItem);
   }
+}
 ```
 
 
