@@ -49,6 +49,8 @@ OrderView.json:
 }
 ```
 
+> We use **`"syncSource": "orders"`** to synchronize the relationship `orders` (beetween views) with the relationship `orders` beetween models.
+
 OrderItemView.json
 
 ```json
@@ -76,7 +78,7 @@ OrderItemView.json
     }
 }
 ```
-> We use **`"syncSource": "orders"`**
+
  
 
 
