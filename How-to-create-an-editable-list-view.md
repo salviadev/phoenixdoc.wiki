@@ -95,9 +95,9 @@ public static async init(target: OrderView, msg: boc.Message) {
 
 @boc.Action({
   constr: OrderView,
-   actionId: 'orders.add,
+   actionId: 'orders.add',
 })
-public static async addItemToOrder(target: OrderView, msg: boc.Message): Promise<void> {
+public static async addOrderItemtarget: OrderView, msg: boc.Message): Promise<void> {
   const c = target.container;
   if (target.model) {
       const orderItem = await c.createNew<OrderItem>(OrderItem);
