@@ -14,8 +14,6 @@ We start by defining the database model.
 OrderView.json: 
 ```json
 {
-    "$schema": "http://phenix.salviadeveloppement.com/json-schema/mdr-schema.json",
-    "version": "1.0.0",
     "type": "object",
     "title": "Order form",
     "name": "OrderView",
@@ -37,7 +35,7 @@ OrderView.json:
     "properties": {
         "id": {
             "type": "number",
-            "title": "Id",
+            "title": "Id"
         }
     },
     "relations": {
@@ -50,6 +48,36 @@ OrderView.json:
     }
 }
 ```
+
+OrderItemView.json
+
+```json
+{
+    "type": "object",
+    "name": "OrderItemView",
+    "primaryKey": "id",
+    "theme": "orders",
+    "model": "OrderItem",
+    "mappingDef": [
+        {
+            "from": "#model",
+            "mappings": [
+                "itemCode",
+                "amount",
+                "quantity"
+            ]
+        }
+    ],
+    "properties": {
+        "id": {
+            "type": "number",
+            "title": "Id"
+        }
+    }
+}
+```
+
+ 
 
 
 [Back to Boc](./Boc)
