@@ -32,6 +32,8 @@ throw new Error(container.t('This is a very long string ' +
 ```typescript
 throw new Error(container.t('This is a very long string \ 
 if I had the energy to type more and more ...'));
+```
+
 ## Front-End
 
 [Back to Boc](./Boc)
