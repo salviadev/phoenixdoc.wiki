@@ -24,13 +24,13 @@ throw new Error(container.t('File not found'));
 **Bad**
 
 ```typescript
-throw new Error(container.t('This is a very long string' + 
+throw new Error(container.t('This is a very long string ' + 
   'if I had the energy to type more and more ...'));
 ```
 
 **Good**
 ```typescript
-throw new Error(container.t('This is a very long string\ 
+throw new Error(container.t('This is a very long string \ 
 if I had the energy to type more and more ...'));
 ## Front-End
 
