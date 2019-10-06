@@ -7,13 +7,19 @@ Use the function `container.t()`.
 
 ### Don't use variables
 
-Wrong: 
+**Bad**
 
 ```typescript
 const errMessage = 'File not found'; 
 throw new Error(container.t(errMessage));
 
 ```
+**Good**
+```typescript
+throw new Error(container.t('File not found'));
+
+```
+
 
 ## Front-End
 
