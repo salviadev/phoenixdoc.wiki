@@ -10,5 +10,6 @@
 * [How to create a read-only paginated list](./How-to-create-a-read-only-paginated-list)
 * [How to create an editable list view](./How-to-create-an-editable-list-view) 
 * [Grille de prix](./Grille-de-prix)
+* [Best Practices for Localization](./Best-Practices-for-Localization)
 
 [Back to Home](./)
