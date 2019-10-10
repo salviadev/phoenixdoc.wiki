@@ -4,7 +4,7 @@
 | AF| Appel de fonds  | **Engage** |
 | EAF| Encaissement AF  | **Engage** / PreEngage |
 | ETMA| TMA  | Engage / PreEngage |
-| AFTMA  | Appel de fonds TMA  | Engage / PreEngage |
-| ECTMA  | Encaissement TMA  | Engage / PreEngage |
+| AFTMA  | Appel de fonds TMA  | **Engage** |
+| ECTMA  | Encaissement TMA  |  **Engage** |
 | DES  | Désistement  | **Engage** sur le montant conservé |
 | DG  | Dépôt de garantie  |**Engage** |
