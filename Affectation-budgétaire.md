@@ -1,6 +1,6 @@
 | TypeMnt  | Title | Statut |
 | ------------- | ------------- | ------------- |
-| AV  | Dossier vente  | Engage / PreEngage |
+| AV  | Dossier vente  | **PreEngage** si le dossier est réservé,  **Engage**  si le dossier est vendu ou livré|
 | AF| Appel de fonds  | Engage / PreEngage |
 | EAF| Encaissement AF  | Engage / PreEngage |
 | ETMA| TMA  | Engage / PreEngage |
