@@ -9,4 +9,8 @@
 | DES  | Désistement  | **Engage** sur le montant conservé |
 | DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Engage** |
 
+
+| TypeMnt  | idcontrat | idfact | idmnt |
+| ------------- | ------------- | ------------- | ------------- |
+
 [Back Accession Docs](./Accession)
