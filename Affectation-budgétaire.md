@@ -10,7 +10,13 @@
 | DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Engage** |
 
 
-| TypeMnt  | idcontrat | idfact | idmnt |
+| TypeMnt  | IdContrat | IdFact | IdMnt |
 | ------------- | ------------- | ------------- | ------------- |
-
+| AV | Code dossier | null | null |
+| AF | Code dossier | Code appel de fonds | null |
+| EAF | Code dossier | Code appel de fonds | Code encaissement |
+| EATMA | Code dossier TMA | null | null |
+| AFTMA | Code dossier TMA | Code appel de fonds | null |
+| ECTMA | Code dossier TMA | Code appel de fonds | Code encaissement |
+| DES | Code dossier | null | Code dépôt de garantie |
 [Back Accession Docs](./Accession)
