@@ -6,5 +6,5 @@
 | ETMA| TMA  | Engage / PreEngage |
 | AFTMA  | Appel de fonds TMA  | Engage / PreEngage |
 | ECTMA  | Encaissement TMA  | Engage / PreEngage |
-| DES  | Désistement  | Engage / PreEngage |
+| DES  | Désistement  | **Engage** sur le montant conservé |
 | DG  | Dépôt de garantie  |**Engage** |
