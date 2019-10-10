@@ -10,6 +10,7 @@
 | ECTMA  | Encaissement TMA  |  **Engage** |
 | DES  | Désistement  | **Engage** sur le montant conservé |
 | DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Engage** |
+| R  | Encaissement FR  | **Engage** |
 
 ### Détails d'affectation budgétaire
 
@@ -22,6 +23,7 @@
 | AFTMA | Code dossier TMA | Code appel de fonds | null |
 | ECTMA | Code dossier TMA | Code appel de fonds | Code encaissement |
 | DES | Code dossier | null | Code dépôt de garantie |
+| R | Code encaissement| Id facture recette| Code encaissement détail |
 
 
 [Back Accession Docs](./Accession)
