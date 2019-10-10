@@ -1,9 +1,10 @@
 | TypeMnt  | Title |
 | ------------- | ------------- |
-| AV  | Content Cell  |
-| AF| Content Cell  |
-| EAF| Content Cell  |
-| AFTMA  | Content Cell  |
-| ECTMA  | Content Cell  |
-| DES  | Content Cell  |
-| RV  | Content Cell  |
+| AV  | Dossier vente  |
+| AF| Appel de fonds  |
+| EAF| Encaissement AF  |
+| AFTMA  | Appel de fonds TMA  |
+| ECTMA  | Encaissement TMA  |
+| DES  | Désistement  |
+| RV  | Résolution vente  |
+| DG  | Dépôt de garantie  |
