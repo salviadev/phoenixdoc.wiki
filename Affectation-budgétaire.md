@@ -1,3 +1,5 @@
+### Types des affectation budgétaire
+
 | TypeMnt  | Title | Statut |
 | ------------- | ------------- | ------------- |
 | AV  | Dossier vente  | **Engage**  si le dossier est vendu ou livré<br/>**PreEngage** si le dossier est réservé |
@@ -9,6 +11,7 @@
 | DES  | Désistement  | **Engage** sur le montant conservé |
 | DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Engage** |
 
+### Détails d'affectation budgétaire
 
 | TypeMnt  | IdContrat | IdFact | IdMnt |
 | ------------- | ------------- | ------------- | ------------- |
