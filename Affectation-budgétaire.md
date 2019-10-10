@@ -7,5 +7,5 @@
 | AFTMA  | Appel de fonds TMA  | Engage / PreEngage |
 | ECTMA  | Encaissement TMA  | Engage / PreEngage |
 | DES  | Désistement  | Engage / PreEngage |
-| RV  | Résolution vente  | Engage / PreEngage |
-| DG  | Dépôt de garantie  | Engage / PreEngage |
+| RV  | Résolution vente  | **Engage** (Montant conservé) |
+| DG  | Dépôt de garantie  |**Engage** |
