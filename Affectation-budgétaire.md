@@ -2,7 +2,7 @@
 | ------------- | ------------- | ------------- |
 | AV  | Dossier vente  | **PreEngage** si le dossier est réservé<br/>**Engage**  si le dossier est vendu ou livré|
 | AF| Appel de fonds  | **Engage** |
-| EAF| Encaissement AF  | *Engage** |
+| EAF| Encaissement AF  | **Engage** |
 | ETMA| TMA  | Engage / PreEngage |
 | AFTMA  | Appel de fonds TMA  | **Engage** |
 | ECTMA  | Encaissement TMA  |  **Engage** |
