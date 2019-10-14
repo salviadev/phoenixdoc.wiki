@@ -3,7 +3,7 @@
 | TypeMnt  | Title | Statut |
 | ------------- | ------------- | ------------- |
 | AV  | Dossier vente  | **Engage**  si le dossier est vendu ou livré<br/>**PreEngage** si le dossier est réservé |
-| DAT  | Dossier vente  | **Engage**  mondant de Dation |
+| DAT | Dossier vente  | **Engage**  montant de Dation |
 | AF| Appel de fonds  | **Engage** |
 | EAF| Encaissement AF  | **Engage** |
 | ETMA| TMA  | **Engage** si la tma est signé ou livré<br/>**PreEngage** si la tma est devis |
