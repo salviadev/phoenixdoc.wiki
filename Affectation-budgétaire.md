@@ -3,14 +3,14 @@
 | TypeMnt  | Title | Statut |
 | ------------- | ------------- | ------------- |
 | AV  | Dossier vente  | **Engagé**  si le dossier est vendu ou livré<br/>**PreEngagé** si le dossier est réservé |
-| DAT | Dossier vente  | **Engagé**  montant de dation |
+| DAT | Dossier vente  | **Engagé**  si le dossier est vendu ou livré<br/>**PreEngagé** si le dossier est réservé |
 | AF| Appel de fonds  | **Facturé** |
 | EAF| Encaissement AF  | **Reglé** |
 | ETMA| TMA  | **Engagé** si la tma est signé ou livré<br/>**PreEngagé** si la tma est devis |
 | AFTMA  | Appel de fonds TMA  | **Facturé** |
 | ECTMA  | Encaissement TMA  |  **Reglé** |
-| DES  | Désistement  | **Engagé** sur le montant conservé |
-| DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Engagé** |
+| DES  | Désistement  | **Reglé** sur le montant conservé |
+| DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Reglé** |
 | R  | Encaissement FR  | **Reglé** |
 
 ### Détails d'affectation budgétaire
