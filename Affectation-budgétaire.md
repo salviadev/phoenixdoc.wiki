@@ -5,13 +5,13 @@
 | AV  | Dossier vente  | **Engage**  si le dossier est vendu ou livré<br/>**PreEngage** si le dossier est réservé |
 | DAT | Dossier vente  | **Engage**  montant de dation |
 | AF| Appel de fonds  | **Facturé** |
-| EAF| Encaissement AF  | **Engage** |
+| EAF| Encaissement AF  | **Reglé** |
 | ETMA| TMA  | **Engage** si la tma est signé ou livré<br/>**PreEngage** si la tma est devis |
 | AFTMA  | Appel de fonds TMA  | **Facturé** |
-| ECTMA  | Encaissement TMA  |  **Engage** |
+| ECTMA  | Encaissement TMA  |  **Reglé** |
 | DES  | Désistement  | **Engage** sur le montant conservé |
 | DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Engage** |
-| R  | Encaissement FR  | **Engage** |
+| R  | Encaissement FR  | **Reglé** |
 
 ### Détails d'affectation budgétaire
 
