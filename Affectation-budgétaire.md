@@ -29,7 +29,7 @@
 | AFTMA | Code dossier TMA | Code appel de fonds | null | |
 | ECTMA | Code dossier TMA | Code appel de fonds | Code encaissement | |
 | DG | Code dossier | null | Code dépôt de garantie | |
-| DES | Code dossier | null | null | |
+| DES | Code dossier | Code dossier | Code dossier | |
 | R | Code encaissement| Id facture recette| Code encaissement détail | |
 
 
