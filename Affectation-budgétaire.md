@@ -12,7 +12,6 @@
 | AFTMA  | Appel de fonds TMA  | **Facturé** |
 | ECTMA  | Encaissement TMA  |  **Reglé** |
 | DES  | Désistement  | **Reglé** sur le montant conservé |
-| RV  | Résolution vente  | **Reglé** sur le montant conservé |
 | DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Reglé** |
 | EFR  | Encaissement FR  | **Reglé** |
 
@@ -31,7 +30,6 @@
 | ECTMA | Code dossier TMA | Code appel de fonds | Code encaissement | |
 | DG | Code dossier | Code dépôt de garantie | Code dépôt de garantie | |
 | DES | Code dossier | Code dossier | Code dossier | |
-| RV | Code dossier | Code dossier | Code dossier | |
 | EFR | Id facture recette| Id facture recette| Code encaissement | |
 
 
