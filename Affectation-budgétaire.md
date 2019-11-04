@@ -12,6 +12,7 @@
 | AFTMA  | Appel de fonds TMA  | **Facturé** |
 | ECTMA  | Encaissement TMA  |  **Reglé** |
 | DES  | Désistement  | **Reglé** sur le montant conservé |
+| RV  | Résolution vente  | **Reglé** sur le montant conservé |
 | DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Reglé** |
 | R  | Encaissement FR  | **Reglé** |
 
