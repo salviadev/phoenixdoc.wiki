@@ -14,7 +14,7 @@
 | DES  | Désistement  | **Reglé** sur le montant conservé |
 | RV  | Résolution vente  | **Reglé** sur le montant conservé |
 | DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Reglé** |
-| R  | Encaissement FR  | **Reglé** |
+| EFR  | Encaissement FR  | **Reglé** |
 
 ### Détails d'affectation budgétaire
 
@@ -32,7 +32,7 @@
 | DG | Code dossier | Code dépôt de garantie | Code dépôt de garantie | |
 | DES | Code dossier | Code dossier | Code dossier | |
 | RV | Code dossier | Code dossier | Code dossier | |
-| R | Code encaissement| Id facture recette| Code encaissement détail | |
+| EFR | Id facture recette| Id facture recette| Code encaissement | |
 
 
 [Back Accession Docs](./Accession)
