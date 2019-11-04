@@ -31,6 +31,7 @@
 | ECTMA | Code dossier TMA | Code appel de fonds | Code encaissement | |
 | DG | Code dossier | Code dépôt de garantie | Code dépôt de garantie | |
 | DES | Code dossier | Code dossier | Code dossier | |
+| RV | Code dossier | Code dossier | Code dossier | |
 | R | Code encaissement| Id facture recette| Code encaissement détail | |
 
 
