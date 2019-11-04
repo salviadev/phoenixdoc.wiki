@@ -21,8 +21,8 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | AV | Code dossier | null | null | |
 | DAT | Code dossier | null | null | |
-| DAT_V | Code dossier | null | null | |
-| DAT_L | Code dossier | null | null | |
+| DAT_V | Code dossier |  Code dossier | null | |
+| DAT_L | Code dossier |  Code dossier |  Code dossier | |
 | AF | Code dossier | Code appel de fonds | null | |
 | EAF | Code dossier | Code appel de fonds | Code encaissement | |
 | EATMA | Code dossier TMA | null | null | |
