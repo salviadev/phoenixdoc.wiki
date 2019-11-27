@@ -1,3 +1,4 @@
+## Backend
 Use the function `container.t()`.
 
 ### Don't use variables
@@ -43,4 +44,6 @@ const s = container.t(`hello ${my_name}, how are you doing`);
 const my_name = 'Joe Doe'.
 const s = container.t('hello {{0}}, how are you doing', my_name );
 ```
+
+## FrontEnd
 [Back to Boc](./Boc)
