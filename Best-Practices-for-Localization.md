@@ -77,7 +77,7 @@ In code source of controllers  don't use localizable strings:
   }
 }, { code: action.actionParams.code });
 ```
-In form "listeTrancheFraisFi": 
+In form "listeTrancheFraisFi" add resources "detailsFF" and "close ": 
 ```json
 {
   "name": "listeTrancheFraisFi",
