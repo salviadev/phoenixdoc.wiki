@@ -46,4 +46,48 @@ const s = container.t('hello {{0}}, how are you doing', my_name );
 ```
 
 ## FrontEnd
+
+In code source of controllers  don't use localizable strings:
+**Bad**
+
+```typescript
+ _ui.showModalForm({
+  name: 'fraisfi/forms/fraisfi',
+  meta: 'fraisfi/metas/fraisfi',
+  controller: 'accession.sync.fraisfi.controller',
+  options: {
+    noClose: true,
+    size: 'lg',
+    title: 'Detail de frais financiers', buttons: [{ close: true, type: 'success', name: 'add', title: 'Fermer' }],
+  }
+}, { code: action.actionParams.code });
+```
+
+**Good**
+```typescript
+ _ui.showModalForm({
+  name: 'fraisfi/forms/fraisfi',
+  meta: 'fraisfi/metas/fraisfi',
+  controller: 'accession.sync.fraisfi.controller',
+  options: {
+    noClose: true,
+    size: 'lg',
+    title: form.t.detailsFF, buttons: [{ close: true, type: 'success', name: 'add', title: form.t.close }],
+  }
+}, { code: action.actionParams.code });
+```
+// In form "listeTrancheFraisFi": 
+```json
+{
+  "name": "listeTrancheFraisFi",
+  "resources": {
+    "detailsFF": "Detail de frais financiers",
+    "detailsFF": "Fermer"
+  }
+}
+
+```
+
+  
+
 [Back to Boc](./Boc)
