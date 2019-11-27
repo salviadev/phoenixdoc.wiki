@@ -48,6 +48,7 @@ const s = container.t('hello {{0}}, how are you doing', my_name );
 ## FrontEnd
 
 In code source of controllers  don't use localizable strings:
+
 **Bad**
 
 ```typescript
@@ -76,7 +77,7 @@ In code source of controllers  don't use localizable strings:
   }
 }, { code: action.actionParams.code });
 ```
-// In form "listeTrancheFraisFi": 
+In form "listeTrancheFraisFi": 
 ```json
 {
   "name": "listeTrancheFraisFi",
