@@ -83,7 +83,7 @@ In form "listeTrancheFraisFi":
   "name": "listeTrancheFraisFi",
   "resources": {
     "detailsFF": "Detail de frais financiers",
-    "detailsFF": "Fermer"
+    "close": "Fermer"
   }
 }
 
