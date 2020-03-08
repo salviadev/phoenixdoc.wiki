@@ -107,4 +107,49 @@ FROM [Order] AS [t1]
 INNER JOIN [details] ON [t1].[id] = [details].[parentId]
 GROUP BY [details].[code]
 ```
+
+## 03
+
+Model:
+
+![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/with.png)
+
+Code: 
+
+```typescript
+
+const data = container.getData(Order, {
+  entities: {
+    tt: {
+      entityName: 'Order',
+      join: [{ entity: 'item.items', type: 'inner' }],
+      select: [
+                        { field: '$row_number()', alias: 'rn', params: { partition: 'items.item.code', sort: 'id, items.id desc' } },
+                        { field: 'id' },
+                        { field: 'items.id' },
+                        { field: 'items.item.code' }
+                    ],
+     sort: 'id, items.id, items.item.code'
+    }
+  },
+  join: [{'entity':'tt', 'type': 'inner',  condition: { id: 'tt.id' }  }]
+  select: ['tt.rn', 'id'],
+  filter: { 'tt.rn': 1 }
+})
+```
+Sql: 
+```sql
+WITH [details] AS
+  (SELECT [t1].[parentId],
+          sum([t1].[amount]) AS [amount],
+          [t2].[code] AS [code]
+   FROM [OrderItem] AS [t1]
+   INNER JOIN [Item] AS [t2] ON [t1].[itemCode] = [t2].[code])
+SELECT [details].[code] AS [code],
+       sum([details].[amount]) AS [amount]
+FROM [Order] AS [t1]
+INNER JOIN [details] ON [t1].[id] = [details].[parentId]
+GROUP BY [details].[code]
+```
+
 [Back to Boc](./Boc)
