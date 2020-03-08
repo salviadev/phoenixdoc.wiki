@@ -32,7 +32,7 @@ interface IGetDataParameters {
 public getData(entityName: any, options:IGetDataParameters, dataStore?: string): Promise<{ value: any[]; count: number;}> 
 ```
 ## Examples
-### 01
+### 01 WITH && GROUPBY
 
 Code: 
 
@@ -108,7 +108,7 @@ INNER JOIN [details] ON [t1].[id] = [details].[parentId]
 GROUP BY [details].[code]
 ```
 
-## 03
+## 03 WITH && ROW_NUMBER
 
 Model:
 
