@@ -146,6 +146,7 @@ WITH [tt] AS (SELECT Row_number() OVER(partition BY [t3].[code] ORDER BY [t1].[i
 FROM [Order] AS [t1] 
 INNER JOIN [OrderItem] AS [t2] ON [t1].[id] = [t2].[orderid] 
 INNER JOIN [Item] AS [t3] ON [t2].[itemcode] = [t3].[code]) 
+
 SELECT [tt].[rn] AS [tt_rn], [t1].[id] 
 FROM [Order] AS [t1] INNER JOIN [tt] ON [t1].[id] = [tt].[id] 
 WHERE  [tt].[rn] = 1 
