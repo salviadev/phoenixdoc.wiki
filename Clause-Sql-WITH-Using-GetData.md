@@ -124,18 +124,18 @@ const data = container.getData(Order, {
       entityName: 'Order',
       join: [{ entity: 'item.items', type: 'inner' }],
       select: [
-                        { field: '$row_number()', alias: 'rn', params: { partition: 'items.item.code', sort: 'id, items.id desc' } },
-                        { field: 'id' },
-                        { field: 'items.id' },
-                        { field: 'items.item.code' }
-                    ],
-     sort: 'id, items.id, items.item.code'
+        { field: '$row_number()', alias: 'rn', params: { partition: 'items.item.code', sort: 'id, items.id desc' } },
+        { field: 'id' },
+        { field: 'items.id' },
+        { field: 'items.item.code' }
+      ],
+      sort: 'id, items.id, items.item.code'
     }
   },
-  join: [{'entity':'tt', 'type': 'inner',  condition: { id: 'tt.id' }  }]
+  join: [{ 'entity': 'tt', 'type': 'inner', condition: { id: 'tt.id' } }]
   select: ['tt.rn', 'id'],
   filter: { 'tt.rn': 1 }
-})
+});
 ```
 Sql: 
 ```sql
