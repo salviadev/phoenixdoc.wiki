@@ -139,17 +139,25 @@ const data = container.getData(Order, {
 ```
 Sql: 
 ```sql
-WITH [details] AS
-  (SELECT [t1].[parentId],
-          sum([t1].[amount]) AS [amount],
-          [t2].[code] AS [code]
-   FROM [OrderItem] AS [t1]
-   INNER JOIN [Item] AS [t2] ON [t1].[itemCode] = [t2].[code])
-SELECT [details].[code] AS [code],
-       sum([details].[amount]) AS [amount]
-FROM [Order] AS [t1]
-INNER JOIN [details] ON [t1].[id] = [details].[parentId]
-GROUP BY [details].[code]
+WITH [tt] 
+     AS (SELECT Row_number() 
+                  OVER( 
+                    partition BY [t3].[code] 
+                    ORDER BY [t1].[id], [t2].[id] DESC) AS [rn], 
+                [t1].[id], 
+                [t2].[id]                               AS [items_id], 
+                [t3].[code]                             AS [item_code] 
+         FROM   [Order] AS [t1] 
+                INNER JOIN [OrderItem] AS [t2] 
+                        ON [t1].[id] = [t2].[orderid] 
+                INNER JOIN [Item] AS [t3] 
+                        ON [t2].[itemcode] = [t3].[code]) 
+SELECT [tt].[rn] AS [tt_rn], 
+       [t1].[id] 
+FROM   [Order] AS [t1] 
+       INNER JOIN [tt] 
+               ON [t1].[id] = [tt].[id] 
+WHERE  [tt].[rn] = 1 
 ```
 
 [Back to Boc](./Boc)
