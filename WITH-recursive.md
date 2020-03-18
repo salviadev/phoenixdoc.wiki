@@ -1,5 +1,9 @@
 
+Select operations from "classeur" Ile de France'
 
+Code
+
+```typescript
 const data = await target.container.getData(OPOperation,{
   entities: {
     ua: {
@@ -13,4 +17,32 @@ const data = await target.container.getData(OPOperation,{
   select: ['code', 'libelle', 'ua.libelle'],
   sort: ['libelle'],
 });
-[Back to Home](./)
+```
+
+Sql
+
+```sql
+WITH [ua] 
+     AS (SELECT [code], 
+                [refparent], 
+                [libelle] 
+         FROM   [cauniteorga] 
+         WHERE  [libelle] = 'Ile de France' 
+                AND [tenantid] = 1 
+         UNION ALL 
+         SELECT [t1_child].[code], 
+                [t1_child].[refparent], 
+                [t1_child].[libelle] 
+         FROM   [cauniteorga] AS [t1_child] 
+                INNER JOIN [ua] 
+                        ON [ua].[code] = [t1_child].[refparent] 
+         WHERE  [t1_child].[tenantid] = 1) 
+SELECT [t1].[code], 
+       [t1].[libelle], 
+       [ua].[libelle] AS [ua_libelle] 
+FROM   [opoperation] AS [t1] 
+       INNER JOIN [ua] 
+               ON [t1].[classeur] = [ua].[code] 
+WHERE  [t1].[tenantid] = 1 
+```
+[Back to Boc](./Boc)
