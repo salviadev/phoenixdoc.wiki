@@ -1,156 +1,66 @@
-* [Listen in a view model to model changes](#listen-in-a-view-model-to-model-changes)
-* [Listen in a standalone view (or model) to a one-to-one role changes](#listen-in-a-standalone-view-or-model-to-a-one-to-one-role-changes)
-* [Listen in a standalone view (or model) to a one-to-many role changes](#listen-in-a-standalone-view-or-model-to-a-one-to-many-role-changes)
-
-### Listen in a view model to model changes
-
-`UserView` is a view of `DBUser`:
-
-![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/accession/procedire.svg)
+## Definition
 
 ```typescript
-class UserView extends boc.ViewModel<DBUser> {
-  public get fullName(): string {
-    return this.getProp('fullName');
-  }
-  public set_fullName(value: string): Promise<boc.IRuleExecutionResult[]> {
-    return this.setProp('fullName', value);
-  }
-}
+exists(constr: ModelObjectConstructor<ModelObject> | string, filter: any, storeName?: string): Promise<boolean>;
 ```
->To listen to model changes you use **path: '#model'**.
+
+### Example: before remove a "procedure" we have to check if the "procedure" is already used by other objects 
 
 ```typescript
-class UserViewRules {
-  @boc.ModelChanged({
-      constr: UserView,
-  })
-  @boc.PropChange({
-    constr: UserView,
-    path: '#model',
-    propName: ['firstName', 'lastName'],
-  })
-  private async calculateFullName(target: UserView) {
-     const user = target.model;
-     const fullName: string[] = [];
-     if (user && user.firstName)
-       fullName.push(user.firstName);
-     if (user && user.lastName)
-       fullName.push(user.lastName);
-     target.set_fullName(fullName.join(' '));
+public static async removeProcedure(target: SpoProcedure) {
+  const c = target.container;
+  let exists = await c.exists(SpoProgramme, { idproced: target.idproced }, DataDriverNames.SpoDirect);
+  if (exists) {
+    throw new boc.BOErr(c.t('Il y a des programmes qui utilisent cette procédure.'));
   }
-}
-```
-### Listen in a standalone view (or model) to a one-to-one role changes
 
-![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/listeners/edituserview.png)
-
-```typescript
-export class EditUserView extends boc.BaseViewModel {
-  public static defineRoles(): boc.IRoleDeclaration[] {
-    return [
-      // relation user
-      {
-        constr: boc.TransientHasOne,
-        settings: {
-          roleProp: 'user',
-          oppositeConstr: DBUser,
-        }
-      },
-    ]
+  exists = await c.exists(SpoTypeOuvrage, { codeproctc: target.idproced }, DataDriverNames.SpoDirect);
+  if (exists) {
+    throw new boc.BOErr(c.t('Il y a des types ouvrage qui utilisent cette procédure.'));
   }
-  public get fullName(): string {
-    return this.getProp('fullName');
+  exists = await c.exists(SpoTrancheTravaux, { idproced: target.idproced }, DataDriverNames.SpoDirect);
+  if (exists) {
+    throw new boc.BOErr(c.t('Il y a des tranches travaux qui utilisent cette procédure.'));
   }
-  public set_fullName(value: string): Promise<boc.IRuleExecutionResult[]> {
-    return this.setProp('fullName', value);
+  exists = await c.exists(SpoComporteUnN02, { idproced: target.idproced }, DataDriverNames.SpoDirect);
+  if (exists) {
+    throw new boc.BOErr(c.t('Il y a des opérations qui utilisent cette procédure.'));
   }
-  // ...
+  exists = await c.exists(SpoNatureTravaux, { codeprocedure: target.idproced }, DataDriverNames.SpoDirect);
+  if (exists) {
+    throw new boc.BOErr(c.t('Il y a des natures travaux qui utilisent cette procédure.'));
+  }
+  // Remove actions conditionnelles
+  c.storeCommands.addBeforeUpdate(SpoActionsConditionnellesPIN02, {
+    operation: 'delete',
+    filter: { iddom: 'DOMOPE', idproced: target.idproced },
+  });
+  // Remove acteurs sur actions de la procedure
+  c.storeCommands.addBeforeUpdate(SpoInEMETPI, {
+    operation: 'delete',
+    filter: { iddom: 'DOMOPE', idproced: target.idproced },
+  });
+  // Remove procedure actions
+  c.storeCommands.addBeforeUpdate(SpoInCPEtapeI, {
+    operation: 'delete',
+    filter: { iddom: 'DOMOPE', idproced: target.idproced },
+  });
+  // Remove procedure etapes
+  c.storeCommands.addBeforeUpdate(SpoInEtapePI, {
+    operation: 'delete',
+    filter: { iddom: 'DOMOPE', idproced: target.idproced },
+  });
+  // Remove gantt de la procedure
+  c.storeCommands.addBeforeUpdate(SpoGantt, {
+    operation: 'delete',
+    filter: { refProced: target.idproced },
+  });
+  await target.toDelete();
 }
 ```
 
->To listen to role changes you have to register a listener:  **user.registerListener(target, 'currentUser');**. 
+Mode
 
-```typescript
-class EditUserViewRules {
-  @boc.RoleChange({
-      constr: EditUserView,
-      propName: 'user',
-  })
-  private static async userChanged(target: EditUserView, msg: boc.Message) {
-     const c = target.container;
-     const user: DBUser = c.getInMemByRef(msg.data.opposite);
-     if (msg.kind === boc.MessageType.Link) {
-       user.registerListener(target, 'currentUser');
-       await this.calculateFullName(target);
-     } else if (msg.kind === boc.MessageType.Unlink) {
-       user.unregisterListener(target, 'currentUser');
-       await this.calculateFullName(target);
-     }
-  }
-  
-  @boc.PropChange({
-    constr: EditUserView,
-    path: 'currentUser',
-    propName: ['firstName', 'lastName'],
-  })
-  private async calculateFullName(target: UserView) {
-     const user = await target.user();
-     const fullName: string[] = [];
-     if (user && user.firstName)
-       fullName.push(user.firstName);
-     if (user && user.lastName)
-       fullName.push(user.lastName);
-     target.set_fullName(fullName.join(' '));
-  }
-}
-```
-### Listen in a standalone view (or model) to a one-to-many role changes
-
-`OrderView` is a view of `Order`:
-
-![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/listeners/orderview.png)
-
->To listen to a one-to-many role changes use `listen`: **order.orders.listen('orders');**. 
-
-```typescript
-class OrderViewRules {
-  @boc.ModelChanged({
-      constr: OrderView,
-  })
-  private static async modelChanged(target: OrderView, msg: boc.Message) {
-     const order = target.model;
-     if (order) {
-       order.orders.listen('orders');
-       const orders = await order.orders.toArray();
-       const total = orders.reduce((order1, order2) => order1.amount + order2.amount);
-       await target.set_totalAmount(total);
-     }
-  }
-  
-  @boc.PropChange({
-    constr: OrderView,
-    path: '#model/orders',
-    propName: ['amount'],
-  })
-  private async calculateTotalAmount(target: Order, msg: boc.Message) {
-      await target.set_totalAmount(target.total + (msg.newValue || 0) - (msg.oldValue || 0));
-  }
-  
-  @boc.RoleChange({
-    constr: OrderView,
-    path: '#model',
-    propName: ['orders'],
-  })
-  private async addOrRemoveOrdersItem(target: Order, msg: boc.Message) {
-      const orderItem = target.container.getInMemByRef(msg.data.opposite) as OrderItem;
-      if (msg.kind === boc.MessageType.Link) {
-        await target.set_totalAmount(target.total + (orderItem.amount || 0));
-      } else if (msg.kind === boc.MessageType.UnLink) {
-        await target.set_totalAmount(target.total - (orderItem.amount || 0));
-      }
-  }
-}
-```
+![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/accession/procedure)
 
 [Back to Boc](./Boc)
