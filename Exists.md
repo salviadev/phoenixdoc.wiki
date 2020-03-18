@@ -1,7 +1,10 @@
 ### Definition
 
 ```typescript
-exists(constr: ModelObjectConstructor<ModelObject> | string, filter: any, storeName?: string): Promise<boolean>;
+exists(
+  constr: ModelObjectConstructor<ModelObject> | string, 
+  filter: any, storeName?: string
+): Promise<boolean>;
 ```
 
 ### Example: before remove a "procedure" we have to check if the "procedure" is already used by other objects 
