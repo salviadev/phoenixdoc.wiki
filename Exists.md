@@ -1,4 +1,4 @@
-## Definition
+### Definition
 
 ```typescript
 exists(constr: ModelObjectConstructor<ModelObject> | string, filter: any, storeName?: string): Promise<boolean>;
@@ -61,6 +61,6 @@ public static async removeProcedure(target: SpoProcedure) {
 
 Mode
 
-![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/accession/procedure)
+![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/accession/procedure.svg)
 
 [Back to Boc](./Boc)
