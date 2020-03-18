@@ -62,7 +62,7 @@ public static async removeProcedure(target: SpoProcedure) {
 }
 ```
 
-Mode
+Model
 
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/boc/accession/procedure.svg)
 
