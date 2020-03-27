@@ -31,6 +31,7 @@
 * [Business Rules](./Business-Rules)
 * [Partial validate](./Partial-validate)
 * [Form Controller](./Form-Controller)
+* [Buttons](./Buttons)
 
 
 ### Sync Forms
