@@ -54,8 +54,6 @@ public getDataValue<T>(constr: ModelObjectConstructor<ModelObject>, findOptions:
 Les méthodes getDataObject/getDataObjects retournent un objects ou une liste d'objets
 Si le select comporte une seule colonne les méthodes getDataValue/getDataValues returnent une valeur ou une liste des valeurs
 
-
-```
 ## Examples
 
 * [Database model](#database-model)
@@ -70,6 +68,7 @@ Si le select comporte une seule colonne les méthodes getDataValue/getDataValues
 * [Query with groupby](#query-with-groupby)
 * [Pagination](#pagination)
 * [Filters](#filters)
+* [Variantes](#variantes)
 
 ### Database model
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/Order.png)
@@ -468,6 +467,45 @@ For filters we use Mongodb filter syntax .
     qte: { $ne: 3 }
 } 
 ```
+### Variantes
+1. Une seule valeur
+```typescript
+const idCommercialSrc = await c.getDataValue(RVCommercial, {
+            filter: { refOperation: duplicationContext.operationSource.iddoss },
+            select: ['id'],
+});
+```
 
+2. Liste typée
+```typescript
+const data = await c.getDataObjects<{
+            id: string;
+            refTC?: string;
+            refTT?: string;
+            codeEvent: string;
+        }>(RVCalendrier, {
+            filter: { refOpe: idOpSrc },
+            select: ['id', 'refTC', 'refTT', 'codeEvent'],
+        });
+```
+
+Examples:
+
+```typescript
+const dataTiers = await container.getData(RVTiers, {
+  select: 'code',
+  filter: {
+    libelle: { $regex: libelleTiers }
+  }
+});
+
+const resultFilterAppels = await container.getData(RVAppelFond, {
+  join: ['dossier.lots.lotImmo.trancheCommerciale'],
+  select: 'code',
+  filter: {
+    'trancheCommerciale.operation': operation
+  }
+});
+```
 
 [Back to Boc](./Boc)
