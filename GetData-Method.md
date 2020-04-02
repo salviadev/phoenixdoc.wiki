@@ -1,46 +1,59 @@
 ## Definition
 
 ```typescript
-public getData(entityName: string, 
-  options?: {
+interface FindResult {
+    value: any[];
+    count: number;
+}
+interface FindOptions {
     filter?: any;
+    driverName?: string;
     select?: string | string[] | {
         field?: string;
         value?: any;
         schema?: any;
         alias?: string;
+        params?: any;
     }[];
     skip?: number;
     groupBy?: string | string[];
-    having?: string | string[];
+    having?: any;
     limit?: number;
     sort?: string | string[];
     count?: boolean;
+    entityName?: string;
+    entities?: {
+        [entity: string]: FindOptions;
+    };
     join?: (string | {
-      entity: string;
-      type?: 'expand' | 'inner' | 'left';
-      alias?: string;
-    })[]
-): Promise<{ value: any[]; count: number;}> 
+        entity: string;
+        type?: 'expand' | 'inner' | 'left' | 'union';
+        alias?: string;
+        condition?: {
+            [localField: string]: string | {
+                $value: any;
+            };
+        };
+    })[];
+    recursive?: {
+        [localField: string]: string;
+    };
+}
+public getData(constr: ModelObjectConstructor<ModelObject>, findOptions: FindOptions, storeName?: string): Promise<FindResult>
 ```
+## Variantes
 
-Examples:
+4 méthodes simplifiées et types:
 
 ```typescript
-const dataTiers = await container.getData(RVTiers, {
-  select: 'code',
-  filter: {
-    libelle: { $regex: libelleTiers }
-  }
-});
+public getDataObjects<T>(constr: ModelObjectConstructor<ModelObject>, findOptions: FindOptions, storeName?: string): Promise<T[]>;
+public getDataObject<T>(constr: ModelObjectConstructor<ModelObject>, findOptions: FindOptions, storeName?: string): Promise<T>;
+public getDataValues<T>(constr: ModelObjectConstructor<ModelObject>, findOptions: FindOptions, storeName?: string): Promise<T[]>;
+public getDataValue<T>(constr: ModelObjectConstructor<ModelObject>, findOptions: FindOptions, storeName?: string): Promise<T>;
+```
+Les méthodes getDataObject/getDataObjects retournent un objects ou une liste d'objets
+Si le select comporte une seule colonne les méthodes getDataValue/getDataValues returnent une valeur ou une liste des valeurs
 
-const resultFilterAppels = await container.getData(RVAppelFond, {
-  join: ['dossier.lots.lotImmo.trancheCommerciale'],
-  select: 'code',
-  filter: {
-    'trancheCommerciale.operation': operation
-  }
-});
 
 ```
 ## Examples
