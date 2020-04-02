@@ -68,7 +68,7 @@ Si le select comporte une seule colonne les méthodes getDataValue/getDataValues
 * [Query with groupby](#query-with-groupby)
 * [Pagination](#pagination)
 * [Filters](#filters)
-* [Variantes](#getdatavalue-getdataobject)
+* [Variantes](#getdatavalues-getdataobjects-variantes)
 
 ### Database model
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/Order.png)
