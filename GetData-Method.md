@@ -467,7 +467,7 @@ For filters we use Mongodb filter syntax .
     qte: { $ne: 3 }
 } 
 ```
-### GetDataValue GetDataObject
+### GetDataValue(s), GetDataObject(s) variantes
 1. Une seule valeur
 ```typescript
 const idCommercialSrc = await c.getDataValue(RVCommercial, {
