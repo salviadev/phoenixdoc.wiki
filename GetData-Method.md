@@ -68,7 +68,7 @@ Si le select comporte une seule colonne les méthodes getDataValue/getDataValues
 * [Query with groupby](#query-with-groupby)
 * [Pagination](#pagination)
 * [Filters](#filters)
-* [Variantes](#variantes)
+* [Variantes](#GetDataValue,GetDataObject)
 
 ### Database model
 ![](https://raw.github.com/salviadev/phoenixdoc/master/images/diagrams/Order.png)
@@ -467,7 +467,7 @@ For filters we use Mongodb filter syntax .
     qte: { $ne: 3 }
 } 
 ```
-### Variantes
+### GetDataValue,GetDataObject
 1. Une seule valeur
 ```typescript
 const idCommercialSrc = await c.getDataValue(RVCommercial, {
