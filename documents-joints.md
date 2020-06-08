@@ -24,7 +24,7 @@
 | TrancheComm | Tranche commerciale | Thème, code opération et code tranche commerciale |
 | DossierClient | Dossier | Thème, code opération et code dossier |
 | LotImmo | Lot | Thème, code opération et code Lot |
-| TMA | TMA | ref6 | Thème, code opération et code TMA |
+| TMA | TMA | Thème, code opération et code TMA |
 | AppelFond | Appel de fonds | Thème, code opération et code pièce |
 | Encaissement | Encaissement |  Thème, code opération et code pièce |
 | ProgrammeOpe | Programme |  Thème, code opération et code pièce |
@@ -32,7 +32,7 @@
 | BonCommande | Bon de commande |  Thème, code opération et code pièce |
 | Facture | Facture |  Thème, code opération et code pièce |
 | FactureRec | Facture recette |  Thème, code opération et code pièce |
-| Marche | Marché | Thème et code pièce |
+| Marche | Marché | Thème, code opération et code pièce |
 | Situation | Situation | Thème, code opération et code pièce |
 | OD | OD | Thème, code opération et code pièce |
 | Budget | Budget | Thème, code opération et code pièce |
