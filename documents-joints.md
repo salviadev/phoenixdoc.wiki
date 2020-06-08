@@ -38,6 +38,6 @@
 | Budget | Budget | Thème, code opération et code pièce |
 | MarcheBonCommande | Marché à bon de commande | Thème, code opération et code pièce |
 
-Noter qu'il y a en plus la colonne type de documents est renseignée (Document : pièce-jointe, Modèle pour publipostage)
+Noter qu'il y a en plus la colonne type de documents qui est renseignée (Document : pièce-jointe, Modèle pour publipostage)
 
 [Back Accession Docs](./Accession)
