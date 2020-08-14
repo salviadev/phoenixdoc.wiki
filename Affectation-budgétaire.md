@@ -2,7 +2,7 @@
 
 | TypeMnt  | Title | Statut |
 | ------------- | ------------- | ------------- |
-| AV  | Dossier vente  | **Engagé**  si le dossier est vendu ou livré<br/>**PreEngagé** si le dossier est réservé |
+| AV  | Dossier vente  | **Engagé**  si le dossier est vendu ou livré<br/>**PreEngagé** si le dossier est réservé / loué |
 | DAT | Dossier vente  | **Engagé**  si le dossier est vendu ou livré<br/>**PreEngagé** si le dossier est réservé |
 | DAT_V | Dossier vente vendu  | **Facturé**|
 | DAT_L | Dossier vente livré  | **Reglé**|
