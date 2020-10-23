@@ -13,5 +13,6 @@
 * [How to create an editable list view](./How-to-create-an-editable-list-view) 
 * [Grille de prix](./Grille-de-prix)
 * [Best Practices for Localization](./Best-Practices-for-Localization)
+* [Workflow Git](./Workflow-Git)
 
 [Back to Home](./)
