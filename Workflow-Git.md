@@ -1,5 +1,5 @@
 
 
-![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/git/Workflow Accession.svg)
+![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/git/Workflow%20Accession.svg)
 
 [Back to Boc](./Boc)
