@@ -14,10 +14,15 @@ git switch master
 -------readme.txt---------
 initial commit
 ----------------
+// Add file to master
 git add readme.txt
+// Commit
 git commit -a -m "Initialization"
+// Push
 git push
-
+// Create tag
 git tag 1.0.0
 git push origin 1.0.0
 ```
+
+### Create tag 1.0.0
