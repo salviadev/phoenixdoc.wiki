@@ -28,4 +28,10 @@ git push origin 1.0.0
 ### Create branch `1.0.0-release`
 ```
 git switch master
+// Create branch from tag 1.0.0
+git branch 1.0.0-release 1.0.0
+// Switch to branch
+git switch master 1.0.0-release
+// Push branch
+git push -u origin 1.0.0-release
 ```
