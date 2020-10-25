@@ -63,4 +63,24 @@ git commit -a -m "First commit after tag 1.0.0"
 git push
 ```
 
+### Hotfix 
+```
+git switch 1.0.0-release
+// Create branch hotfix-01
+git branch hotfix-01
+git switch hotfix-01
+git push -u origin hotfix-01
+// Edit file readme.txt 
+-------readme.txt---------
+initial commit
+First commit in 1.0.0-release
+Hotfix-01
+--------------------------
+// Commit
+git commit -a -m "hotfix-01"
+// Push
+git push
+```
+
+
 
