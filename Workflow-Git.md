@@ -8,7 +8,7 @@
 
 ### Create tag 1.0.0
 ```
-git switch master
+git checkout master
 
 // Create a file readme.txt 
 -------readme.txt---------
@@ -27,18 +27,18 @@ git push origin 1.0.0
 
 ### Create branch `1.0.0-release`
 ```
-git switch master
+git checkout master
 // Create branch from tag 1.0.0
 git branch 1.0.0-release 1.0.0
 // Switch to branch
-git switch 1.0.0-release
+git checkout 1.0.0-release
 // Push branch
 git push -u origin 1.0.0-release
 ```
 
 ### Commit in branch `1.0.0-release`
 ```
-git switch 1.0.0-release
+git checkout 1.0.0-release
 // Edit file readme.txt 
 -------readme.txt---------
 initial commit
@@ -51,7 +51,7 @@ git push
 ```
 ### Commit in master 
 ```
-git switch master
+git checkout master
 // Edit file readme.txt 
 -------readme.txt---------
 initial commit
@@ -65,10 +65,10 @@ git push
 
 ### Hotfix 
 ```
-git switch 1.0.0-release
+git checkout 1.0.0-release
 // Create branch hotfix-01
 git branch hotfix-01
-git switch hotfix-01
+git checkout hotfix-01
 git push -u origin hotfix-01
 // Edit file readme.txt 
 -------readme.txt---------
@@ -82,6 +82,7 @@ git commit -a -m "hotfix-01"
 git push
 ```
 // Merge branch hotfix-01 to 1.0.0-release
+git checkout 1.0.0-release
 
 
 
