@@ -39,10 +39,28 @@ git push -u origin 1.0.0-release
 ### Commit in branch `1.0.0-release`
 ```
 git switch 1.0.0-release
-// Create branch from tag 1.0.0
-git branch 1.0.0-release 1.0.0
-// Switch to branch
-git switch master 1.0.0-release
-// Push branch
-git push -u origin 1.0.0-release
+// Edit file readme.txt 
+-------readme.txt---------
+initial commit
+First commit in 1.0.0-release
+--------------------------
+// Commit
+git commit -a -m "First commit in 1.0.0-release"
+// Push
+git push
 ```
+### Commit in master 
+```
+git switch master
+// Edit file readme.txt 
+-------readme.txt---------
+initial commit
+Commit in master
+--------------------------
+// Commit
+git commit -a -m "First commit after tag 1.0.0"
+// Push
+git push
+```
+
+
