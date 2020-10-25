@@ -78,7 +78,7 @@ Hotfix-01
 git commit -a -m "hotfix-01"
 // Push
 git push
-```
+
 // Merge branch hotfix-01 to 1.0.0-release
 git checkout 1.0.0-release
 git merge hotfix-01
