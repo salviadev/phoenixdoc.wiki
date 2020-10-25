@@ -4,8 +4,6 @@
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/git/Workflow%20Accession.svg)
 
-[Back to Boc](./Boc)
-
 ### Create tag 1.0.0
 ```
 git checkout master
@@ -83,6 +81,25 @@ git push
 ```
 // Merge branch hotfix-01 to 1.0.0-release
 git checkout 1.0.0-release
+git merge hotfix-01
+// Resolve conflicts
+// Commit
+git commit -a
+// Push
+git push
 
+// Merge branch hotfix-01 to master
+git checkout master
+git merge hotfix-01
+// Resolve conflicts ...
+// Commit
+git commit -a
+// Push
+git push
 
+// Remove hotfix branch
+git branch -d hotfix-01
+git push origin -d hotfix-01
+```
 
+[Back to Boc](./Boc)
