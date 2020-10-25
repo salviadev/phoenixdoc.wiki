@@ -92,6 +92,11 @@ git push
 git checkout master
 git merge hotfix-01
 // Resolve conflicts ...
+-------readme.txt---------
+initial commit
+Commit in master
+Hotfix-01
+--------------------------
 // Commit
 git commit -a
 // Push
