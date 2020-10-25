@@ -25,4 +25,7 @@ git tag 1.0.0
 git push origin 1.0.0
 ```
 
-### Create tag 1.0.0
+### Create branch `1.0.0-release`
+```
+git switch master
+```
