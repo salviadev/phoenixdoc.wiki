@@ -106,5 +106,14 @@ git push
 git branch -d hotfix-01
 git push origin -d hotfix-01
 ```
-
+### Git cherry-pick
+Permet de reporter un commit d'une branche à une autre 
+```
+git checkout 1.0.0-release
+// list of commits 
+git log -p -2
+git checkout master
+git cherry-pick 08bef2a35de03548762a1cbc855a663895b2ec52
+git push
+```
 [Back to Boc](./Boc)
