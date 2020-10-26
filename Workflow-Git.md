@@ -1,8 +1,8 @@
 ## Workflows Git
-
-## Workflow Git Accession
 * [Git Flow](https://nvie.com/posts/a-successful-git-branching-model/)
 * [GitHub Flow](https://guides.github.com/introduction/flow/)
+
+## Workflow Git Accession
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/git/Workflow%20Accession.svg)
 
