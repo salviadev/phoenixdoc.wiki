@@ -2,7 +2,7 @@
 * [Git Flow](https://nvie.com/posts/a-successful-git-branching-model/)
 * [GitHub Flow](https://guides.github.com/introduction/flow/)
 
-## Workflow Git Accession
+## Accession Flow
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/git/Workflow%20Accession.svg)
 
