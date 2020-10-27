@@ -60,50 +60,36 @@ git commit -a -m "First commit after tag 1.0.0"
 git push
 ```
 
-### Hotfix 
+### Feature 
 ```
-git checkout 1.0.0-release
-// Create branch hotfix-01
-git branch hotfix-01
-git checkout hotfix-01
-git push -u origin hotfix-01
+git checkout master
+// Create branch psla
+git branch psla
+git checkout psla
+git push -u origin psla
 // Edit file readme.txt 
 -------readme.txt---------
 initial commit
-First commit in 1.0.0-release
+First commit in psla
 Hotfix-01
 --------------------------
 // Commit
-git commit -a -m "hotfix-01"
+git commit -a -m "psla"
 // Push
 git push
 
-// Merge branch hotfix-01 to 1.0.0-release
-git checkout 1.0.0-release
-git merge hotfix-01
+// Merge branch psla to master
+git checkout master
+git merge psla
 // Resolve conflicts
 // Commit
 git commit -a
 // Push
 git push
 
-// Merge branch hotfix-01 to master
-git checkout master
-git merge hotfix-01
-// Resolve conflicts ...
--------readme.txt---------
-initial commit
-Commit in master
-Hotfix-01
---------------------------
-// Commit
-git commit -a
-// Push
-git push
-
-// Remove hotfix branch
-git branch -d hotfix-01
-git push origin -d hotfix-01
+// Remove pslabranch
+git branch -d psla
+git push origin -d psla
 ```
 ### Git cherry-pick
 Permet de reporter un commit d'une branche à une autre 
