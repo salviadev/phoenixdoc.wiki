@@ -70,8 +70,8 @@ git push -u origin psla
 // Edit file readme.txt 
 -------readme.txt---------
 initial commit
+Commit in master
 First commit in psla
-Hotfix-01
 --------------------------
 // Commit
 git commit -a -m "psla"
@@ -87,7 +87,7 @@ git commit -a
 // Push
 git push
 
-// Remove pslabranch
+// Remove psla branch
 git branch -d psla
 git push origin -d psla
 ```
