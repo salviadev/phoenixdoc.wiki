@@ -6,7 +6,7 @@
 
 ![](https://raw.githubusercontent.com/salviadev/phoenixdoc/master/images/git/Workflow%20Accession.svg)
 
-### Create tag 1.0.0
+### Commit in master
 ```
 git checkout master
 
@@ -20,16 +20,12 @@ git add readme.txt
 git commit -a -m "Initialization"
 // Push
 git push
-// Create tag
-git tag 1.0.0
-git push origin 1.0.0
-```
 
 ### Create branch `1.0.0-release`
 ```
 git checkout master
-// Create branch from tag 1.0.0
-git branch 1.0.0-release 1.0.0
+// Create branch from master
+git branch 1.0.0-release
 // Switch to branch
 git checkout 1.0.0-release
 // Push branch
