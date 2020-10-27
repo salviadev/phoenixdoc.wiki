@@ -91,8 +91,8 @@ git push
 git branch -d psla
 git push origin -d psla
 ```
-### Git cherry-pick
-Permet de reporter un commit d'une branche à une autre 
+### Hotfix
+`cherry-pick` permet de reporter un ou plusieurs commits d'une branche à une autre 
 ```
 git checkout 1.0.0-release
 // list of commits 
