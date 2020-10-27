@@ -20,6 +20,7 @@ git add readme.txt
 git commit -a -m "Initialization"
 // Push
 git push
+```
 
 ### Create branch `1.0.0-release`
 ```
