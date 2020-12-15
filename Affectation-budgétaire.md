@@ -34,7 +34,7 @@
 | EFR | Id facture recette| Id facture recette| Code encaissement | |
 
 ## Dossiers Financement
-[Back Accession Docs](./Accession)
+
 ### Types des affectation budgétaire
 
 | TypeMnt  | Title | Statut |
@@ -61,3 +61,5 @@
 | ES | Code dossier Fin |  Code encaissement | null | |
 | EP | Code dossier Fin |  Code encaissement | null | |
 | EFP | Code dossier Fin |  Code encaissement | null | |
+
+[Back Accession Docs](./Accession)
