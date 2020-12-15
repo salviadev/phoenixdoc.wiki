@@ -35,3 +35,16 @@
 
 ## Dossiers Financement
 [Back Accession Docs](./Accession)
+### Types des affectation budgétaire
+
+| TypeMnt  | Title | Statut |
+| ------------- | ------------- | ------------- |
+| S  | Arrêté de subvention  | **Engagé**  si décision favorable |
+| P  | Signature de prêt  | **Engagé**  si décision favorable |
+| FP  | Fonds propres  | **Engagé**  si décision favorable |
+| AS  | Appel de fonds subvention   | **Engagé** |
+| AP  | Appel de fonds prêt  | **Engagé**  |
+| AFP | Appel de fonds Fonds propres  | **Engagé**  |
+| ES | Encaissement subvention   | **Reglé** |
+| EP | Encaissement prêt  | **Reglé**  |
+| EFP | Encaissement Fonds propres  | **Reglé**  |
