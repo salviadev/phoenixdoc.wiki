@@ -42,9 +42,9 @@
 | S  | Arrêté de subvention  | **Engagé**  si décision favorable |
 | P  | Signature de prêt  | **Engagé**  si décision favorable |
 | FP  | Fonds propres  | **Engagé**  si décision favorable |
-| AS  | Appel de fonds subvention   | **Facture** |
-| AP  | Appel de fonds prêt  | **Facture**  |
-| AFP | Appel de fonds Fonds propres  | **Facture**  |
+| AS  | Appel de fonds subvention   | **Facturé** |
+| AP  | Appel de fonds prêt  | **Facturé**  |
+| AFP | Appel de fonds Fonds propres  | **Facturé**  |
 | ES | Encaissement subvention   | **Reglé** |
 | EP | Encaissement prêt  | **Reglé**  |
 | EFP | Encaissement Fonds propres  | **Reglé**  |
