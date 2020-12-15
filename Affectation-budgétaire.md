@@ -1,3 +1,4 @@
+## Recettes
 ### Types des affectation budgétaire
 
 | TypeMnt  | Title | Statut |
@@ -32,5 +33,5 @@
 | DES | Code dossier | Code dossier | Code dossier | |
 | EFR | Id facture recette| Id facture recette| Code encaissement | |
 
-
+## Dossiers Financement
 [Back Accession Docs](./Accession)
