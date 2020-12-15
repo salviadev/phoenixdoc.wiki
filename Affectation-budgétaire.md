@@ -58,8 +58,8 @@
 | AS | Code dossier Fin | Code appel de fonds | null | |
 | AP | Code dossier Fin | Code appel de fonds | null | |
 | AFP | Code dossier Fin | Code appel de fonds | null | |
-| ES | Code dossier Fin |  Code encaissement | null | |
-| EP | Code dossier Fin |  Code encaissement | null | |
-| EFP | Code dossier Fin |  Code encaissement | null | |
+| ES | Code dossier Fin |  null | Code encaissement | |
+| EP | Code dossier Fin |  null | Code encaissement | |
+| EFP | Code dossier Fin | null | Code encaissement | |
 
 [Back Accession Docs](./Accession)
