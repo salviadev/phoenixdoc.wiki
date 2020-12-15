@@ -48,3 +48,16 @@
 | ES | Encaissement subvention   | **Reglé** |
 | EP | Encaissement prêt  | **Reglé**  |
 | EFP | Encaissement Fonds propres  | **Reglé**  |
+
+### Détails d'affectation budgétaire
+| TypeMnt  | IdContrat | IdFact | IdMnt | Poste |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| S | Code dossier Fin | null | null | |
+| P | Code dossier Fin | null | null | |
+| FP | Code dossier Fin | null | null | |
+| AS | Code dossier Fin | Code appel de fonds | null | |
+| AP | Code dossier Fin | Code appel de fonds | null | |
+| AFP | Code dossier Fin | Code appel de fonds | null | |
+| ES | Code dossier Fin |  Code encaissement | null | |
+| EP | Code dossier Fin |  Code encaissement | null | |
+| EFP | Code dossier Fin |  Code encaissement | null | |
