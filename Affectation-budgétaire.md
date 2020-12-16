@@ -39,27 +39,27 @@
 
 | TypeMnt  | Title | Statut |
 | ------------- | ------------- | ------------- |
-| S  | Arrêté de subvention  | **Engagé**  si décision favorable |
-| P  | Signature de prêt  | **Engagé**  si décision favorable |
-| FP  | Fonds propres  | **Engagé**  si décision favorable |
-| AS  | Appel de fonds subvention   | **Facturé** |
-| AP  | Appel de fonds prêt  | **Facturé**  |
-| AFP | Appel de fonds Fonds propres  | **Facturé**  |
-| ES | Encaissement subvention   | **Reglé** |
-| EP | Encaissement prêt  | **Reglé**  |
-| EFP | Encaissement Fonds propres  | **Reglé**  |
+| SUBV_E  | Arrêté de subvention  | **Engagé**  si décision favorable |
+| PRET_E  | Signature de prêt  | **Engagé**  si décision favorable |
+| FP_E  | Fonds propres  | **Engagé**  si décision favorable |
+| SUBV_F  | Appel de fonds subvention   | **Facturé** |
+| PRET_F  | Appel de fonds prêt  | **Facturé**  |
+| FP_F | Appel de fonds Fonds propres  | **Facturé**  |
+| SUBV_P | Encaissement subvention   | **Reglé** |
+| PRET_P | Encaissement prêt  | **Reglé**  |
+| FP_P | Encaissement Fonds propres  | **Reglé**  |
 
 ### Détails d'affectation budgétaire
 | TypeMnt  | IdContrat | IdFact | IdMnt | Poste |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| S | Code dossier Fin | null | null | |
-| P | Code dossier Fin | null | null | |
-| FP | Code dossier Fin | null | null | |
-| AS | Code dossier Fin | Code appel de fonds | null | |
-| AP | Code dossier Fin | Code appel de fonds | null | |
-| AFP | Code dossier Fin | Code appel de fonds | null | |
-| ES | Code dossier Fin |  null | Code encaissement | |
-| EP | Code dossier Fin |  null | Code encaissement | |
-| EFP | Code dossier Fin | null | Code encaissement | |
+| SUBV_E | Code dossier Fin | null | null | |
+| PRET_E | Code dossier Fin | null | null | |
+| FP_E | Code dossier Fin | null | null | |
+| SUBV_F | Code dossier Fin | Code appel de fonds | null | |
+| PRET_F | Code dossier Fin | Code appel de fonds | null | |
+| FP_F | Code dossier Fin | Code appel de fonds | null | |
+| SUBV_P | Code dossier Fin |  null | Code encaissement | |
+| PRET_P | Code dossier Fin |  null | Code encaissement | |
+| FP_P | Code dossier Fin | null | Code encaissement | |
 
 [Back Accession Docs](./Accession)
