@@ -6,8 +6,7 @@
 | AV  | Dossier vente  | **Engagé**  si le dossier est vendu ou livré<br/>**PreEngagé** si le dossier est réservé / loué |
 | DAT | Dossier vente  | **Engagé**  si le dossier est vendu ou livré<br/>**PreEngagé** si le dossier est réservé |
 | DAT_V | Dossier vente vendu  | **Facturé**|
-| DAT_L | Dossier vente livré  | **Reglé**|
-| DAT_E | Dation encaissé vendu/livré  | **Reglé**|
+| DAT_L | Dation encaissé vendu/livré  | **Reglé**|
 | AF| Appel de fonds  | **Facturé** |
 | EAF| Encaissement AF  | **Reglé** |
 | ETMA| TMA  | **Engagé** si la tma est signé ou livré<br/>**PreEngagé** si la tma est devis |
