@@ -779,7 +779,7 @@ Sur un navigateur, on peut tester les services avec l'interface intégré.
 
 * [Spécification swagger](http://swagger.io/specification/)
 
-*******
+******
 
 * [Logs](./ServiceRoute-logs)
 
