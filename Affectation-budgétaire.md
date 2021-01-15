@@ -52,9 +52,9 @@
 ### Détails d'affectation budgétaire
 | TypeMnt  | IdContrat | IdFact | IdMnt | Poste |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| SUBV_E | Code dossier Fin | null | null | |
-| PRET_E | Code dossier Fin | null | null | |
-| FP_E | Code dossier Fin | null | null | |
+| SUBV_E | Code dossier Fin ou CodeAvenant | null | null | |
+| PRET_E | Code dossier Fin ou CodeAvenant | null | null | |
+| FP_E | Code dossier Fin ou CodeAvenant | null | null | |
 | SUBV_F | Code dossier Fin | Code appel de fonds | null | |
 | PRET_F | Code dossier Fin | Code appel de fonds | null | |
 | FP_F | Code dossier Fin | Code appel de fonds | null | |
