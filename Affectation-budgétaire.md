@@ -15,6 +15,8 @@
 | DES  | Désistement  | **Reglé** sur le montant conservé |
 | DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Reglé** |
 | EFR  | Encaissement FR  | **Reglé** |
+| FACTR  | Facture/Avoir Recette  | **Facturé** |
+| CMDCLI| Commande client  | **PreEngagé** |
 
 ### Détails d'affectation budgétaire
 
@@ -32,6 +34,8 @@
 | DG | Code dossier | Code dépôt de garantie | Code dépôt de garantie | |
 | DES | Code dossier | Code dossier | Code dossier | |
 | EFR | Id facture recette| Id facture recette| Code encaissement | |
+| FACTR | Id facture recette | Id facture recette| Id Montant | |
+| CMDCLI| Id commande| Id commande | Id Montant  | |
 
 ## Dossiers Financement
 
