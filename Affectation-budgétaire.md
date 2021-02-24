@@ -15,7 +15,7 @@
 | DES  | Désistement  | **Reglé** sur le montant conservé |
 | DG  | Dépôt de garantie  | Seulement pour les dossiers réservés<br/>**Reglé** |
 | EFR  | Encaissement FR  | **Reglé** |
-| FACTR  | Facture/Avoir Recette  | **Facturé** |
+| FACTR  | Facture/Avoir Recette  | **Engagé**<br/> et *PreEngagé si c'est une facture directe |
 | CMDCLI| Commande client  | **PreEngagé** |
 
 ### Détails d'affectation budgétaire
