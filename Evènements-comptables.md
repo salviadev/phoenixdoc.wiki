@@ -1,3 +1,6 @@
+## Evènements comptables
+| Code  | Title | Class | ClassCode |
+| ------------- | ------------- | ------------- | ------------- |
 | AV  | Acte de vente  |  Administration des ventes | ADV |
 | AF  | Appel de fond  |  Administration des ventes | ADV |
 | AP  | Appel de fond prêt  |  Frais financiers | FRS |
@@ -57,3 +60,6 @@
 | VSLA  | Variation stock des lots achevés  |  Inventaires achèvement | INV |
 | VSLL  | Variation stock des lots livrés  |  Inventaires achèvement | INV |
 | ETMA  | Vente TMA  |  Administration des ventes | ADV |
+
+
+[Back Accession Docs](./Accession)
