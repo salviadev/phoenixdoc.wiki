@@ -3,14 +3,14 @@
 | ------------- | ------------- | ------------- | ------------- |
 | AV  | Acte de vente  |  Administration des ventes | ADV |
 | AF  | Appel de fond  |  Administration des ventes | ADV |
-| AP  | Appel de fond prêt  |  Frais financiers | FRS |
-| AS  | Appel de fond subvention  |  Frais financiers | FRS |
+| AP  | Appel de fond prêt  |  Financement | FIN |
+| AS  | Appel de fond subvention  |  Financement | FIN |
 | AFN  | Appel de fonds notarié  |  Administration des ventes | ADV |
-| AFP  | Appel de fonds propres  |  Frais financiers | FRS |
+| AFP  | Appel de fonds propres  |  Financement | FIN |
 | AFTMA  | Appel de fonds TMA  |  Administration des ventes | ADV |
 | FX_AFPC  | Apports fonds propres complémentaires  |  Flux de financement | FFI |
 | FX_AFP  | Apports fonds propres obligatoires  |  Flux de financement | FFI |
-| S  | Arrêté de subvention  |  Frais financiers | FRS |
+| S  | Arrêté de subvention  |  Financement | FIN |
 | C  | Bon de commande  |  Engagement Dépenses | EDEP |
 | DG_CONS  | Conservation du dépôt de garantie  |  Administration des ventes | ADV |
 | FX_DE  | Déblocage d’emprunt  |  Flux de financement | FFI |
@@ -19,12 +19,12 @@
 | FX_DM  | Distribution de la marge  |  Flux de financement | FFI |
 | EAF  | Encaissement Appel de fond  |  Administration des ventes | ADV |
 | ENC_DAT  | Encaissement dation  |  Administration des ventes | ADV |
-| EFP  | Encaissement de fonds propres  |  Frais financiers | FRS |
+| EFP  | Encaissement de fonds propres  |  Financement | FIN |
 | ECTMA  | Encaissement de TMA  |  Administration des ventes | ADV |
 | EFR  | Encaissement facture recette  |  Recettes hors CA et TMA | FR |
 | EAFN  | Encaissement notarié  |  Administration des ventes | ADV |
-| EP  | Encaissement prêt  |  Frais financiers | FRS |
-| ES  | Encaissement subvention  |  Frais financiers | FRS |
+| EP  | Encaissement prêt  |  Financement | FIN |
+| ES  | Encaissement subvention  |  Financement | FIN |
 | FAC  | Facture / Acompte  |  Dépenses | DEP |
 | FAVS  | Facture / Avoir Variation stock  |  Dépenses | DEP |
 | FR  | Facture de recette  |  Recettes hors CA et TMA | FR |
@@ -33,7 +33,7 @@
 | PUC  | Facture PUC  |  Dépenses | DEP |
 | F  | Facture/Avoir  |  Dépenses | DEP |
 | FNP  | Factures non parvenues  |  Inventaires achèvement | INV |
-| FP  | Fond propres  |  Frais financiers | FRS |
+| FP  | Fond propres  |  Financement | FIN |
 | FRAISD  | Frais financiers  |  Frais financiers | FRS |
 | LRG  | Libération de RG  |  Dépenses | DEP |
 | LIV  | Livraison Achèvement  |  Inventaires achèvement | INV |
@@ -53,7 +53,7 @@
 | DG_RES  | Restitution du dépôt de garantie  |  Administration des ventes | ADV |
 | FX_RFPC  | Restitution fonds propres complémentaires  |  Flux de financement | FFI |
 | FX_RFP  | Restitution fonds propres obligatoires  |  Flux de financement | FFI |
-| P  | Signature de prêt  |  Frais financiers | FRS |
+| P  | Signature de prêt  |  Financement | FIN |
 | ST  | Situation de travaux  |  Dépenses | DEP |
 | SIAU  | Situation de travaux (autoliquidation)  |  Dépenses | DEP |
 | STVS  | Situation de travaux variation stock  |  Dépenses | DEP |
