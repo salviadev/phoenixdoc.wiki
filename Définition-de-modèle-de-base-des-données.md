@@ -133,11 +133,15 @@ tiers.json:
 }
 ```
 * Générez les classes TypeScript 
+
 `yarn entity`
 
 * Regardez les fichiers `Article.ts, Facture.ts, FactureDetail.ts et Tiers.ts` dans le répertoire `AccessionRV/src/lib/models`
 
-* Pour générer la diagramme uml de classe consultez [ce lien](./Generate-Class-Diagrams).  
+* Pour générer la diagramme uml de classe consultez [ce lien](./Generate-Class-Diagrams). 
+
+* Après la compilation vous pouvez synchroniser la base des données: 
+`yarn update-database`
  
  
 
