@@ -2,7 +2,7 @@
 
 Exemple:
 
-![](https://raw.github.com/salviadev/phoenixdoc/master/images/learning/Orders.png)
+![](https://raw.github.com/salviadev/phoenixdoc/master/images/learning/Orders.svg)
 
 Les fichiers schéma: 
 
