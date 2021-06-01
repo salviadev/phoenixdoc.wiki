@@ -132,5 +132,11 @@ tiers.json:
     }
 }
 ```
+* Générez les classes TypeScript 
+`yarn entity`
+
+* Regardez les fichiers `Article.ts, Facture.ts, FactureDetail.ts et Tiers.ts` dans le répertoire `AccessionRV/src/lib/models`
+ 
+ 
 
 
