@@ -50,7 +50,7 @@ export class ArticleRules {
         constr: Article,
         propName: 'prix'
     })
-    private static async beforePrixhanged(target: Article, msg: boc.Message) {
+    private static async beforePrixChanged(target: Article, msg: boc.Message) {
         msg.data.accept = true;
         msg.data.newValue = Math.max(msg.data.newValue, 0);
     }
