@@ -137,7 +137,7 @@ tiers.json:
 
 * Regardez les fichiers `Article.ts, Facture.ts, FactureDetail.ts et Tiers.ts` dans le répertoire `AccessionRV/src/lib/models`
 
-* Pour générer la diagramme uml de classe consultez ce lien.  
+* Pour générer la diagramme uml de classe consultez [ce lien](./Generate-Class-Diagrams).  
  
  
 
