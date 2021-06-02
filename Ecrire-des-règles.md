@@ -61,4 +61,4 @@ export class ArticleRules {
 }
 ```
 
-
+[Back to Formation](./Formation)
