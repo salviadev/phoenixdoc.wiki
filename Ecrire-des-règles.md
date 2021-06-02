@@ -29,7 +29,6 @@ export class ArticleRules {
     private static async beforeRemove(target: Article, msg: boc.Message) {
         const c = target.container;
         // verifier si l'article peut etre supprimé
-        await Utils.checkCanRemoveObject(target, []);
         try {
             await Utils.checkCanRemoveObject(target, []);
         } catch (e) {
