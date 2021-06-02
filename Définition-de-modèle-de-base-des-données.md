@@ -139,6 +139,4 @@ tiers.json:
 * Après la compilation vous pouvez synchroniser la base des données: 
 `yarn update-database`
  
- 
-
-
+ [Back to Formation](./Formation)
