@@ -4,6 +4,7 @@
 ### [Compilez et lancer AccessionUX]
 
 `grunt`
+
 `node .`
 
 ### [Créez l'écran de modification / création d'un article]
