@@ -7,6 +7,7 @@
 2. [Ecrire des règles](./Ecrire-des-règles)
 3. Créer un écran de création/modification d'un articles
    * [Créer un view de création/modification d'un article](./Créer-un-view-de-création-modification-d'un-article)
+   * [Ecrire des règles pour le view d'article](./Ecrire-des-règles-pour-le-view-d'article)
 
 
 [Back to Home](./)
