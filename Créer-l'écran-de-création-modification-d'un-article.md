@@ -7,6 +7,9 @@
 
 `node .`
 
+Dans Chrome ouvrez: 
+`http://localhost:9999/accession/debug.html#!/home-page`
+
 ### [Créez l'écran de modification / création d'un article]
 
 
