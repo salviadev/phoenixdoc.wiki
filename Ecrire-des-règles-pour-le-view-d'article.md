@@ -25,5 +25,7 @@ export class ArticleDatailViewRules {
 }
 ```
 
+Compilez: `gulp` 
+
 [Back to Formation](./Formation)
 
