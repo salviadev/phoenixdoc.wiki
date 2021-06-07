@@ -1,3 +1,5 @@
+Dans le répertoire  `AccessionRV/src/lib/rules/orders/views/article` créez le fichier `ArticleDatailViewRules.ts`
+
 ```typescript
 import * as boc from '@phoenix/boc';
 import { Article } from '../../../../models/Article';
@@ -22,5 +24,6 @@ export class ArticleDatailViewRules {
     }
 }
 ```
+
 [Back to Formation](./Formation)
 
