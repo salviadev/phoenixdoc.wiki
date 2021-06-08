@@ -18,3 +18,19 @@ Dans Chrome ouvrez:
 ### Modifiez les json de page/schema/form
 
 [Back to Formation](./Formation)
+* Dans le menu ajoutez une entrée pour ouvrir l'écran d'article
+`/AccessionUX/src/accession/ui/menus/detail-left.json`
+
+```json
+{
+	"$title": "Orders",
+	"$items": [
+		{
+			"$title": "Création d'un article",
+			"$link": {
+				"$page": "orders/articles/article-detail"
+			}
+		}
+	]
+}
+```
