@@ -105,7 +105,7 @@ facture.json:
             },
             "indexes": [
                 {
-                    "fields": "refTiers"
+                    "fields": "refArticle"
                 }
             ]
         }
