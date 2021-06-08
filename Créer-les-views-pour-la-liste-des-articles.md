@@ -1,6 +1,6 @@
 Modèle
 
-![](https://raw.github.com/salviadev/phoenixdoc/master/images/learning/ArticlesView.svg)
+![](https://raw.github.com/salviadev/phoenixdoc/master/images/learning/ArticleDetailView.svg)
 
 
 Fichier `/AccessionRV/schema/Views/Accession/article/liste/ArticlesView.json` 
