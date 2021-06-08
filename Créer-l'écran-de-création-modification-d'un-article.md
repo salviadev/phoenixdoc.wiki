@@ -105,7 +105,35 @@ Dans Chrome ouvrez:
 
 `"isSave": true` - Libellé standard et active / inactive en fonction de l'état de container  
 
-* Modifiez le json de schéma
-`/AccessionUX/src/accession/orders/articles/metas/article-detail`
+* Modifiez le json de l'écran
+`/AccessionUX/src/accession/orders/articles/forms/article-detail`
+
+```json
+{
+  "name": "article-detail",
+  "$type": "block",
+  "datasets": {
+    "main": {
+      "name": "main",
+      "$type": "sync",
+      "$params": {
+        "$entity": "ArticleDetailView",
+        "$data": {
+          "code": "$url.code"
+        }
+      }
+    }
+  },
+  "$items": [
+    {
+      "$type": "block",
+      "$items": []
+    }
+  ],
+  "form": true
+}
+```
+
+* Utilisez le mode authoring
 
 [Back to Formation](./Formation)
