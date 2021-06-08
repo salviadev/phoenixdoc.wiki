@@ -41,8 +41,8 @@ Dans Chrome ouvrez:
 {
   "name": "article-detail",
   "$menus": {
-        "left": "detail"
-    },
+    "left": "detail"
+  },
   "$items": [
     {
       "$config": {
@@ -59,5 +59,53 @@ Dans Chrome ouvrez:
   "$type": "block"
 }
 ```
+* Modifiez le json de schéma
+`/AccessionUX/src/accession/orders/articles/metas/article-detail`
+
+```json
+{
+  "type": "object",
+  "name": "ArticleDetailView",
+  "properties": {
+    "code": {
+      "title": "Code",
+      "type": "string"
+    },
+    "libelle": {
+      "title": "Libelle",
+      "type": "string"
+    },
+    "tabs": {
+      "type": "string",
+      "enum": [],
+      "enumNames": []
+    },
+    "prix": {
+      "title": "Prix",
+      "type": "number",
+      "format": "money"
+    }
+  },
+  "states": {
+    "libelle": {
+      "isMandatory": true
+    },
+    "code": {
+      "isMandatory": true
+    }
+  },
+  "links": {
+    "save": {
+      "isSave": true
+    }
+  }
+}
+```
+`"name": "ArticleDetailView"` - utilisé pour pouvoir enrichir le schéma
+
+`"isSave": true` - Libellé standard et active / inactive en fonction de l'état de container  
+
+* Modifiez le json de schéma
+`/AccessionUX/src/accession/orders/articles/metas/article-detail`
 
 [Back to Formation](./Formation)
