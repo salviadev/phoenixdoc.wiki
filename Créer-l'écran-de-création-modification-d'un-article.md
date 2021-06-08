@@ -17,7 +17,6 @@ Dans Chrome ouvrez:
 
 ### Modifiez les json de page/schema/form
 
-[Back to Formation](./Formation)
 * Dans le menu ajoutez une entrée pour ouvrir l'écran d'article
 `/AccessionUX/src/accession/ui/menus/detail-left.json`
 
@@ -34,3 +33,31 @@ Dans Chrome ouvrez:
   ]
 }
 ```
+
+* Modifiez le json de la page
+`/AccessionUX/src/accession/orders/articles/article-detail`
+
+```json
+{
+  "name": "article-detail",
+  "$menus": {
+        "left": "detail"
+    },
+  "$items": [
+    {
+      "$config": {
+        "$titleIsHidden": true,
+        "form": {
+          "name": "orders/articles/forms/article-detail",
+          "meta": "orders/articles/metas/article-detail",
+          "controller": "phoenix.empty.controller"
+        },
+        "$type": "form"
+      }
+    }
+  ],
+  "$type": "block"
+}
+```
+
+[Back to Formation](./Formation)
