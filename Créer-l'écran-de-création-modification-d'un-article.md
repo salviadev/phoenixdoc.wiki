@@ -23,14 +23,14 @@ Dans Chrome ouvrez:
 
 ```json
 {
-	"$title": "Orders",
-	"$items": [
-		{
-			"$title": "Création d'un article",
-			"$link": {
-				"$page": "orders/articles/article-detail"
-			}
-		}
-	]
+  "$title": "Orders",
+  "$items": [
+    {
+      "$title": "Création d'un article",
+      "$link": {
+        "$page": "orders/articles/article-detail"
+      }
+    }
+  ]
 }
 ```
