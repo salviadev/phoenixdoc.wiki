@@ -1,4 +1,6 @@
-Modele
+Modèle
+
+![](https://raw.github.com/salviadev/phoenixdoc/master/images/learning/ArticlesView.svg)
 
 
 Fichier `/AccessionRV/schema/Views/Accession/article/liste/ArticlesView.json` 
@@ -50,4 +52,58 @@ Fichier `/AccessionRV/schema/Views/Accession/article/liste/ArticlesView.json`
     }
 }
 ```
+Fichier `/AccessionRV/schema/Views/Accession/article/liste/ArticlesItemView.json` 
+
+```json
+{
+    "version": "1.0.0",
+    "type": "object",
+    "title": "ArticlesItemView",
+    "name": "ArticlesItemView",
+    "primaryKey": "id",
+    "theme": "article/list",
+    "isTransient": true,
+    "properties": {
+        "id": {
+            "type": "integer",
+            "title": "Id."
+        },
+        "prix": {
+            "type": "number",
+            "format": "money"
+        },
+        "code": {
+            "type": "string"
+        },
+        "libelle": {
+            "type": "string"
+        }
+    }
+}
+```
+
+Fichier `/AccessionRV/schema/Views/Accession/article/liste/ArticlesTotalView.json` 
+
+```json
+{
+    "version": "1.0.0",
+    "type": "object",
+    "title": "ArticlesTotalView",
+    "name": "ArticlesTotalView",
+    "primaryKey": "id",
+    "theme": "article/list",
+    "isTransient": true,
+    "properties": {
+        "id": {
+            "type": "integer",
+            "title": "Id."
+        },
+        "prix": {
+            "type": "number",
+            "format": "money"
+        }
+    }
+}
+```
+
 [Back to Formation](./Formation)
