@@ -1,4 +1,4 @@
-Ficher `AccessionRV/src/lib/rules/orders/views/article/ArticlesViewRules.ts`
+Fichier `AccessionRV/src/lib/rules/orders/views/article/ArticlesViewRules.ts`
 
 ```typescript
 import * as boc from '@phoenix/boc';
