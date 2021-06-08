@@ -1,6 +1,6 @@
 * [Compilez et lancer AccessionUX](#compilez-et-lancer-accessionux)
 * [Créez l'écran de modification / création d'un article](#créez-lécran-de-modification--création-dun-article) 
-* [Modifiez les json de page/schema/form](#créez-lécran-de-modification--création-dun-article)  
+* [Modifiez les json de page/schema/form](#modifiez-les-json-de-pageschemaform)  
 
 ### Compilez et lancer AccessionUX
 
