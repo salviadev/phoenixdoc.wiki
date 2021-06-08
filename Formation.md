@@ -10,7 +10,7 @@
    * [Ecrire des règles pour le view d'article](./Ecrire-des-règles-pour-le-view-d'article)
    * [Créer l'écran de création modification d'un article](./Créer-l'écran-de-création-modification-d'un-article)
 3. Créer un écran pour afficher la liste des articles
-   * [Créer les views pour la liste des article](./Créer-les-views-pour-la-liste-des-article)
+   * [Créer les views pour la liste des article](./Créer-les-views-pour-la-liste-des-articles)
    * [Ecrire des règles pour la liste des articles](./Ecrire-des-règles-pour-la-liste-des-articles)
    * [Créer l'écran liste des articles](./Créer-l'écran-liste-des-article)
 
