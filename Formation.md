@@ -18,7 +18,7 @@
    * [Liste des articles](./Liste-des-articles) 
    * [Views pour Liste des articles](./Views-pour-Liste-des-articles)
    * [Règles pour la liste des articles](./Règles-pour-la-liste-des-articles)
-   * [Créer l'écran liste des articles](./Créer-l'écran-liste-des-article)
+   * [Ecran Liste des articles](./Ecran-Liste-des-article)
 
 
 [Back to Home](./)
