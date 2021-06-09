@@ -1,8 +1,8 @@
-* Page `/AccessionUX/src/accession/orders/articles/article-list.json`
+* Page `/AccessionUX/src/accession/orders/articles/article-list-model.json`
 
 ```json
 {
-  "name": "article-detail",
+  "name": "article-list-model",
   "$menus": {
     "left": "detail"
   },
@@ -11,9 +11,9 @@
       "$config": {
         "$titleIsHidden": true,
         "form": {
-          "name": "orders/articles/forms/article-detail",
-          "meta": "orders/articles/metas/article-detail",
-          "controller": "phoenix.empty.controller"
+          "name": "orders/articles/forms/article-list-model",
+          "meta": "orders/articles/metas/article-list-model",
+          "controller": "accession.sync.articles-model.controller"
         },
         "$type": "form"
       }
@@ -22,12 +22,16 @@
   "$type": "block"
 }
 ```
-* Schema `/AccessionUX/src/accession/orders/articles/metas/article-list.json`
+* Schema `/AccessionUX/src/accession/orders/articles/metas/article-list-model.json`
 
 ```json
 {
   "type": "object",
-  "name": "ArticleDetailView",
+  "allOf": [
+    {
+      "$ref": "#/definitions/paginated-list"
+    }
+  ],
   "properties": {
     "id": {
       "type": "integer"
@@ -48,6 +52,8 @@
           "description": "Créer un article",
           "ux": true
         },
+        "refresh": {},
+        "$columns": {},
         "remove": {
           "isRemove": true,
           "confirm": true,
@@ -59,6 +65,7 @@
     }
   },
   "definitions": {
+    "paginated-list": "tools/metas/paginated-list",
     "articleDef": {
       "type": "object",
       "primaryKey": "id",
