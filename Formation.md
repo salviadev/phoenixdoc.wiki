@@ -17,7 +17,7 @@
 5. Liste des articles avec modèles 
    * [Liste des articles](./Liste-des-articles) 
    * [Views pour Liste des articles](./Views-pour-Liste-des-articles)
-   * [Ecrire des règles pour la liste des articles](./Ecrire-des-règles-pour-la-liste-des-articles)
+   * [Règles pour la liste des articles](./Règles-pour-la-liste-des-articles)
    * [Créer l'écran liste des articles](./Créer-l'écran-liste-des-article)
 
 
