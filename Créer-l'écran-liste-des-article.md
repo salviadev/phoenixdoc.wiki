@@ -2,7 +2,7 @@
 
 ```json
 {
-  "name": "article-detail",
+  "name": "article-list",
   "$menus": {
     "left": "detail"
   },
@@ -11,9 +11,9 @@
       "$config": {
         "$titleIsHidden": true,
         "form": {
-          "name": "orders/articles/forms/article-detail",
-          "meta": "orders/articles/metas/article-detail",
-          "controller": "phoenix.empty.controller"
+          "name": "orders/articles/forms/article-list",
+          "meta": "orders/articles/metas/article-list",
+          "controller": "accession.sync.articles.controller"
         },
         "$type": "form"
       }
