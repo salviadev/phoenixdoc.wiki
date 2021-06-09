@@ -57,16 +57,16 @@ Fichier `/AccessionRV/schema/Views/Accession/article/liste-with-model/ArticlesMo
 
 `extends": "PaginatedListView"` et `"serializeDirectives"`.
 
-Fichier `/AccessionRV/schema/Views/Accession/article/liste/ArticlesItemView.json` 
+Fichier `/AccessionRV/schema/Views/Accession/article/liste-with-model/ArticlesItemModelView.json` 
 
 ```json
 {
     "version": "1.0.0",
     "type": "object",
-    "title": "ArticlesItemView",
-    "name": "ArticlesItemView",
+    "title": "ArticlesItemModelView",
+    "name": "ArticlesItemModelView",
     "primaryKey": "id",
-    "theme": "article/list",
+    "theme": "article/list-with-model",
     "isTransient": true,
     "properties": {
         "id": {
@@ -87,16 +87,16 @@ Fichier `/AccessionRV/schema/Views/Accession/article/liste/ArticlesItemView.json
 }
 ```
 
-Fichier `/AccessionRV/schema/Views/Accession/article/liste/ArticlesTotalView.json` 
+Fichier `/AccessionRV/schema/Views/Accession/article/liste-with-model/ArticlesModelTotalView.json` 
 
 ```json
 {
     "version": "1.0.0",
     "type": "object",
-    "title": "ArticlesTotalView",
-    "name": "ArticlesTotalView",
+    "title": "ArticlesModelTotalView",
+    "name": "ArticlesModelTotalView",
     "primaryKey": "id",
-    "theme": "article/list",
+    "theme": "article/list-with-model",
     "isTransient": true,
     "properties": {
         "id": {
