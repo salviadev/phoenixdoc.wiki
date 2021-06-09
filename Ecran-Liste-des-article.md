@@ -98,18 +98,19 @@
 }
 ```
 
-* Form `/AccessionUX/src/accession/orders/articles/forms/article-list.json`
+* Form `/AccessionUX/src/accession/orders/articles/forms/article-list-model.json`
 
 ```json
 {
-  "name": "article-list",
+  "name": "article-list-model",
   "$type": "block",
   "datasets": {
     "main": {
       "name": "main",
       "$type": "sync",
       "$params": {
-        "$entity": "Articles"
+        "$persistent": true,
+        "$entity": "ArticlesModel"
       }
     }
   },
@@ -123,9 +124,29 @@
       "$type": "block",
       "$items": [
         {
+          "$bind": "search",
+          "$widget": "search",
+          "options": {
+            "after": {
+              "$bind": "$links.search"
+            }
+          }
+        },
+        {
+          "$bind": "modelCode",
+          "$lookup": "model",
+          "$widget": "select-relation",
+          "options": {
+            "titleIsHidden": true,
+            "code": "code",
+            "title": "libelle"
+          }
+        },
+        {
           "$bind": "articles",
           "$widget": "array-actions",
           "options": {
+            "gridName": "articles-grid",
             "options": {
               "icon": "bars",
               "titleIsHidden": false
@@ -133,15 +154,52 @@
             "right": false,
             "links": [
               {
+                "name": "$filter",
+                "important": true
+              },
+              {
                 "name": "add",
                 "important": true
               },
               {
                 "name": "remove",
                 "important": true
+              },
+              {
+                "name": "$columns",
+                "important": true
               }
             ]
           }
+        },
+        {
+          "$bind": "models",
+          "$widget": "array-actions",
+          "options": {
+            "gridName": "articles-grid",
+            "options": {
+              "icon": "bars",
+              "titleIsHidden": false
+            },
+            "links": [
+              {
+                "name": "saveModel"
+              },
+              {
+                "name": "manageModels"
+              }
+            ]
+          }
+        }
+      ],
+      "$inline": true
+    },
+    {
+      "$type": "block",
+      "$items": [
+        {
+          "$bind": "articles",
+          "$widget": "filter-summary"
         }
       ]
     },
@@ -151,6 +209,7 @@
         {
           "$bind": "articles",
           "$widget": "basicgrid",
+          "$name": "articles-grid",
           "options": {
             "autofocus": true,
             "allowColumnMove": true,
@@ -195,34 +254,41 @@
 ```
 
 
-* Controller `/AccessionUX/src/accession/orders/articles/controllers/articles.ts`
+* Controller `/AccessionUX/src/accession/orders/articles/controllers/articles-model.ts`
 ```typescript
 /// <reference types="@phoenix/phoenix-cli" />
+/// <reference path="../../../tools/controllers/paginated-list.ts" />
 namespace Accession {
     let _p = Phoenix,
-        _ui = _p.ui,
-        _dom = _p.dom,
-        _utils = _p.utils,
-        _link = _p.link,
-        _customData = _p.customData,
-        _data = _p.data;
-    export class ArticleController extends Phoenix.ui.FormController {
+        _customData = _p.customData;
+    export class ArticleModelController extends PaginatedListController {
         public onModelChanged(action, model, form) {
             const that = this;
             super.onModelChanged(action, model, form);
             switch (action.property) {
                 case 'articles.$links.add':
-                    form.navigate('orders/articles/article-detail', {
-                        canGoBack: true,
-                        checkForChanges: true,
-                        urlSearch: {}
+                    const selected = model.articles.$selected;
+                    form.execAction('$links.saveSelected', {
+                        code: selected ? selected.code : null,
+                        $after: () => {
+                            form.navigate('orders/articles/article-detail', {
+                                canGoBack: true,
+                                checkForChanges: true,
+                                urlSearch: {}
+                            });
+                        }
                     });
                     break;
                 case 'articles.$item.$links.modify':
-                    form.navigate('orders/articles/article-detail', {
-                        canGoBack: true,
-                        checkForChanges: true,
-                        urlSearch: { code: action.actionParams.code }
+                    form.execAction('$links.saveSelected', {
+                        code: action.actionParams.code,
+                        $after: () => {
+                            form.navigate('orders/articles/article-detail', {
+                                canGoBack: true,
+                                checkForChanges: true,
+                                urlSearch: { code: action.actionParams.code }
+                            });
+                        }
                     });
                     break;
 
@@ -230,7 +296,8 @@ namespace Accession {
         }
 
     }
-    _customData.register('accession.sync.articles.controller', new ArticleController());
+    _customData.register('accession.sync.articles-model.controller', new ArticleModelController());
+
 }
 
 ```
