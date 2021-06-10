@@ -19,7 +19,7 @@
    * [Views pour Liste des articles](./Views-pour-Liste-des-articles)
    * [Règles pour la liste des articles](./Règles-pour-la-liste-des-articles)
    * [Ecran Liste des articles](./Ecran-Liste-des-article)
-6. [Liste des tiers et Fiche Tiers](./Liste-des-tiers-et-Fiche Tiers)
+6. [Liste des tiers et Fiche Tiers](./Liste-des-tiers-et-Fiche-Tiers)
 7. Saisie des factures
 8. Liste des factures 
 
