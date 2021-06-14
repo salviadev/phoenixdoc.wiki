@@ -22,6 +22,7 @@
 6. [Liste des tiers et Fiche Tiers](./Liste-des-tiers-et-Fiche-Tiers)
 7. Liste des factures
 8. Saisie des factures
+   * [Modèle de saisie de factures](./Modèle-de-saisie-de-factures) 
  
 
 
