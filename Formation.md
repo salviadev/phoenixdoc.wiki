@@ -23,7 +23,7 @@
 7. Liste des factures
 8. Saisie des factures
    * [Modèle de saisie de factures](./Modèle-de-saisie-de-factures) 
-   * [Définition de lookup tiers](./Définition-de-lookup-tier) 
+   * [Définition de lookup tiers](./Définition-de-lookup-tiers) 
  
 
 
