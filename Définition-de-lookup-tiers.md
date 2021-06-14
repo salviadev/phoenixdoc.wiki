@@ -41,7 +41,7 @@ Rules:
 
 Regardez `@boc.ModelChanged` et `@boc.PropChange de codeTiers`
 
-```
+```typescript
 import * as boc from '@phoenix/boc';
 import { Facture } from '../../../../models/Facture';
 import { FactureDetail } from '../../../../models/FactureDetail';
