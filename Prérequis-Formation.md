@@ -14,8 +14,8 @@ Télécharger et installer [Node14](https://nodejs.org/en/).
 
 `npm install --global grunt-cli`
 
-5. Install [Git](https://tortoisegit.org/download/) et [TortoiseGit]( https://tortoisegit.org/download)
+5. Install [Git](https://tortoisegit.org/download/) et [TortoiseGit]( https://tortoisegit.org/download) (Normalement déjà fait)
 
-https://git-scm.com/download/win  
+ 
 
  [Back to Formation](./Formation)
