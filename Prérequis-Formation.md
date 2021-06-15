@@ -16,6 +16,12 @@ Télécharger et installer [Node14](https://nodejs.org/en/).
 
 ### Install [Git](https://tortoisegit.org/download/) et [TortoiseGit]( https://tortoisegit.org/download) (Normalement déjà fait)
 
+### Obtenir les projets de formation
+* Créer un répertoire `formation`
+* Cloner les projets dans le répertoire `formation`
+git 
+
+
  
 
  [Back to Formation](./Formation)
