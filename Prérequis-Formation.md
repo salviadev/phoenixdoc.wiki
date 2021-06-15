@@ -19,7 +19,10 @@ Télécharger et installer [Node14](https://nodejs.org/en/).
 ### Obtenir les projets de formation
 * Créer un répertoire `formation`
 * Cloner les projets dans le répertoire `formation`
-git 
+
+ `git clone https://github.com/salviadev/AccessionRV`
+
+ `git clone https://github.com/salviadev/AccessionUX`
 
 
  
