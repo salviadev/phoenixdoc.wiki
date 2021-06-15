@@ -14,7 +14,9 @@ Télécharger et installer [Node14](https://nodejs.org/en/).
 
 `npm install --global grunt-cli`
 
-### Install [Git](https://tortoisegit.org/download/) et [TortoiseGit]( https://tortoisegit.org/download) (Normalement déjà fait)
+### Installer [Git](https://tortoisegit.org/download/) et [TortoiseGit]( https://tortoisegit.org/download) (Normalement déjà fait)
+
+### Installer [Visual Studio Code](https://code.visualstudio.com/download)
 
 ### Obtenir les projets de formation
 * Créer un répertoire `formation`
