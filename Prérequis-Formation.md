@@ -29,7 +29,36 @@ Télécharger et installer [Node14](https://nodejs.org/en/).
 ### Configurer l'accès au gestionnaire des paquets privé Salvia
 
 Exécutez en tant qu'administrateur: 
+`npm install -g vsts-npm-auth`
 
- 
+Dans le répertoire `formation/AcessionRV` exécutez: 
+`vsts-npm-auth -config .npmrc`
+
+### Compiler AccessionRV 
+
+Dans le répertoire `formation/AcessionRV` exécutez: 
+
+Installer les dépendances:
+
+`yarn install` 
+
+compiler:
+
+`gulp` 
+
+
+### Compiler AccessionUX 
+
+Dans le répertoire `formation/AcessionUX` exécutez: 
+
+Installer les dépendances:
+
+`yarn install` 
+
+`grunt -install-client` 
+
+Compiler:
+
+`grunt` 
 
  [Back to Formation](./Formation)
