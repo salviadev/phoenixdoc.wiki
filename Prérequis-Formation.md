@@ -26,6 +26,9 @@ Télécharger et installer [Node14](https://nodejs.org/en/).
 
  `git clone https://github.com/salviadev/AccessionUX`
 
+### Configurer l'accès au gestionnaire des paquets privé Salvia
+
+Exécutez en tant qu'administrateur: 
 
  
 
