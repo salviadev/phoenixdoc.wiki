@@ -1,20 +1,20 @@
-1. Installation `nodejs`
+### Installation `nodejs`
 
 Télécharger et installer [Node14](https://nodejs.org/en/). 
 
-2. Installation `yarn`
+### Installation `yarn`
 
 `npm install --global yarn`
 
-3. Install `gulp`
+###  Install `gulp`
 
 `npm install --global gulp-cli`
 
-4. Install `grunt`
+### Install `grunt`
 
 `npm install --global grunt-cli`
 
-5. Install [Git](https://tortoisegit.org/download/) et [TortoiseGit]( https://tortoisegit.org/download) (Normalement déjà fait)
+### Install [Git](https://tortoisegit.org/download/) et [TortoiseGit]( https://tortoisegit.org/download) (Normalement déjà fait)
 
  
 
