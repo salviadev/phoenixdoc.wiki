@@ -38,6 +38,14 @@ Dans le répertoire `formation/AcessionRV` exécutez:
 
 Dans le répertoire `formation/AcessionRV` exécutez: 
 
+Générer les views:
+
+`yarn view` 
+
+Générer les entities:
+
+`yarn entity` 
+
 Installer les dépendances:
 
 `yarn install` 
@@ -63,13 +71,6 @@ Compiler:
 
 `grunt` 
 
-Générer les views:
-
-`yarn view` 
-
-Générer les entities:
-
-`yarn entity` 
  
 
  [Back to Formation](./Formation)
