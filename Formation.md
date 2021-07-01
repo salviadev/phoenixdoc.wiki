@@ -4,7 +4,7 @@
 
 ### [Prérequis](./Prérequis-Formation)
 ### Formation
-1. [Commandes utiles](./Commandes utiles)
+1. [Commandes utiles](./Commandes-utiles)
 2. [Définition de modèle de base des données](./Définition-de-modèle-de-base-des-données)
 3. [Ecrire des règles](./Ecrire-des-règles)
 4. Créer un écran de création/modification d'un article
