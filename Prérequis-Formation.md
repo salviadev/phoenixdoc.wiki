@@ -47,6 +47,8 @@ compiler:
 `gulp` 
 
 
+
+
 ### Compiler AccessionUX 
 
 Dans le répertoire `formation/AcessionUX` exécutez: 
@@ -61,6 +63,13 @@ Compiler:
 
 `grunt` 
 
+Générer les views:
+
+`yarn view` 
+
+Générer les entities:
+
+`yarn entity` 
  
 
  [Back to Formation](./Formation)
