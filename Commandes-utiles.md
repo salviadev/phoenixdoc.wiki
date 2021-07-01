@@ -23,7 +23,26 @@
 ### Compilation incrémentale
 
 `gulp ic` 
+
+### Démarrer le serveur  
+`node .`
  
 ## AccessionUX 
+
+### Mettre à jour les dépendances externes dans le répertoire `node_modules`   
+
+`yarn`
+
+### Mettre à jour les dépendances externes dans le répertoire `public`. A faire après  `yarn`.  
+
+`grunt -install-client`
+
+### Compilation
+
+`grunt`
+
+### Démarrer le serveur de développement  
+`node .`
+
 
 [Back to Formation](./Formation)
