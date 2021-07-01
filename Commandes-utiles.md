@@ -4,11 +4,11 @@
 
 `yarn`
 
-### Régénération des classes persistantes, à appeler chaque fois quand on modifie un fichier dans le répertoire `./AccessionRV/schema/Models`
+### Régénération des classes persistantes. A faire chaque fois quand on modifie un fichier dans le répertoire `./AccessionRV/schema/Models`
 
 `yarn entity`
 
-### Régénération des classes des views, à appeler chaque fois quand on modifie un fichier dans le répertoire `./AccessionRV/schema/Views`
+### Régénération des classes des views. A faire chaque fois quand on modifie un fichier dans le répertoire `./AccessionRV/schema/Views`
 
 `yarn view`
 
