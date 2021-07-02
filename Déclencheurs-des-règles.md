@@ -36,10 +36,10 @@ private static async init(target: Article, msg: boc.Message) {
 Déclencheurs: 
 
 ```typescript
-  // Création d'un article
-  const article = c.createNew<Article>(Article);
-  // Chargement d'un article depuis la base des données
-  const article = c.getOne<Article>(Article, { code: 'CAR' });
+// Création d'un article
+const article = c.createNew<Article>(Article);
+// Chargement d'un article depuis la base des données
+const article = c.getOne<Article>(Article, { code: 'CAR' });
 ```
 
 
