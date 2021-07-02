@@ -36,9 +36,9 @@ private static async init(target: Article, msg: boc.Message) {
 Déclencheurs: 
 
 ```typescript
-// Création d'un article
+// Création d'un article: déclenche la règle init   
 const article = c.createNew<Article>(Article);
-// Chargement d'un article depuis la base des données
+// Chargement d'un article depuis la base des données: déclenche la règle init 
 const article = c.getOne<Article>(Article, { code: 'CAR' });
 ```
 
