@@ -15,7 +15,8 @@ Autres
 * AllSaved
 
 ## ObjectInit
-Cet enveniment est déclenché quand un objet model ou un view est instancié.   
+Cet événement est déclenché quand un objet model ou un view est instancié. 
+  
 
 
 
