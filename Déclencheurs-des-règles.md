@@ -2,7 +2,7 @@ Important
 
 * [ObjectInit](#objectinit)
 * [BeforeSave](#beforesave)
-* Deleting
+* [Deleting](#deleting)
 * RoleChange
 * RoleChanging
 * ModelChange
@@ -44,7 +44,7 @@ const article = c.getOne<Article>(Article, { code: 'CAR' });
 
 ## BeforeSave
 
-Cet événement est déclenché quand sur on appelle la méthode `save` de container pour les instances models modifiées. 
+Cet événement est déclenché quand sur on appelle la méthode `save` de container pour les instances des models modifiées. 
 
 
 Exemple: 
@@ -77,5 +77,34 @@ await c.save();
 ```
 Sur `c.save()` la règle `beforeSave` est appelé pour `article1` (nouveau) et `article3`(modifié). La règle n'est pas appelé pour `article2` parce que il n'est pas modifié.
 
+## Deleting
+
+Cet événement est déclenché quand sur on appelle la méthode `toDelete` d'une instance d'un model. 
+
+Exemple: 
+```typescript
+@boc.Deleting({
+    constr: Article,
+})
+private static async beforeRemove(target: Article, msg: boc.Message) {
+   const c = target.container;
+   // verifier si l'article peut être supprimé
+    try {
+        await Utils.checkCanRemoveObject(target, []);
+    } catch (e) {
+        throw new boc.BOErr(c.t('L\'article est utilisé.'));
+    }
+    // ....
+}
+
+Déclencheurs: 
+
+```typescript
+// Chargement d'un article depuis la base des données
+const article2 = c.getOne<Article>(Article, { code: 'CAR' });
+await article2.toDelete();
+```
+
+La méthode `toDelete` déclenche la règle `beforeRemove`.
 
 [Back to Formation](./Formation)
