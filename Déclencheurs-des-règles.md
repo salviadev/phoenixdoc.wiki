@@ -1,7 +1,7 @@
 Important
 
 * [ObjectInit](#objectinit)
-* BeforeSave
+* [BeforeSave](#beforesave)
 * Deleting
 * RoleChange
 * RoleChanging
@@ -42,7 +42,40 @@ const article = c.createNew<Article>(Article);
 const article = c.getOne<Article>(Article, { code: 'CAR' });
 ```
 
+## BeforeSave
 
+Cet événement est déclenché quand sur on appelle la méthode `save` de container pour les instances models modifiées. 
+
+
+Exemple: 
+```typescript
+@boc.BeforeSave({
+    constr: Article,
+})
+private static async beforeSave(target: Article, msg: boc.Message) {
+    // Si l'objet est supprimé on sort
+    if (targe.isDeleted) {
+        return;
+    }
+    // Validation d'objet
+    this.validateArticle(target);
+    // Propagations ...
+}
+```
+
+Déclencheurs: 
+
+```typescript
+// Création d'un article
+const article1 = c.createNew<Article>(Article);
+// Chargement d'un article depuis la base des données
+const article2 = c.getOne<Article>(Article, { code: 'CAR' });
+// Chargement d'un article depuis la base des données
+const article3 = c.getOne<Article>(Article, { code: 'ENGINE' });
+await article3.set_libelle('Engine');
+await c.save();
+```
+Sur `c.save()` la règle `beforeSave` est appelé pour `article1` (nouveau) et `article3`(modifié). La règle n'est pas appelé pour `article2` parce que il n'est pas modifié.
 
 
 [Back to Formation](./Formation)
