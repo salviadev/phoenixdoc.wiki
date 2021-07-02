@@ -3,7 +3,7 @@ Important
 * [ObjectInit](#objectinit)
 * [BeforeSave](#beforesave)
 * [Deleting](#deleting)
-* RoleChange
+* [RoleChange](#rolechange)
 * RoleChanging
 * ModelChange
 * PropChange
@@ -106,5 +106,8 @@ await article2.toDelete();
 ```
 
 La méthode `toDelete` déclenche la règle `beforeRemove`.
+
+## RoleChange
+Cet événement est déclenché quand  ...
 
 [Back to Formation](./Formation)
