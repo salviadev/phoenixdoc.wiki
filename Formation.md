@@ -26,7 +26,7 @@
 9. Saisie des factures
    * [Modèle de saisie de factures](./Modèle-de-saisie-de-factures) 
    * [Définition de lookup tiers](./Définition-de-lookup-tiers) 
- 
+10. [Déclencheurs des règles](./Définition-de-lookup-tiers)
 
 
 [Back to Home](./)
