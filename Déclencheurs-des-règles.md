@@ -1,6 +1,6 @@
 Important
 
-* ObjectInit
+* [ObjectInit](#objectinit)
 * BeforeSave
 * Deleting
 * RoleChange
@@ -13,6 +13,9 @@ Autres
 * ObjectChanging
 * BeforeGetData
 * AllSaved
+
+## ObjectInit
+Cet enveniment est déclenché quand un objet model ou un view est instancié.   
 
 
 
