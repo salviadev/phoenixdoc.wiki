@@ -174,7 +174,7 @@ const items = awiat facture.details.toArray();
 console.log(items.length); // 10
 ```
 ## ModelChanged
-Cet événement est déclenché le model d'un view change.
+Cet événement est déclenché quand le model d'un view change.
 
 Exemple: 
 ```typescript
