@@ -280,4 +280,37 @@ const article = c.getOne<Article>(Article, { code: 'CAR' });
 await article.set_prix(1000); // la règle lockBeforeEditing est déclenché
 await article.set_prix(2000); // la règle lockBeforeEditing n'est déclenché (l'article est déja modifié)
 ```
+
+## BeforeGetData
+Cet événement est déclenché quand le framework boc sérialise un view vers un client (écran / api)
+
+Exemple: 
+```typescript
+@boc.BeforeGetData({
+  constr: FactureDetailView,
+  isGlobal: true,
+})
+private static async beforeGetData(target: FactureDetailView, msg: boc.Message) {
+  if (target.totalIsDirty) {
+     await target.set_totalIsDirty(false);
+     const lignes = await target.model.details.toArray();
+     const total = await target.total();
+     let mnt = 0;
+     for (const item of lignes) {
+        mnt = mnt + item.montant;
+     }
+     await total.set_montant(mnt);
+  }
+}
+```
+
+Déclencheurs: 
+
+```typescript
+// Chargement d'un article depuis la base des données
+const article = c.getOne<Article>(Article, { code: 'CAR' });
+// modification d'article
+await article.set_prix(1000); // la règle lockBeforeEditing est déclenché
+await article.set_prix(2000); // la règle lockBeforeEditing n'est déclenché (l'article est déja modifié)
+```
 [Back to Formation](./Formation)
