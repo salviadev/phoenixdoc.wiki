@@ -5,7 +5,7 @@ Important
 * [Deleting](#deleting)
 * [RoleChange](#rolechange)
 * [RoleChanging](#rolechanging)
-* ModelChange
+* [ModelChanged](#modelchanged)
 * PropChange
 * PropChanging
 
@@ -173,5 +173,29 @@ for (let i = 0; i < 100; i++) {
 const items = awiat facture.details.toArray();
 console.log(items.length); // 10
 ```
+## ModelChenged
+Cet événement est déclenché le model d'un view change.
 
+Exemple: 
+```typescript
+@boc.ModelChanged({
+  constr: FactureDetailView,
+})
+private static async modelChanged(target: FactureDetailView, msg: boc.Message) {
+  const tiers = target.model ? await target.model.tiers() : null;
+  target.mappings.fromModel = true;
+  await target.set_codeTiers(tiers?.code);
+  await target.set_libTiers(tiers?.libelle);
+}
+
+Déclencheurs: 
+
+```typescript
+// Chargement d'une facture depuis la base des données
+const facture = c.getOne<Facture>(Facture, { code: '0000001' });
+
+// Création d''un view 
+const view = await c.createNew<FactureDetailView>(FactureDetailView);
+
+```
 [Back to Formation](./Formation)
