@@ -254,6 +254,6 @@ Déclencheurs:
 // Chargement d'un article depuis la base des données
 const article = c.getOne<Article>(Article, { code: 'CAR' });
 await article.set_prix(-1000); // la règle beforePrixChanged est déclenché
-console.log(tiers.prixe); // 0
+console.log(tiers.prix); // 0
 ```
 [Back to Formation](./Formation)
