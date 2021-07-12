@@ -303,14 +303,4 @@ private static async beforeGetData(target: FactureDetailView, msg: boc.Message) 
   }
 }
 ```
-
-Déclencheurs: 
-
-```typescript
-// Chargement d'un article depuis la base des données
-const article = c.getOne<Article>(Article, { code: 'CAR' });
-// modification d'article
-await article.set_prix(1000); // la règle lockBeforeEditing est déclenché
-await article.set_prix(2000); // la règle lockBeforeEditing n'est déclenché (l'article est déja modifié)
-```
 [Back to Formation](./Formation)
