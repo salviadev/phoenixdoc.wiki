@@ -258,7 +258,7 @@ console.log(tiers.prix); // 0
 ```
 
 ## ObjectChanging
-Cet événement est déclenché on essaye de modifier un model. 
+Cet événement est déclenché on essaye de modifier un model. On peut empêcher la modification de model.
 
 Exemple: 
 ```typescript
