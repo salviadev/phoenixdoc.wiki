@@ -96,6 +96,7 @@ private static async beforeRemove(target: Article, msg: boc.Message) {
     }
     // ....
 }
+```
 
 Déclencheurs: 
 
@@ -125,6 +126,7 @@ private static async addRemoveDetails(target: Facture, msg: boc.Message) {
      // item vient d'être supprimé 
    }
 }
+```
 
 Déclencheurs: 
 
@@ -158,6 +160,7 @@ private static async beforeAddRemoveDetails(target: Facture, msg: boc.Message) {
      }
   }
 }
+```
 
 Déclencheurs: 
 
@@ -187,6 +190,7 @@ private static async modelChanged(target: FactureDetailView, msg: boc.Message) {
   await target.set_codeTiers(tiers?.code);
   await target.set_libTiers(tiers?.libelle);
 }
+```
 
 Déclencheurs: 
 
@@ -215,6 +219,7 @@ private static async calculateFullName(target: Tiers, msg: boc.Message) {
   if (target.lastName) list.push(target.lastName.toUpperCase());
   await target.set_fullName(list.join(' '));
 }
+```
 
 Déclencheurs: 
 
