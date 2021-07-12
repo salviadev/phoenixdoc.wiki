@@ -108,6 +108,33 @@ await article2.toDelete();
 La méthode `toDelete` déclenche la règle `beforeRemove`.
 
 ## RoleChange
-Cet événement est déclenché quand  ...
+Cet événement est déclenché quand un rôle de type référence  ou liste change.
+
+Exemple: 
+```typescript
+@boc.RoleChange({
+    constr: Facture,
+    propName: 'details',
+})
+private static async addRemoveDetails(target: Facture, msg: boc.Message) {
+   const c = target.container;
+   const item = c.getInMemByRef(msg.data.opposite) as FactureDetail;
+   if (msg.kind === boc.MessageType.Link) {
+     // item vient d'être ajouté 
+   } if (msg.kind === boc.MessageType.UnLink) {
+     // item vient d'être supprimé 
+   }
+}
+
+Déclencheurs: 
+
+```typescript
+// Chargement d'une facture depuis la base des données
+const facture = c.getOne<Article>(Facture, { code: '0000001' });
+// Création d'une ligne de détail 
+const montant = await c.createNew<FactureDetail>(FactureDetail);
+awiat facture.details.link(montant); // la règle addRemoveDetails est déclenché: boc.MessageType.Link
+awiat facture.details.unlink(montant); // la règle addRemoveDetails est déclenché: boc.MessageType.UnLink
+```
 
 [Back to Formation](./Formation)
