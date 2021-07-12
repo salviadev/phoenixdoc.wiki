@@ -201,7 +201,7 @@ await view.set_model(facture); // la règle modelChanged est déclenché
 ```
 
 ## PropChange
-Cet événement est déclenché quand le model d'un view change.
+Cet événement est déclenché quand une propriété d'un view ou model change.
 
 Exemple: 
 ```typescript
