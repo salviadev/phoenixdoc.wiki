@@ -194,9 +194,37 @@ Déclencheurs:
 // Chargement d'une facture depuis la base des données
 const facture = c.getOne<Facture>(Facture, { code: '0000001' });
 
-// Création d''un view 
+// Création d'un view 
 const view = await c.createNew<FactureDetailView>(FactureDetailView);
 await view.set_model(facture); // la règle modelChanged est déclenché
+
+```
+
+## PropChange
+Cet événement est déclenché quand le model d'un view change.
+
+Exemple: 
+```typescript
+@boc.PropChange({
+  constr: Tiers,
+  propName: ['firstName', 'lastName'], 
+})
+private static async calculateFullName(target: Tiers, msg: boc.Message) {
+  const list: string[] = [];
+  if (target.firstName) list.push(target.firstName); 
+  if (target.lastName) list.push(target.lastName.toUpperCase());
+  await target.set_fullName(list.join(' '));
+}
+
+Déclencheurs: 
+
+```typescript
+// Création d'un tiers
+const tiers = await c.createNew<Tiers>(Tiers);
+await tiers.set_firstName('John'); // la règle calculateFullName est déclenché
+console.log(tiers.fullName); // John
+await tiers.set_lastName('Doe'); // la règle calculateFullName est déclenché
+console.log(tiers.fullName); // John DOE
 
 ```
 [Back to Formation](./Formation)
