@@ -173,7 +173,7 @@ for (let i = 0; i < 100; i++) {
 const items = awiat facture.details.toArray();
 console.log(items.length); // 10
 ```
-## ModelChenged
+## ModelChanged
 Cet événement est déclenché le model d'un view change.
 
 Exemple: 
@@ -196,6 +196,7 @@ const facture = c.getOne<Facture>(Facture, { code: '0000001' });
 
 // Création d''un view 
 const view = await c.createNew<FactureDetailView>(FactureDetailView);
+await view.set_model(facture); // la règle modelChanged est déclenché
 
 ```
 [Back to Formation](./Formation)
