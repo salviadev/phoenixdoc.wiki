@@ -133,7 +133,9 @@ Déclencheurs:
 const facture = c.getOne<Article>(Facture, { code: '0000001' });
 // Création d'une ligne de détail 
 const montant = await c.createNew<FactureDetail>(FactureDetail);
+// Ajout d'une ligne 
 awiat facture.details.link(montant); // la règle addRemoveDetails est déclenché: boc.MessageType.Link
+// Suppression d'une ligne 
 awiat facture.details.unlink(montant); // la règle addRemoveDetails est déclenché: boc.MessageType.UnLink
 ```
 
