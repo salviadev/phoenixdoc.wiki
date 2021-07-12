@@ -303,4 +303,30 @@ private static async beforeGetData(target: FactureDetailView, msg: boc.Message) 
   }
 }
 ```
+
+## AllSaved
+Cet événement est déclenché après la sauvegarde d'un model dans la base des données
+
+Exemple: 
+```typescript
+@boc.AllSaved()
+private static async updateTrancheCumuls(objects: boc.ModelObject[], msg: boc.Message) {
+  for (const o of objects) {
+    if (o.classInfo.constr === RVTrancheCommerciale) {
+      const tranche = o as RVTrancheCommerciale;
+      await tranche.updateCumuls();
+    }
+  }
+}
+```
+
+Déclencheurs: 
+
+```typescript
+// Chargement d'une tranche depuis la base des données
+const tranche= c.getOne<RVTrancheCommerciale>(RVTrancheCommerciale, { code: 'TC00000058' });
+// modification de la tranche
+await tranche.set_existeGP(true);
+await c.save(); // la règle updateTrancheCumuls est déclenché 
+```
 [Back to Formation](./Formation)
