@@ -4,7 +4,7 @@ Important
 * [BeforeSave](#beforesave)
 * [Deleting](#deleting)
 * [RoleChange](#rolechange)
-* RoleChanging
+* [RoleChanging](#rolechanging)
 * ModelChange
 * PropChange
 * PropChanging
@@ -130,13 +130,48 @@ Déclencheurs:
 
 ```typescript
 // Chargement d'une facture depuis la base des données
-const facture = c.getOne<Article>(Facture, { code: '0000001' });
+const facture = c.getOne<Facture>(Facture, { code: '0000001' });
 // Création d'une ligne de détail 
 const montant = await c.createNew<FactureDetail>(FactureDetail);
 // Ajout d'une ligne 
 awiat facture.details.link(montant); // la règle addRemoveDetails est déclenché: boc.MessageType.Link
 // Suppression d'une ligne 
 awiat facture.details.unlink(montant); // la règle addRemoveDetails est déclenché: boc.MessageType.UnLink
+```
+## RoleChanging
+Cet événement est déclenché quand un rôle de type référence ou liste change. Il permet de empêcher la modification de rôle.
+
+Exemple: 
+```typescript
+@boc.RoleChanging({
+    constr: Facture,
+    propName: 'details',
+})
+private static async beforeAddRemoveDetails(target: Facture, msg: boc.Message) {
+   const c = target.container;
+  if (msg.data.roleChange === 'link') {
+     const item = c.getInMemByRef<FactureDetail>(msg.data.oppositeRef) as FactureDetail;
+     const items = await target.details.toArray();
+     if (items.length >= 10) {
+       msg.data.accept = false;
+       msg.data.reason = c.t('Une facture peut avoir maximum 10 lignes.');
+     }
+  }
+}
+
+Déclencheurs: 
+
+```typescript
+// Création d'une facture
+const facture = c.createNew<Facture>(Facture);
+for (let i = 0; i < 100; i++) {
+  // Création d'une ligne de détail 
+  const montant = await c.createNew<FactureDetail>(FactureDetail);
+  // Ajout d'une ligne 
+  awiat facture.details.link(montant); // la règle beforeAddRemoveDetails est déclenché
+}
+const items = awiat facture.details.toArray();
+console.log(items.length); // 10
 ```
 
 [Back to Formation](./Formation)
