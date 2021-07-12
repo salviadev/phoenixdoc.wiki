@@ -7,7 +7,7 @@ Important
 * [RoleChanging](#rolechanging)
 * [ModelChanged](#modelchanged)
 * [PropChange](#propchange)
-* PropChanging
+* [PropChanging](#propchanging)
 
 Autres
 * ObjectChanging
@@ -231,5 +231,29 @@ console.log(tiers.fullName); // John
 await tiers.set_lastName('Doe'); // la règle calculateFullName est déclenché
 console.log(tiers.fullName); // John DOE
 
+```
+
+## PropChanging
+Cet événement est déclenché quand une propriété d'un view ou model change. Il permet de empêcher la modification de la propriété  ou la correction de la valeur. 
+
+Exemple: 
+```typescript
+ @boc.PropChanging({
+   constr: Article,
+   propName: 'prix'
+})
+private static async beforePrixChanged(target: Article, msg: boc.Message) {
+  msg.data.accept = true;
+  msg.data.newValue = Math.max(msg.data.newValue, 0);
+}
+```
+
+Déclencheurs: 
+
+```typescript
+// Chargement d'un article depuis la base des données
+const article = c.getOne<Article>(Article, { code: 'CAR' });
+await article.set_prix(-1000); // la règle beforePrixChanged est déclenché
+console.log(tiers.prixe); // 0
 ```
 [Back to Formation](./Formation)
