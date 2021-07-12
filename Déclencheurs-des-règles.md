@@ -10,7 +10,7 @@ Important
 * [PropChanging](#propchanging)
 
 Autres
-* ObjectChanging
+* [ObjectChanging](#objectchanging)
 * BeforeGetData
 * AllSaved
 
@@ -255,5 +255,29 @@ Déclencheurs:
 const article = c.getOne<Article>(Article, { code: 'CAR' });
 await article.set_prix(-1000); // la règle beforePrixChanged est déclenché
 console.log(tiers.prix); // 0
+```
+
+## ObjectChanging
+Cet événement est déclenché on essaye de modifier un model. 
+
+Exemple: 
+```typescript
+@boc.ObjectChanging({
+  constr: Article,
+})
+private static async lockBeforeEditing(target: Article, msg: boc.Message) {
+  await target.lock();
+  msg.data.accept = true;
+}
+```
+
+Déclencheurs: 
+
+```typescript
+// Chargement d'un article depuis la base des données
+const article = c.getOne<Article>(Article, { code: 'CAR' });
+// modification d'article
+await article.set_prix(1000); // la règle lockBeforeEditing est déclenché
+await article.set_prix(2000); // la règle lockBeforeEditing n'est déclenché (l'article est déja modifié)
 ```
 [Back to Formation](./Formation)
