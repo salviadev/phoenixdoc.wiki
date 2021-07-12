@@ -6,7 +6,7 @@ Important
 * [RoleChange](#rolechange)
 * [RoleChanging](#rolechanging)
 * [ModelChanged](#modelchanged)
-* PropChange
+* [PropChange](#propchange)
 * PropChanging
 
 Autres
