@@ -64,4 +64,19 @@ await ligne.toDelete();
 const details = await facture.details.toArray();
 ```
 
+## Manipulation des données (SQL)
+
+// Chargement des plusieurs factures depuis la base des données 
+const facturesInfo = await c.getDataObjects<{code: string, libelle: string}>(Facture, {
+  select: ['code', 'libelle'],
+  filter: { code: {$in: ['0000001', '0000002'] },
+});
+const map = new Map<string, string>();
+for (const item of facturesInfo) {
+   map.set(item.code, item.libelle) 
+}
+```
+Plus des exemples 
+
+
 [Back to Formation](./Formation)
