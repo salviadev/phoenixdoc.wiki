@@ -1,6 +1,15 @@
 ## Manipulation des objets 
 
 ```typescript
+// Création d'une facture
+const facture = await c.createNew<Facture>(Facture);
+
+// Création d'une facture avec initialisation des propriétés 
+const facture = await c.createNew<Facture>(Facture, null, null, false, {
+   code: 'FF25885',
+   libelle: 'Abonnement à prélèvement mensuel',
+});
+
 // Chargement d'une facture depuis la base des données
 const facture = await c.getOne<Facture>(Facture, { code: '0000001' });
 
