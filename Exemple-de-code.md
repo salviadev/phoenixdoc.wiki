@@ -23,7 +23,7 @@ const parentView = c.getOneInMem<DossierFinEncView>(DossierFinEncView, { id: tar
 const aideVente = c.getInMemByRef<RVAideVente>(aideVenteRef);
 
 // Obtenir la référence d'un objet
-const aideVenteRef = aideVenteRef.$reference;
+const aideVenteRef = aideVente.$reference;
 
 // Marquer un objet comme supprimé   
 await facture.toDelete();  
@@ -36,10 +36,32 @@ Relations `one-to-one` (référence)
 ```typescript
 const facture = await c.createNew<Facture>(Facture);
 const tiers = await c.getOne<Tiers>(Tiers, { code: 'ING' }); 
+
 // Ajouter un tiers à la facture  
 await facture.set_tiers(tiers);
+
 // Enlever le tiers de la facture 
 await facture.set_tiers(null);
+
+// Obtenir le tiers de la facture 
+const tiersFacture = await facture.tiers();
+```
+
+Relations `one-to-many` (liste)
+
+```typescript
+const facture = await c.createNew<Facture>(Facture);
+const ligne = await c.createNew<FactureDetail>(FactureDetail);
+
+// Ajouter d'une ligne à la facture  
+await facture.details.link(ligne);
+
+// Suppression d'une ligne de la facture 
+await facture.details.unlink(ligne);
+await ligne.toDelete();
+
+// Obtenir la liste des détails d'une facture
+const details = await facture.details.toArray();
 ```
 
 [Back to Formation](./Formation)
