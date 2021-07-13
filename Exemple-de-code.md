@@ -14,12 +14,23 @@ const parentView = c.getOneInMem<DossierFinEncView>(DossierFinEncView, { id: tar
 const aideVente = c.getInMemByRef<RVAideVente>(aideVenteRef);
 
 // Obtenir la référence d'un objet
-const aideVenteRef = aideVenteRef.$reference 
+const aideVenteRef = aideVenteRef.$reference;
 
 // Marquer un objet comme supprimé   
 await facture.toDelete();  
 ```
 
 ## Manipulation des relations 
+
+Relations `one-to-one` (référence)
+
+```typescript
+const facture = await c.createNew<Facture>(Facture);
+const tiers = await c.getOne<Tiers>(Tiers, { code: 'ING' }); 
+// Ajouter un tiers à la facture  
+await facture.set_tiers(tiers);
+// Enlever le tiers de la facture 
+await facture.set_tiers(null);
+```
 
 [Back to Formation](./Formation)
