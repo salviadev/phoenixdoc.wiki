@@ -37,9 +37,9 @@ Déclencheurs:
 
 ```typescript
 // Création d'un article: déclenche la règle init   
-const article = c.createNew<Article>(Article);
+const article = await c.createNew<Article>(Article);
 // Chargement d'un article depuis la base des données: déclenche la règle init 
-const article = c.getOne<Article>(Article, { code: 'CAR' });
+const article = await c.getOne<Article>(Article, { code: 'CAR' });
 ```
 
 ## BeforeSave
@@ -67,11 +67,11 @@ Déclencheurs:
 
 ```typescript
 // Création d'un article
-const article1 = c.createNew<Article>(Article);
+const article1 = await c.createNew<Article>(Article);
 // Chargement d'un article depuis la base des données
-const article2 = c.getOne<Article>(Article, { code: 'CAR' });
+const article2 = await c.getOne<Article>(Article, { code: 'CAR' });
 // Chargement d'un article depuis la base des données
-const article3 = c.getOne<Article>(Article, { code: 'ENGINE' });
+const article3 = await c.getOne<Article>(Article, { code: 'ENGINE' });
 await article3.set_libelle('Engine');
 await c.save();
 ```
@@ -102,7 +102,7 @@ Déclencheurs:
 
 ```typescript
 // Chargement d'un article depuis la base des données
-const article2 = c.getOne<Article>(Article, { code: 'CAR' });
+const article2 = await c.getOne<Article>(Article, { code: 'CAR' });
 await article2.toDelete();
 ```
 
@@ -132,7 +132,7 @@ Déclencheurs:
 
 ```typescript
 // Chargement d'une facture depuis la base des données
-const facture = c.getOne<Facture>(Facture, { code: '0000001' });
+const facture = await c.getOne<Facture>(Facture, { code: '0000001' });
 // Création d'une ligne de détail 
 const montant = await c.createNew<FactureDetail>(FactureDetail);
 // Ajout d'une ligne 
@@ -166,7 +166,7 @@ Déclencheurs:
 
 ```typescript
 // Création d'une facture
-const facture = c.createNew<Facture>(Facture);
+const facture = await c.createNew<Facture>(Facture);
 for (let i = 0; i < 100; i++) {
   // Création d'une ligne de détail 
   const montant = await c.createNew<FactureDetail>(FactureDetail);
@@ -196,7 +196,7 @@ Déclencheurs:
 
 ```typescript
 // Chargement d'une facture depuis la base des données
-const facture = c.getOne<Facture>(Facture, { code: '0000001' });
+const facture = await c.getOne<Facture>(Facture, { code: '0000001' });
 
 // Création d'un view 
 const view = await c.createNew<FactureDetailView>(FactureDetailView);
@@ -252,7 +252,7 @@ Déclencheurs:
 
 ```typescript
 // Chargement d'un article depuis la base des données
-const article = c.getOne<Article>(Article, { code: 'CAR' });
+const article = await c.getOne<Article>(Article, { code: 'CAR' });
 await article.set_prix(-1000); // la règle beforePrixChanged est déclenché
 console.log(tiers.prix); // 0
 ```
@@ -275,7 +275,7 @@ Déclencheurs:
 
 ```typescript
 // Chargement d'un article depuis la base des données
-const article = c.getOne<Article>(Article, { code: 'CAR' });
+const article = await c.getOne<Article>(Article, { code: 'CAR' });
 // modification d'article
 await article.set_prix(1000); // la règle lockBeforeEditing est déclenché
 await article.set_prix(2000); // la règle lockBeforeEditing n'est déclenché (l'article est déja modifié)
@@ -324,7 +324,7 @@ Déclencheurs:
 
 ```typescript
 // Chargement d'une tranche depuis la base des données
-const tranche= c.getOne<RVTrancheCommerciale>(RVTrancheCommerciale, { code: 'TC00000058' });
+const tranche= await c.getOne<RVTrancheCommerciale>(RVTrancheCommerciale, { code: 'TC00000058' });
 // modification de la tranche
 await tranche.set_existeGP(true);
 await c.save(); // la règle updateTrancheCumuls est déclenché 
