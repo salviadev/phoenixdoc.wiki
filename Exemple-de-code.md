@@ -15,6 +15,9 @@ const aideVente = c.getInMemByRef<RVAideVente>(aideVenteRef);
 
 // Obtenir la référence d'un objet
 const aideVenteRef = aideVenteRef.$reference 
+
+// Marquer un objet comme supprimé   
+await facture.toDalete();  
 ```
 
 ## Manipulation des relations 
