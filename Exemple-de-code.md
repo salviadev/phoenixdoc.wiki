@@ -6,6 +6,15 @@ const facture = await c.getOne<Facture>(Facture, { code: '0000001' });
 
 // Chargement des plusieurs factures depuis la base des données 
 const factures = await c.getMany<Facture>(Facture, { code: {$in: ['0000001', '0000002'] });
+
+// Recherche d'un objet (model / view) dans la mémoire  
+const parentView = c.getOneInMem<DossierFinEncView>(DossierFinEncView, { id: target.parentEncViewId });
+
+// Recherche d'un objet (model / view) par référence
+const aideVente = c.getInMemByRef<RVAideVente>(aideVenteRef);
+
+// Obtenir la référence d'un objet
+const aideVenteRef = aideVenteRef.$reference 
 ```
 
 [Back to Formation](./Formation)
