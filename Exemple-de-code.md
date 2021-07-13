@@ -10,11 +10,13 @@ const factures = await c.getMany<Facture>(Facture, { code: {$in: ['0000001', '00
 // Recherche d'un objet (model / view) dans la mémoire  
 const parentView = c.getOneInMem<DossierFinEncView>(DossierFinEncView, { id: target.parentEncViewId });
 
-// Recherche d'un objet (model / view) par référence
+// Recherche d'un objet (model / view) en mémoire  par référence
 const aideVente = c.getInMemByRef<RVAideVente>(aideVenteRef);
 
 // Obtenir la référence d'un objet
 const aideVenteRef = aideVenteRef.$reference 
 ```
+
+## Manipulation des relations 
 
 [Back to Formation](./Formation)
