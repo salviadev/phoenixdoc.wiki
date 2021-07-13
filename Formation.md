@@ -27,6 +27,7 @@
    * [Modèle de saisie de factures](./Modèle-de-saisie-de-factures) 
    * [Définition de lookup tiers](./Définition-de-lookup-tiers) 
 10. [Déclencheurs des règles](./Déclencheurs-des-règles)
+11. [Exemple de code](./Exemple-de-code)
 
 
 [Back to Home](./)
