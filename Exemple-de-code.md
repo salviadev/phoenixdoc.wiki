@@ -66,6 +66,7 @@ const details = await facture.details.toArray();
 
 ## Manipulation des données (SQL)
 
+```typescript
 // Chargement des plusieurs factures depuis la base des données 
 const facturesInfo = await c.getDataObjects<{code: string, libelle: string}>(Facture, {
   select: ['code', 'libelle'],
@@ -76,7 +77,7 @@ for (const item of facturesInfo) {
    map.set(item.code, item.libelle) 
 }
 ```
-Plus des exemples 
+Plus des exemples [GetData Method](./GetData-Method)
 
 
 [Back to Formation](./Formation)
