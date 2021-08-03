@@ -14,7 +14,7 @@ Télécharger et installer [Node14](https://nodejs.org/en/).
 
 `npm install --global grunt-cli`
 
-### Installer [Git](https://tortoisegit.org/download/) et [TortoiseGit]( https://tortoisegit.org/download) (Normalement déjà fait)
+### Installer [Git](https://gitforwindows.org/) et [TortoiseGit]( https://tortoisegit.org/download) (Normalement déjà fait)
 
 ### Installer [Visual Studio Code](https://code.visualstudio.com/download)
 
