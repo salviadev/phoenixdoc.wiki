@@ -73,11 +73,11 @@
 
 | TypeMnt  | Title | Statut |
 | ------------- | ------------- | ------------- |
-| PAI | Paiement  | **Reglé** |
+| PAIE | Paiement  | **Reglé** |
 
 ### Détails d'affectation budgétaire
 | TypeMnt  | IdContrat | IdFact | IdMnt | Poste |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| PAI  | Code lot de paiements | N° Facture / Situation | Code détail de paiements| |
+| PAIE  | Code lot de paiements | N° Facture / Situation | Code détail de paiements| |
 
 [Back Accession Docs](./Accession)
