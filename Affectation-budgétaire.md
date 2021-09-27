@@ -17,6 +17,7 @@
 | EFR  | Encaissement FR  | **Reglé** |
 | FACTR  | Facture/Avoir Recette  | **Facturé**<br/> et **Engagé** si c'est une facture directe |
 | CMDCLI| Commande client  | **Engagé** |
+| A| Frais financiers  | **Engagé** et **Facturé** et **Reglé**|
 
 ### Détails d'affectation budgétaire
 
@@ -36,6 +37,7 @@
 | EFR | Id facture recette| Id facture recette| Code encaissement | |
 | FACTR | Id facture recette | Id facture recette| Id Montant | |
 | CMDCLI| Id commande| Id commande | Id Montant  | |
+| A | Code Frais financiers | Code Frais financiers | Code Frais financiers | |
 
 ## Dossiers Financement
 
