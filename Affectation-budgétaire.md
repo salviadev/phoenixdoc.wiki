@@ -92,7 +92,7 @@
 
 | TypeMnt  | Title | Statut |
 | ------------- | ------------- | ------------- |
-| OD | Opération diverse  | **Engagé**, **Facturé**, **Reglé**, **Engagé-Facturé**, **Facturé-Reglé**, **Engagé-Reglé**, **Engagé-Facturé-Reglé** |
+| OD | Opération diverse  | **Engagé**, **Facturé**, **Reglé**, **Engagé-Facturé**, **Facturé-Reglé**, **Engagé-Reglé**, **Engagé-Facturé-Reglé**  seleon l'impact budgétaire d'OD|
 
 ### Détails d'affectation budgétaire
 | TypeMnt  | IdContrat | IdFact | IdMnt | Poste |
