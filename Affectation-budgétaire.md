@@ -1,6 +1,6 @@
-* [Recettes](JSON-for-c%23-guys)
-* [Paiements](How-Forms-works)
-* [Autres](JSON-Schema)
+* [Recettes](#recettess)
+* [Paiements](#paiements)
+* [Autres](#autres)
 
 ## Recettes
 ### Types des affectation budgétaire
