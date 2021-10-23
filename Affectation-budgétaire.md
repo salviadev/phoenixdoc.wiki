@@ -86,4 +86,17 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | PAIE  | Code lot de paiements | N° Facture / Situation | Code détail de paiements| |
 
+## Autres
+
+### Types des affectation budgétaire
+
+| TypeMnt  | Title | Statut |
+| ------------- | ------------- | ------------- |
+| OD | Opération diverse  | **Engagé**, **Facturé**, **Reglé**, **Engagé Facturé**, **Facturé Reglé**, **Engagé  Reglé**, **Engagé Facturé Reglé** |
+
+### Détails d'affectation budgétaire
+| TypeMnt  | IdContrat | IdFact | IdMnt | Poste |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| OD  | Code OD | Code OD | Code OD| |
+
 [Back Accession Docs](./Accession)
