@@ -11,6 +11,7 @@
 
 ## `config.js` pour AccessionUX
 
+``` javascript
 // Fichier de configuration utilisateur dev de l'application
 module.exports = {
     // Section valeurs par défaut pour les connexion aux sources de données
@@ -72,7 +73,7 @@ module.exports = {
 }
 
 
-``` javascript
+
 
 
 ```
