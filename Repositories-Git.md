@@ -45,7 +45,7 @@ module.exports = {
         level: 'error' // niveau de log ('error' | 'info' | 'verbose' | 'debug' | 'silly' | 'none'), none=sans logs
   
     },
-  ,
+  
     version: {
         checkVersion: false, // oui ou non pour vérifier la compatibilité avec la version du mdr
         entityName: 'RVDossier' // entité utilisé pour obtenir la version du mdr
