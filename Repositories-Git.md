@@ -9,7 +9,7 @@
 
 
 
-## `config.js` pour AccessionUX
+## `config.js` pour AccessionRV
 
 ``` javascript
 // Fichier de configuration utilisateur dev de l'application
