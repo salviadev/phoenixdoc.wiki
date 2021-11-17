@@ -7,8 +7,12 @@
 
 `git clone https://salvia.visualstudio.com/DefaultCollection/SPO/_git/AccessionUX`
 
+##  `web.config` SPO
 
-
+``` xml
+<add key="SPO:AccessionBaseURI" value="http://localhost:3000" />
+<add key="SPO:AccessionWebAppBase" value="http://localhost:9999/accession/index.html#!/" />
+```
 ## `config.js` pour AccessionRV
 
 ``` javascript
