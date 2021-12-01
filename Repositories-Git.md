@@ -1,4 +1,4 @@
-## Instalation 
+## Installation
 ### Installation `nodejs`
 
 Télécharger et installer [Nodejs](https://nodejs.org/en/). 
