@@ -1,6 +1,6 @@
 ### Installation `nodejs`
 
-Télécharger et installer [Node14](https://nodejs.org/en/). 
+Télécharger et installer [Nodejs](https://nodejs.org/en/). 
 
 ### Installation `yarn`
 
@@ -20,11 +20,11 @@ Télécharger et installer [Node14](https://nodejs.org/en/).
 
 ### Obtenir les projets de formation
 * Créer un répertoire `formation`
-* Cloner les projets dans le répertoire `formation`
+* Cloner les projets dans le répertoire `Accession`
 
- `git clone https://github.com/salviadev/AccessionRV`
+ `git clone https://salvia.visualstudio.com/DefaultCollection/SPO/_git/AccessionRV`
 
- `git clone https://github.com/salviadev/AccessionUX`
+ `git clone https://salvia.visualstudio.com/DefaultCollection/SPO/_git/AccessionUX`
 
 ### Configurer l'accès au gestionnaire des paquets privé Salvia
 
@@ -36,7 +36,7 @@ Dans le répertoire `formation/AcessionRV` exécutez:
 
 ### Compiler AccessionRV 
 
-Dans le répertoire `formation/AcessionRV` exécutez: 
+Dans le répertoire `accession/AcessionRV` exécutez: 
 
 Générer les views:
 
@@ -59,7 +59,7 @@ compiler:
 
 ### Compiler AccessionUX 
 
-Dans le répertoire `formation/AcessionUX` exécutez: 
+Dans le répertoire `accession/AcessionUX` exécutez: 
 
 Installer les dépendances:
 
