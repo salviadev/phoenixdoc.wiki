@@ -72,20 +72,6 @@ Compiler:
 
 `grunt` 
 
- 
-
- [Back to Formation](./Formation)
-
-
-## AccessionRV
-
-`git clone https://salvia.visualstudio.com/DefaultCollection/SPO/_git/AccessionRV`
-
-
-## AccessionUX
-
-`git clone https://salvia.visualstudio.com/DefaultCollection/SPO/_git/AccessionUX`
-
 ##  `web.config` SPO
 
 ``` xml
