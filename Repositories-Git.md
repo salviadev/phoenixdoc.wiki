@@ -18,8 +18,8 @@ Télécharger et installer [Nodejs](https://nodejs.org/en/).
 
 ### Installer [Visual Studio Code](https://code.visualstudio.com/download)
 
-### Obtenir les projets de formation
-* Créer un répertoire `formation`
+### Obtenir les projets
+* Créer un répertoire `Accession`
 * Cloner les projets dans le répertoire `Accession`
 
  `git clone https://salvia.visualstudio.com/DefaultCollection/SPO/_git/AccessionRV`
@@ -31,12 +31,12 @@ Télécharger et installer [Nodejs](https://nodejs.org/en/).
 Exécutez en tant qu'administrateur: 
 `npm install -g vsts-npm-auth`
 
-Dans le répertoire `formation/AcessionRV` exécutez: 
+Dans le répertoire `Accession/AcessionRV` exécutez: 
 `vsts-npm-auth -config .npmrc`
 
 ### Compiler AccessionRV 
 
-Dans le répertoire `accession/AcessionRV` exécutez: 
+Dans le répertoire `Accession/AcessionRV` exécutez: 
 
 Générer les views:
 
@@ -59,7 +59,7 @@ compiler:
 
 ### Compiler AccessionUX 
 
-Dans le répertoire `accession/AcessionUX` exécutez: 
+Dans le répertoire `Accession/AcessionUX` exécutez: 
 
 Installer les dépendances:
 
