@@ -124,7 +124,7 @@ const data = container.getData(Order, {
       entityName: 'Order',
       join: [{ entity: 'item.items', type: 'inner' }],
       select: [
-        { field: '$row_number()', alias: 'rn', params: { partition: 'items.item.code', sort: 'id, items.id desc' } },
+        { field: '$row_number over(partition by items.item.code order by id, items.id)', alias: 'rn'},
         { field: 'id' },
         { field: 'items.id' },
         { field: 'items.item.code' }
