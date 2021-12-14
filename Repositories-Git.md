@@ -7,14 +7,6 @@ Télécharger et installer [Nodejs](https://nodejs.org/en/).
 
 `npm install --global yarn`
 
-###  Install `gulp`
-
-`npm install --global gulp-cli`
-
-### Install `grunt`
-
-`npm install --global grunt-cli`
-
 ### Installer [Git](https://gitforwindows.org/) et [TortoiseGit]( https://tortoisegit.org/download) (Normalement déjà fait)
 
 ### Installer [Visual Studio Code](https://code.visualstudio.com/download)
@@ -39,13 +31,9 @@ Dans le répertoire `Accession/AcessionRV` exécutez:
 
 Dans le répertoire `Accession/AcessionRV` exécutez: 
 
-Générer les views:
-
-`yarn view` 
-
 Générer les entities:
 
-`yarn entity` 
+`yarn entities` 
 
 Installer les dépendances:
 
@@ -66,11 +54,9 @@ Installer les dépendances:
 
 `yarn install` 
 
-`grunt -install-client` 
-
 Compiler:
 
-`grunt` 
+`yarn build` 
 
 ##  `web.config` SPO
 
