@@ -41,7 +41,7 @@ Installer les dépendances:
 
 compiler:
 
-`gulp` 
+`yarn build` 
 
 
 
