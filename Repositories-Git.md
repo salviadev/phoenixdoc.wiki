@@ -3,10 +3,6 @@
 
 Télécharger et installer [Nodejs](https://nodejs.org/en/). 
 
-### Installation `yarn`
-
-`npm install --global yarn`
-
 ### Installer [Git](https://gitforwindows.org/) et [TortoiseGit]( https://tortoisegit.org/download) (Normalement déjà fait)
 
 ### Installer [Visual Studio Code](https://code.visualstudio.com/download)
@@ -33,15 +29,15 @@ Dans le répertoire `Accession/AcessionRV` exécutez:
 
 Générer les entities:
 
-`yarn entities` 
+`npm run entities` 
 
 Installer les dépendances:
 
-`yarn install` 
+`npm install` 
 
 compiler:
 
-`yarn build` 
+`npm run build` 
 
 
 
@@ -52,11 +48,11 @@ Dans le répertoire `Accession/AcessionUX` exécutez:
 
 Installer les dépendances:
 
-`yarn install` 
+`npm install` 
 
 Compiler:
 
-`yarn build` 
+`npm build` 
 
 ##  `web.config` SPO
 
