@@ -60,6 +60,7 @@
 | VSLA  | Variation stock des lots achevés  |  Inventaires achèvement | INV |
 | VSLL  | Variation stock des lots livrés  |  Inventaires achèvement | INV |
 | ETMA  | Vente TMA  |  Administration des ventes | ADV |
+|STAUVS| Situation de travaux (autoliquidation) variation de stock |Engagement Dépenses |DEP |
 
 
 [Back Accession Docs](./Accession)
